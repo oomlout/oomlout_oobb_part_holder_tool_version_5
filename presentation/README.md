@@ -24,8 +24,10 @@ give each source STL, print quantity, file and local plate number. Each file
 holds up to nine plates. The files start at `working.3mf`, then
 `working_2.3mf` and so on. Every design has its own `working.3mf` and
 `plates.yaml` beside its production STL and README in `parts/<id>/`.
-Use `--filter <id-fragment>` to refresh those part folders. The full build also
-generates [the MakerWorld summary](../output/project_summary/).
+Use `--filter <id-fragment>` to refresh those part folders. The combined
+project is the project summary. Its `plates.yaml` contains the MakerWorld
+draft under `makerworld`. The `python working_project_summary.py` command
+runs the same full print build.
 These projects reuse the P1S 0.4 mm process and teal PLA settings from the
 original main set, preserved in `source_file/print_profiles/default.3mf`.
 
@@ -54,8 +56,9 @@ The tests probe the exported STL directly at every quarter-inch pocket centre an
 The root README lists the browser viewer and PDF for each guide. The part README
 contains the written steps and illustrations. Edit the step definitions in
 populate and regenerate to update both locations. Primary viewer links use
-GitHub Pages. The [deployment workflow](../.github/workflows/assembly-viewer.yml)
-publishes the standalone HTML from `main` at the same path on GitHub Pages.
+GitHub Pages. The viewer opens on page 1, the front cover. The
+[deployment workflow](../.github/workflows/assembly-viewer.yml) publishes
+the standalone HTML from `main` at the same path on GitHub Pages.
 
 The [loading guides](../README.md#assembly) use coloured GLB models from the OOMP tool catalogue. Each single-place guide pairs one model with its production STL. The poses, loading instructions and page style are editable in `get_tool_assemblies()`, `get_loading_steps()` and `get_book_style()` in [the populate file](../working_oomp_populate.py). Translations use millimetres and rotations use degrees. The [tool modelling queue](tool-model-handoff/README.md) includes the staged evidence and remaining layouts for every tool.
 

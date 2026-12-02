@@ -8,7 +8,7 @@ from holder_catalogue import records
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "components/print_profiles"))
-from project_summary import SummaryPlate, publish_summary
+from project_summary import SummaryPlate
 
 TEMPLATE = ROOT / "source_file/print_profiles/default.3mf"
 
@@ -48,15 +48,10 @@ def build_plates(**kwargs):
     return plates
 
 
-def write_makerworld_summary(plates):
-    publish_summary(
-        plates=plates, template=TEMPLATE, folder=ROOT / "output/project_summary",
-        title="OOBB tool holders", repo_root=ROOT,
-    )
-
-
 def main():
-    write_makerworld_summary(build_plates())
+    from working_3mf import main as publish_print_files
+
+    publish_print_files()
 
 
 if __name__ == "__main__":

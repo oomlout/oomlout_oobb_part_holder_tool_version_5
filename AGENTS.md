@@ -10,8 +10,8 @@
 3. Keep the PDF and standalone HTML in the part's `assembly/` folder.
    Use the shared page planner and sheet helpers in `presentation/`, with
    Parts on page 3, the instruction grid from page 4 and any write-in pages
-   immediately before the back cover. The viewer opens on the first
-   instruction page. Generate all primary viewer links with
+   immediately before the back cover. The viewer opens on page 1, the
+   front cover. Generate all primary viewer links with
    `holder_catalogue.viewer_url()`, including links on the part pages.
    Verify the actual GitHub Pages URLs after the `main` deployment.
 4. Run `python working_3mf.py --slice` after changing printer files. Build the
@@ -19,7 +19,8 @@
    same printable BOM. Use up to nine plates per file and generate the adjacent
    `plates.yaml`. On the root README, generate a **3D Print** section before
    Assembly with the output location, numbered 3MF links and plate descriptions.
-   Keep each design's printer links in its part README.
+   Keep the project summary and MakerWorld draft in `output/main/plates.yaml`
+   and each design's printer links in its part README.
 5. Run `python -m pytest -q tests`. Review the assembled CAD views, the
    rendered booklet pages and the browser viewer. Verify source and output
    hashes and successful slices before pushing. Publish manufacturing files

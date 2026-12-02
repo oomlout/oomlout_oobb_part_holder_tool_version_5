@@ -304,6 +304,7 @@ def publish_catalogue(**kwargs):
 The combined editable Bambu Studio projects are in [`output/main/`](output/main/).
 Find your holder in the plate descriptions, then open its numbered 3MF. Each
 plate prints one complete holder, and each file holds up to nine plates.
+The plate descriptions also include the MakerWorld draft.
 
 {profiles}
 

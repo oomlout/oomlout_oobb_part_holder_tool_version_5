@@ -6,7 +6,7 @@ import sys
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "components/print_profiles"))
 from print_projects import publish_print_projects, slice_print_projects
-from working_project_summary import TEMPLATE, build_plates, write_makerworld_summary
+from working_project_summary import TEMPLATE, build_plates
 
 
 def main(**kwargs):
@@ -19,8 +19,6 @@ def main(**kwargs):
         plates=plates, template=TEMPLATE, repo_root=ROOT, title="OOBB tool holders",
         full_catalogue=full_catalogue,
     )
-    if full_catalogue:
-        write_makerworld_summary(plates)
     if kwargs["slice_profiles"]:
         slice_print_projects(indexes)
     if kwargs["publish_readme"]:
