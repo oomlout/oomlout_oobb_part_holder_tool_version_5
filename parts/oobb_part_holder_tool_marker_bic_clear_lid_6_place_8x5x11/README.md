@@ -7,9 +7,9 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB marker holder · 6 place.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work. The project is published so others can modify and regenerate the designs with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD views of BIC clear-lid marker](3dpr_presentation.png)
+[![CAD views of BIC clear-lid marker](3dpr_presentation.png)](./)
 
 ## Details
 
@@ -116,6 +116,9 @@ md5_6_alpha: 80ct2
 
 ## Parts
 
+Editable Bambu Studio project · [working.3mf](../../output/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11_main/working.3mf) · [Plate descriptions](../../output/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11_main/plates.yaml)
+
+Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 
 ## Assembly

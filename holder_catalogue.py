@@ -7,6 +7,11 @@ import tempfile
 import yaml
 
 ROOT = Path(__file__).resolve().parent
+VIEWER_ROOT = "https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts"
+
+
+def viewer_url(part_id):
+    return f"{VIEWER_ROOT}/{part_id}/assembly/assembly_instructions.html"
 
 
 def write_file(path, content):

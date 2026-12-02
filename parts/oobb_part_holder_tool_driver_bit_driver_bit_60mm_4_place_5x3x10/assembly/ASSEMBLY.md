@@ -2,7 +2,7 @@
 
 AI-generated CAD images and instructions. Errors possible.
 
-[Offline step viewer](assembly_instructions.html) · [Print booklet](assembly_instructions.pdf) · [Holder files](../)
+[Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/assembly/assembly_instructions.html) · [Print booklet](assembly_instructions.pdf) · [Holder files](../)
 
 ![Tool seated in the printed holder](../3dpr_presentation.png)
 
@@ -19,4 +19,4 @@ Print two copies of the holder STL. The dark teal half sits against the wall. Th
 
 Representative 60 mm quarter-inch double-ended PH2/PZ2 bit. Length and drive size follow the HiKOKI product. The tapered hexagonal tips are simplified and their length and end diameter are estimates. The illustrated pose was checked against the production STL at the original model scale. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screwdriver_bit_60_mm_profile)
 
-The PDF uses eight landscape A4 pages in reader order. Choose booklet printing for folded copies.
+The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.

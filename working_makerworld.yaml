@@ -1,0 +1,19 @@
+category: null
+license: CC BY-SA
+design_credits: Oomlout. These holders build on Oomlout’s vertical tool holders and OOBB version 4.
+credit_urls:
+  - https://github.com/oomlout/oomlout_oobb_part_tool_holder_vertical
+  - https://github.com/oomlout/oomlout_oobb_version_4
+original_model_url: null
+assembly: >-
+  Choose a plate for your tool. For a two-piece wall holder, face the pockets
+  inward, align the mounting holes and fit the holder with the opening up.
+  The bit blocks and bench stand each print in one piece. See the plate notes
+  and the individual holder guide for the assembly and loading sequence.
+assembly_url: https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5#assembly
+hardware: >-
+  Supply mounting hardware to suit your mounting surface. The workshop photo
+  shows optional printed bolt covers and an OOBB captive nut plate.
+hardware_urls:
+  - https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5
+  - https://github.com/oomlout/oomlout_oobb_part_plate_captive_nut_version_5

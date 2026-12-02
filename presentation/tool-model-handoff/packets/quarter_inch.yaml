@@ -50,30 +50,48 @@ additional_manufacturer_references:
     drive system. Disclose the chosen example.
   sha256: 4637d715003d5b1eb26fab33a422e6ac49f0c4184b028384fa9b5bb2c2430024
 existing_loaded_guides:
+- id: oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x2x12
+  quantity: 7
+  layout: 7_place
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x3x12
   quantity: 7
   layout: 7_place
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x4x12
   quantity: 7
   layout: 7_place
+- id: oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x2x12
+  quantity: 8
+  layout: 8_place
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x3x12
   quantity: 8
   layout: 8_place
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12
   quantity: 8
   layout: 8_place
+- id: oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12
+  quantity: 15
+  layout: 8_plus_7_layered
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12
   quantity: 15
   layout: 8_plus_7_layered
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x4x12
   quantity: 15
   layout: 8_plus_7_layered
+- id: oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24
+  quantity: 23
+  layout: block_3_rows
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x3x24
   quantity: 23
   layout: block_3_rows
+- id: oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x2x36
+  quantity: 38
+  layout: block_5_rows
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36
   quantity: 38
   layout: block_5_rows
+- id: oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48
+  quantity: 53
+  layout: block_7_rows
 - id: oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x3x48
   quantity: 53
   layout: block_7_rows

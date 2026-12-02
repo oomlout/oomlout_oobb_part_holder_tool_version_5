@@ -1,6 +1,6 @@
 # Tool modelling queue
 
-37 tool packets cover 64 production layouts. Each packet includes the tool brief, evidence, dimensional inputs, holder IDs, quantities and outstanding views.
+37 tool packets cover 70 production layouts. Each packet includes the tool brief, evidence, dimensional inputs, holder IDs, quantities and outstanding views.
 
 [Agent instructions](AGENTS.md) · [Launch prompt](LAUNCH.md) · [Layout placements and dependencies](layouts.yaml) · [Outstanding evidence](OUTSTANDING.md)
 
@@ -34,7 +34,7 @@
 | [Tall precision hex screwdriver, 2.5 × 60 mm](packets/tool_screwdriver_hex_m2d5_wera_60_mm.yaml) | wera | 5 / 5 |
 | [Tall precision hex screwdriver, 2 × 60 mm](packets/tool_screwdriver_hex_m2_wera_60_mm.yaml) | wera | 2 / 2 |
 | [Driver bit, 60 mm profile](packets/tool_screwdriver_driver_bit.yaml) | double ended bit | 4 / 4 |
-| [Quarter-inch drive bit](packets/quarter_inch.yaml) | long driver bit | 9 / 9 |
+| [Quarter-inch drive bit](packets/quarter_inch.yaml) | long driver bit | 15 / 15 |
 | [Red side cutters, 110 mm](packets/tool_side_cutters_generic_110_mm_red.yaml) | photo reference | 2 / 2 |
 | [Round black timer, 80 × 30 mm](packets/tool_timer_80_mm_diameter_30_mm_depth_black.yaml) | timer disc | 1 / 1 |
 | [Red wire strippers, 120 mm](packets/tool_wire_strippers_generic_120_red.yaml) | photo reference | 2 / 2 |

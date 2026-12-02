@@ -340,6 +340,49 @@ oobb_part_holder_tool_driver_bit_driver_bit_60mm_8_place_9x3x10:
     run_solidcraft: false
     spacing_mm: 15
     width: 9
+oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x2x12:
+  construction:
+    mirror_second_print_x: false
+    mode: repeat_half
+    pocket_on_underside: true
+  members_and_quantities:
+    tool_screwdriver_bit_quarter_inch_drive: 7
+  published_guide_tools:
+  - tool_screwdriver_bit_quarter_inch_drive
+  occupancy: simultaneous
+  source: parts/oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x2x12/working.yaml
+  production_stl: parts/oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x2x12/3dpr.stl
+  positioned_pockets_and_repeat_settings:
+    body_style: vertical_project
+    bottom_m6_clearance_mm: 1.5
+    corner_radius_mm: 5
+    count: 7
+    depth: 12
+    edge_reduction_mm: 1
+    height: 2
+    layered: false
+    offset_mm:
+    - 0
+    - 0
+    - 0
+    oobb_type: holder_tool
+    pitch_mm: 15
+    profile:
+    - h: 100
+      pos:
+      - 0
+      - 0
+      - 0
+      r: 4
+      rot:
+      - -90
+      - 0
+      - 0
+      shape: cylinder
+    run_scad: true
+    run_solidcraft: false
+    spacing_mm: 15
+    width: 9
 oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x3x12:
   construction:
     mirror_second_print_x: false
@@ -403,6 +446,49 @@ oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x4x12:
     depth: 12
     edge_reduction_mm: 1
     height: 4
+    layered: false
+    offset_mm:
+    - 0
+    - 0
+    - 0
+    oobb_type: holder_tool
+    pitch_mm: 15
+    profile:
+    - h: 100
+      pos:
+      - 0
+      - 0
+      - 0
+      r: 4
+      rot:
+      - -90
+      - 0
+      - 0
+      shape: cylinder
+    run_scad: true
+    run_solidcraft: false
+    spacing_mm: 15
+    width: 9
+oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x2x12:
+  construction:
+    mirror_second_print_x: false
+    mode: repeat_half
+    pocket_on_underside: true
+  members_and_quantities:
+    tool_screwdriver_bit_quarter_inch_drive: 8
+  published_guide_tools:
+  - tool_screwdriver_bit_quarter_inch_drive
+  occupancy: simultaneous
+  source: parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x2x12/working.yaml
+  production_stl: parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x2x12/3dpr.stl
+  positioned_pockets_and_repeat_settings:
+    body_style: vertical_project
+    bottom_m6_clearance_mm: 1.5
+    corner_radius_mm: 5
+    count: 8
+    depth: 12
+    edge_reduction_mm: 1
+    height: 2
     layered: false
     offset_mm:
     - 0
@@ -512,6 +598,49 @@ oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12:
     run_solidcraft: false
     spacing_mm: 15
     width: 9
+oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12:
+  construction:
+    mirror_second_print_x: false
+    mode: repeat_half
+    pocket_on_underside: true
+  members_and_quantities:
+    tool_screwdriver_bit_quarter_inch_drive: 15
+  published_guide_tools:
+  - tool_screwdriver_bit_quarter_inch_drive
+  occupancy: simultaneous
+  source: parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/working.yaml
+  production_stl: parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/3dpr.stl
+  positioned_pockets_and_repeat_settings:
+    body_style: vertical_project
+    bottom_m6_clearance_mm: 1.5
+    corner_radius_mm: 5
+    count: 8
+    depth: 12
+    edge_reduction_mm: 1
+    height: 2
+    layered: true
+    offset_mm:
+    - 0
+    - 0
+    - 0
+    oobb_type: holder_tool
+    pitch_mm: 15
+    profile:
+    - h: 100
+      pos:
+      - 0
+      - 0
+      - 0
+      r: 4
+      rot:
+      - -90
+      - 0
+      - 0
+      shape: cylinder
+    run_scad: true
+    run_solidcraft: false
+    spacing_mm: 15
+    width: 9
 oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12:
   construction:
     mirror_second_print_x: false
@@ -598,6 +727,51 @@ oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x4x12:
     run_solidcraft: false
     spacing_mm: 15
     width: 9
+oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24:
+  construction:
+    mirror_second_print_x: false
+    mode: block
+    pocket_on_underside: false
+  members_and_quantities:
+    tool_screwdriver_bit_quarter_inch_drive: 23
+  published_guide_tools:
+  - tool_screwdriver_bit_quarter_inch_drive
+  occupancy: simultaneous
+  source: parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24/working.yaml
+  production_stl: parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24/3dpr.stl
+  positioned_pockets_and_repeat_settings:
+    body_style: bit_block
+    bottom_m6_clearance_mm: 1.5
+    corner_radius_mm: 5
+    count: 8
+    depth: 24
+    edge_reduction_mm: 1
+    height: 2
+    layered: false
+    offset_mm:
+    - 0
+    - 0
+    - 0
+    oobb_type: holder_tool
+    pitch_mm: 15
+    profile:
+    - h: 100
+      pos:
+      - 0
+      - 0
+      - 0
+      r: 4
+      rot:
+      - -90
+      - 0
+      - 0
+      shape: cylinder
+    row_count: 3
+    row_pitch_mm: 6
+    run_scad: true
+    run_solidcraft: false
+    spacing_mm: 15
+    width: 9
 oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x3x24:
   construction:
     mirror_second_print_x: false
@@ -643,6 +817,51 @@ oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x3x24:
     run_solidcraft: false
     spacing_mm: 15
     width: 9
+oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x2x36:
+  construction:
+    mirror_second_print_x: false
+    mode: block
+    pocket_on_underside: false
+  members_and_quantities:
+    tool_screwdriver_bit_quarter_inch_drive: 38
+  published_guide_tools:
+  - tool_screwdriver_bit_quarter_inch_drive
+  occupancy: simultaneous
+  source: parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x2x36/working.yaml
+  production_stl: parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x2x36/3dpr.stl
+  positioned_pockets_and_repeat_settings:
+    body_style: bit_block
+    bottom_m6_clearance_mm: 1.5
+    corner_radius_mm: 5
+    count: 8
+    depth: 36
+    edge_reduction_mm: 1
+    height: 2
+    layered: false
+    offset_mm:
+    - 0
+    - 0
+    - 0
+    oobb_type: holder_tool
+    pitch_mm: 15
+    profile:
+    - h: 100
+      pos:
+      - 0
+      - 0
+      - 0
+      r: 4
+      rot:
+      - -90
+      - 0
+      - 0
+      shape: cylinder
+    row_count: 5
+    row_pitch_mm: 6
+    run_scad: true
+    run_solidcraft: false
+    spacing_mm: 15
+    width: 9
 oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36:
   construction:
     mirror_second_print_x: false
@@ -683,6 +902,51 @@ oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36:
       - 0
       shape: cylinder
     row_count: 5
+    row_pitch_mm: 6
+    run_scad: true
+    run_solidcraft: false
+    spacing_mm: 15
+    width: 9
+oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48:
+  construction:
+    mirror_second_print_x: false
+    mode: block
+    pocket_on_underside: false
+  members_and_quantities:
+    tool_screwdriver_bit_quarter_inch_drive: 53
+  published_guide_tools:
+  - tool_screwdriver_bit_quarter_inch_drive
+  occupancy: simultaneous
+  source: parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48/working.yaml
+  production_stl: parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48/3dpr.stl
+  positioned_pockets_and_repeat_settings:
+    body_style: bit_block
+    bottom_m6_clearance_mm: 1.5
+    corner_radius_mm: 5
+    count: 8
+    depth: 48
+    edge_reduction_mm: 1
+    height: 2
+    layered: false
+    offset_mm:
+    - 0
+    - 0
+    - 0
+    oobb_type: holder_tool
+    pitch_mm: 15
+    profile:
+    - h: 100
+      pos:
+      - 0
+      - 0
+      - 0
+      r: 4
+      rot:
+      - -90
+      - 0
+      - 0
+      shape: cylinder
+    row_count: 7
     row_pitch_mm: 6
     run_scad: true
     run_solidcraft: false

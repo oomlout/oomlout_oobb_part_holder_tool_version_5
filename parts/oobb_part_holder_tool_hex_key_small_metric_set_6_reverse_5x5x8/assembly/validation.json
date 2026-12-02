@@ -10,25 +10,37 @@
   "page_roles": [
     "cover",
     "details",
+    "parts",
     "instructions",
     "instructions",
     "summary",
     "spacer",
-    "parts",
     "back"
   ],
-  "parts_summary_page": 7,
+  "parts_summary_page": 3,
   "printed_parts_in_summary": 2,
   "catalogue_tools_in_summary": 6,
   "summary_step": 6,
   "page_order": "Reader order; signature padded. Apply booklet imposition only at print time.",
   "physical_items": 8,
   "quantity_audit": "Every physical item introduced once; singleton multipliers hidden; printed and hardware summary reconciled to production inventory; identical hardware roles combined",
-  "layout_checks": "Text fits; only black typography; compact URL code/prefix hierarchy; no instruction prose or arrows; blank spacer has no marks",
+  "layout_checks": "Text fits; only black typography; compact URL code/prefix hierarchy; no instruction prose or arrows; Parts precedes step 1 and signature padding is ruled or dotted",
   "physical_validation": "Not physically assembled or load tested",
-  "pdf_sha256": "dc43852eff687c1341e3730aad318551d58450053ce24d67460765cd9bdbc26c",
-  "html_sha256": "1b4be408e88738ed78dadc297e336f28039c117a8881b23089192fbe16e7568e",
-  "html_slides": 10,
-  "html_steps": 6,
-  "html_self_contained": true
+  "pdf_sha256": "315cbd4c5124f48924f0c16557a0531af64717f37fa12ea19cf1add6286b74ab",
+  "html_sha256": "0829339c90b51c8fbaaed1260dc79e6047eb8410b03b9d4c492b1f6d560f66e1",
+  "html_slides": 8,
+  "html_steps": 5,
+  "html_self_contained": true,
+  "html_layout": "a4-landscape-four-step",
+  "html_instruction_page_steps": [
+    [
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      5
+    ]
+  ]
 }

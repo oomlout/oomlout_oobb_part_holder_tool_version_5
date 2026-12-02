@@ -2,7 +2,7 @@
 
 AI-generated CAD images and instructions. Errors possible.
 
-[Offline step viewer](assembly_instructions.html) · [Print booklet](assembly_instructions.pdf) · [Holder files](../)
+[Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5/assembly/assembly_instructions.html) · [Print booklet](assembly_instructions.pdf) · [Holder files](../)
 
 ![Tool seated in the printed holder](../3dpr_presentation.png)
 
@@ -21,4 +21,4 @@ Round yellow body and red face approximation using OLFA's overall length and thi
 
 
 
-The PDF uses eight landscape A4 pages in reader order. Choose booklet printing for folded copies.
+The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.

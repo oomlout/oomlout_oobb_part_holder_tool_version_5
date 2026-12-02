@@ -7,9 +7,9 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB marker holder · 5 place.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work. The project is published so others can modify and regenerate the designs with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD views of Sharpie marker, 13 mm v4 profile](3dpr_presentation.png)
+[![CAD views of Sharpie marker, 13 mm v4 profile](3dpr_presentation.png)](./)
 
 ## Details
 
@@ -176,6 +176,9 @@ md5_6_alpha: 1jka6
 
 ## Parts
 
+Editable Bambu Studio project · [working.3mf](../../output/oobb_part_holder_tool_marker_sharpie_5_place_8x5x15_main/working.3mf) · [Plate descriptions](../../output/oobb_part_holder_tool_marker_sharpie_5_place_8x5x15_main/plates.yaml)
+
+Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 
 ## Assembly
@@ -189,11 +192,11 @@ Print two copies of the holder STL. The dark teal half sits against the wall and
 
 <details><summary>Illustrated assembly steps</summary>
 
-![Assembly steps for the sharpie, 5-place holder](assembly/pages/page_03.png)
+![Assembly steps for the sharpie, 5-place holder](assembly/pages/page_04.png)
 
 </details>
 
 The standard-tip OOMP record matches the branded v4 profile in diameter and length. Cap and barrel split are illustrative. The digital model was checked against the printed holder. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie)
 
-[Open assembly viewer](https://raw.githack.com/oomlout/oomlout_oobb_part_holder_tool_version_5/main/parts/oobb_part_holder_tool_marker_sharpie_5_place_8x5x15/assembly/assembly_instructions.html) · [Print booklet (PDF)](assembly/assembly_instructions.pdf)
+[Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_marker_sharpie_5_place_8x5x15/assembly/assembly_instructions.html) · [Print booklet (PDF)](assembly/assembly_instructions.pdf)
 <!-- oobb-presentation:end -->

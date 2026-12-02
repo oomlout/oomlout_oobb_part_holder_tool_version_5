@@ -6,7 +6,7 @@ from pathlib import Path
 
 import yaml
 
-from holder_catalogue import ROOT, natural_key, write_file
+from holder_catalogue import ROOT, natural_key, viewer_url, write_file
 from holder_assembly import print_instruction
 
 NAV = ROOT / "navigation_oobb"
@@ -15,22 +15,27 @@ BEGIN = "<!-- oobb-presentation:start -->"
 END = "<!-- oobb-presentation:end -->"
 NOTICE = "AI-generated CAD images and instructions. Errors possible."
 PROJECT_ORIGIN = (
-    "This is an entirely AI-generated coding project. The generated outputs are included "
-    "and usually work. The project is published so others can modify and regenerate "
-    "the designs with their own AI tools."
+    "This is an entirely AI-generated coding project. The source code is largely unreadable by "
+    "humans, but usable generated files are included. It is published so others can use their "
+    "own AI tools to understand, modify and regenerate the design."
 )
 VERTICAL = "https://github.com/oomlout/oomlout_oobb_part_tool_holder_vertical"
 VERSION_4 = "https://github.com/oomlout/oomlout_oobb_version_4"
-VIEWER_ROOT = "https://raw.githack.com/oomlout/oomlout_oobb_part_holder_tool_version_5/main/parts"
 EXAMPLE_PART = "oobb_part_holder_tool_pliers_needle_nose_130mm_1_place_5x5x12"
-
-
-def viewer_url(part_id):
-    return f"{VIEWER_ROOT}/{part_id}/assembly/assembly_instructions.html"
 
 
 def relative(folder, target):
     return Path(os.path.relpath(target, folder)).as_posix() + ("/" if target.is_dir() else "")
+
+
+def print_project_links(folder, project):
+    index = project / "plates.yaml"
+    if not index.is_file():
+        return ""
+    files = yaml.safe_load(index.read_bytes())["files"]
+    links = [f"[{item['file']}]({relative(folder, project / item['file'])})" for item in files]
+    links.append(f"[Plate descriptions]({relative(folder, index)})")
+    return " · ".join(links)
 
 
 def write_block(path, content):
@@ -136,6 +141,8 @@ def part_page(**kwargs):
         instruction += "\n\nThese tools also have illustrated single-place holder guides. " + " · ".join(references)
     else:
         instruction += f" [Illustrated tool-loading guides]({guide_index})"
+    profiles = print_project_links(folder, ROOT / "output" / (part["id"] + "_main"))
+    print_downloads = f"Editable Bambu Studio project · {profiles}\n\n" if profiles else ""
     return f"""# {title}
 
 {NOTICE}
@@ -146,7 +153,7 @@ OOBB {part['tool_type'].replace('_', ' ')} holder · {layout}.
 
 {PROJECT_ORIGIN}
 
-![CAD views of {title}]({relative(folder, canonical / '3dpr_presentation.png')})
+[![CAD views of {title}]({relative(folder, canonical / '3dpr_presentation.png')})]({relative(folder, canonical)})
 
 ## Details
 
@@ -170,6 +177,7 @@ OOMP ID `{part['id']}`
 
 ## Parts
 
+{print_downloads}Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 
 ## Assembly
@@ -224,6 +232,12 @@ def publish_catalogue(**kwargs):
             }
             write_block(folder / "README.md", part_page(**details))
         write_file(leaf / "oomp_id.txt", part_id + "\n")
+        source_stl = canonical / "3dpr.stl"
+        leaf_stl = leaf / source_stl.name
+        production_mesh = source_stl.read_bytes()
+        write_file(leaf_stl, production_mesh)
+        if leaf_stl.read_bytes() != production_mesh:
+            raise ValueError(f"Navigation STL differs from {source_stl}")
     if not parts:
         raise ValueError("Build the holder drawings and renders before publishing navigation")
     for branch, children in nodes.items():
@@ -282,6 +296,21 @@ def publish_catalogue(**kwargs):
         guide_table.append(f"| [{label} · {guide['width']} × {guide['height']} grid]({part_path}/) | [Open viewer]({viewer_url(guide['id'])}) | [PDF]({path}/assembly_instructions.pdf) |")
     guide_links = "\n".join(guide_table) if guides else ""
     example_folder = f"parts/{EXAMPLE_PART}/"
+    profiles = print_project_links(root, root / "output" / "main")
+    print_section = ""
+    if profiles:
+        print_section = f"""## 3D Print
+
+The combined editable Bambu Studio projects are in [`output/main/`](output/main/).
+Find your holder in the plate descriptions, then open its numbered 3MF. Each
+plate prints one complete holder, and each file holds up to nine plates.
+
+{profiles}
+
+Each design has a separate 3MF and `plates.yaml` under
+`output/<part-id>_main/`. Open the part README for its download links.
+
+"""
     landing = f"""# OOBB tool holders
 
 [![Yellow and turquoise tool holders mounted on a black captive nut plate, with round covers on the mounting bolts](source_file/image_main/working_1024.jpg)](source_file/image_main/working.jpg)
@@ -310,7 +339,7 @@ Run `python working.py` to rebuild. The [build notes](presentation/README.md) co
 
 Width and height use 15 mm grid units. A 3 × 5 holder has a nominal footprint of 44 × 74 mm. The last size value is the assembled depth in millimetres. Two-piece wall holders use half-depth pieces. Stack them with the pockets facing inward and the holes aligned. Each part page gives its printed thickness, a section drawing and a CAD preview.
 
-## Assembly
+{print_section}## Assembly
 
 Choose a holder to view or print its assembly guide.
 

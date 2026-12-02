@@ -1,7 +1,7 @@
 # Outstanding tool evidence
 
-The catalogue has 64 production holder layouts. Loaded assembly guides have been
-generated for 53; the 11 layouts below need evidence for the actual tools before
+The catalogue has 70 production holder layouts. Loaded assembly guides have been
+generated for 59; the 11 layouts below need evidence for the actual tools before
 their remaining guides can be produced. Their existing OOMP holder envelopes
 describe cutouts, not measured tools, and should not be presented as tool models.
 

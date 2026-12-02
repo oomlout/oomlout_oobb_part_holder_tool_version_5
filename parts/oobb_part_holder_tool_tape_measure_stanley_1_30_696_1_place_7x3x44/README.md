@@ -7,9 +7,9 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB tape measure holder · 1 place.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work. The project is published so others can modify and regenerate the designs with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD views of Stanley 1-30-696 tape measure, 5 m](3dpr_presentation.png)
+[![CAD views of Stanley 1-30-696 tape measure, 5 m](3dpr_presentation.png)](./)
 
 ## Details
 
@@ -173,6 +173,9 @@ md5_6_alpha: 65k5y
 
 ## Parts
 
+Editable Bambu Studio project · [working.3mf](../../output/oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44_main/working.3mf) · [Plate descriptions](../../output/oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44_main/plates.yaml)
+
+Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 
 ## Assembly
@@ -186,11 +189,11 @@ Print two copies of the holder STL. The dark teal half sits against the wall and
 
 <details><summary>Illustrated assembly steps</summary>
 
-![Assembly steps for the stanley 5 m tape measure holder](assembly/pages/page_03.png)
+![Assembly steps for the stanley 5 m tape measure holder](assembly/pages/page_04.png)
 
 </details>
 
 Retracted Stanley Tylon 1-30-696, modelled with a 69 × 72 × 40 mm case from a distributor listing. The outline and coloured face follow the manufacturer photograph. The lock, hook and belt clip are simplified or omitted; dimensions and physical fit require confirmation on the actual tool. The digital model was checked against the printed holder. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_measure_tape_measure_5000_mm_length_stanley_1_30_696)
 
-[Open assembly viewer](https://raw.githack.com/oomlout/oomlout_oobb_part_holder_tool_version_5/main/parts/oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44/assembly/assembly_instructions.html) · [Print booklet (PDF)](assembly/assembly_instructions.pdf)
+[Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44/assembly/assembly_instructions.html) · [Print booklet (PDF)](assembly/assembly_instructions.pdf)
 <!-- oobb-presentation:end -->

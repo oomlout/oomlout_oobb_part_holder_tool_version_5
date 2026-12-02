@@ -2,7 +2,7 @@
 
 AI-generated CAD images and instructions. Errors possible.
 
-[Offline step viewer](assembly_instructions.html) · [Print booklet](assembly_instructions.pdf) · [Holder files](../)
+[Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/assembly/assembly_instructions.html) · [Print booklet](assembly_instructions.pdf) · [Holder files](../)
 
 ![Tool seated in the printed holder](../3dpr_presentation.png)
 
@@ -19,4 +19,4 @@ Print two copies of the holder STL. The dark teal half sits against the wall. Th
 
 Four coaxial sections follow the archived OOMP drawing, read at its document scale. The handle and exposed bit use simplified round sections. The illustrated pose was checked against the production STL at the original model scale. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic)
 
-The PDF uses eight landscape A4 pages in reader order. Choose booklet printing for folded copies.
+The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.

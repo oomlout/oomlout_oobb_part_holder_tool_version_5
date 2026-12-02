@@ -7,9 +7,9 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB spanner holder · 1 place.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work. The project is published so others can modify and regenerate the designs with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD views of M21 spanner](../../../../../../../../parts/oobb_part_holder_tool_spanner_m21_1_place_5x5x12/3dpr_presentation.png)
+[![CAD views of M21 spanner](../../../../../../../../parts/oobb_part_holder_tool_spanner_m21_1_place_5x5x12/3dpr_presentation.png)](../../../../../../../../parts/oobb_part_holder_tool_spanner_m21_1_place_5x5x12/)
 
 ## Details
 
@@ -172,6 +172,9 @@ md5_6_alpha: 6d04e
 
 ## Parts
 
+Editable Bambu Studio project · [working.3mf](../../../../../../../../output/oobb_part_holder_tool_spanner_m21_1_place_5x5x12_main/working.3mf) · [Plate descriptions](../../../../../../../../output/oobb_part_holder_tool_spanner_m21_1_place_5x5x12_main/plates.yaml)
+
+Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 
 ## Assembly
@@ -185,11 +188,11 @@ Print two copies of the holder STL. The dark teal half sits against the wall and
 
 <details><summary>Illustrated assembly steps</summary>
 
-![Assembly steps for the 21 mm spanner holder](../../../../../../../../parts/oobb_part_holder_tool_spanner_m21_1_place_5x5x12/assembly/pages/page_03.png)
+![Assembly steps for the 21 mm spanner holder](../../../../../../../../parts/oobb_part_holder_tool_spanner_m21_1_place_5x5x12/assembly/pages/page_04.png)
 
 </details>
 
 Generic 21 mm combination spanner using Stahlwille OPEN BOX 14 article 40102121 as a dimensional reference. Length and both head widths and thicknesses follow the catalogue. The straight body, head outlines and ring offset are simplified. The workshop specimen has not been measured. The digital model was checked against the printed holder. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_wrench_m21)
 
-[Open assembly viewer](https://raw.githack.com/oomlout/oomlout_oobb_part_holder_tool_version_5/main/parts/oobb_part_holder_tool_spanner_m21_1_place_5x5x12/assembly/assembly_instructions.html) · [Print booklet (PDF)](../../../../../../../../parts/oobb_part_holder_tool_spanner_m21_1_place_5x5x12/assembly/assembly_instructions.pdf)
+[Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_spanner_m21_1_place_5x5x12/assembly/assembly_instructions.html) · [Print booklet (PDF)](../../../../../../../../parts/oobb_part_holder_tool_spanner_m21_1_place_5x5x12/assembly/assembly_instructions.pdf)
 <!-- oobb-presentation:end -->

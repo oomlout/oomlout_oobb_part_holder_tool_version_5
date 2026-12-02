@@ -15,7 +15,7 @@ from PIL import Image, ImageDraw, ImageFont
 import trimesh
 
 import holder_layers
-from holder_catalogue import ROOT, records, write_file
+from holder_catalogue import ROOT, records, viewer_url, write_file
 from presentation import assembly_booklet, assembly_viewer
 
 STUDIO = ROOT / "presentation"
@@ -257,7 +257,7 @@ def publish_book(**kwargs):
 
 AI-generated CAD images and instructions. Errors possible.
 
-[Offline step viewer](assembly_instructions.html) · [Print booklet](assembly_instructions.pdf) · [Holder files](../)
+[Open assembly viewer]({viewer_url(folder.name)}) · [Print booklet](assembly_instructions.pdf) · [Holder files](../)
 
 ![Tool seated in the printed holder](../3dpr_presentation.png)
 
@@ -275,7 +275,7 @@ AI-generated CAD images and instructions. Errors possible.
 
 {("The seven staggered front positions are open-face grooves. Bit retention has not been physically tested." if part.get("layered") else "")}
 
-The PDF uses eight landscape A4 pages in reader order. Choose booklet printing for folded copies.
+The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.
 """
     write_file(output / "ASSEMBLY.md", notes)
     inventory = io.StringIO(newline="")
@@ -292,6 +292,7 @@ def build_assemblies(**kwargs):
     force = kwargs.get("force", False)
     blender = kwargs.get("blender") or os.environ.get("BLENDER_EXE") or shutil.which("blender")
     scripts = [Path(__file__), Path(holder_layers.__file__), STUDIO/"assembly_booklet.py", STUDIO/"assembly_viewer.py",
+               STUDIO/"assembly_book_pages.py", STUDIO/"assembly_book_sheets.py",
                STUDIO/"assembly_viewer.html", STUDIO/"render_loaded.py", STUDIO/"render_holder.py"]
     inputs = [digest(p) for p in scripts]
     for _, folder, part in records(filter=selected):

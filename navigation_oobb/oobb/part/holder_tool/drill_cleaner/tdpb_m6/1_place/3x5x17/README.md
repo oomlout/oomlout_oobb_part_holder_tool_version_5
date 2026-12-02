@@ -7,9 +7,9 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB drill cleaner holder · 1 place.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work. The project is published so others can modify and regenerate the designs with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD views of TDPB M6 drill cleaner](../../../../../../../../parts/oobb_part_holder_tool_drill_cleaner_tdpb_m6_1_place_3x5x17/3dpr_presentation.png)
+[![CAD views of TDPB M6 drill cleaner](../../../../../../../../parts/oobb_part_holder_tool_drill_cleaner_tdpb_m6_1_place_3x5x17/3dpr_presentation.png)](../../../../../../../../parts/oobb_part_holder_tool_drill_cleaner_tdpb_m6_1_place_3x5x17/)
 
 ## Details
 
@@ -103,6 +103,9 @@ md5_6_alpha: 13cd
 
 ## Parts
 
+Editable Bambu Studio project · [working.3mf](../../../../../../../../output/oobb_part_holder_tool_drill_cleaner_tdpb_m6_1_place_3x5x17_main/working.3mf) · [Plate descriptions](../../../../../../../../output/oobb_part_holder_tool_drill_cleaner_tdpb_m6_1_place_3x5x17_main/plates.yaml)
+
+Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 
 ## Assembly

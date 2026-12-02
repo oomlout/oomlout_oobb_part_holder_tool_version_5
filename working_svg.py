@@ -111,6 +111,8 @@ def main(**kwargs):
         render_parts(**kwargs)
         build_assemblies(**kwargs)
     if publish:
+        from working_3mf import main as build_print_projects
+        build_print_projects(filter=selected, publish_readme=False)
         from holder_navigation import publish_catalogue
         publish_catalogue(**kwargs)
 

@@ -7,9 +7,9 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB driver bit holder · block 7 rows.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work. The project is published so others can modify and regenerate the designs with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD views of Quarter-inch drive bit block, 7 rows](3dpr_presentation.png)
+[![CAD views of Quarter-inch drive bit block, 7 rows](3dpr_presentation.png)](./)
 
 ## Details
 
@@ -379,6 +379,9 @@ md5_6_alpha: 55ueg
 
 ## Parts
 
+Editable Bambu Studio project · [working.3mf](../../output/oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x3x48_main/working.3mf) · [Plate descriptions](../../output/oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x3x48_main/plates.yaml)
+
+Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 
 ## Assembly
@@ -391,11 +394,11 @@ Print the holder once. Place the holder upright with its openings facing up.
 
 <details><summary>Illustrated assembly steps</summary>
 
-![Assembly steps for the 53 quarter-inch bits in 7 rows holder](assembly/pages/page_03.png)
+![Assembly steps for the 53 quarter-inch bits in 7 rows holder](assembly/pages/page_04.png)
 
 </details>
 
 Representative Wera 851/4 Z PH2 bit, 89 mm long with a quarter-inch drive. The tapered tip is simplified and its length and end diameter are estimated. The digital model was checked against the printed holder. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screwdriver_bit_quarter_inch_drive)
 
-[Open assembly viewer](https://raw.githack.com/oomlout/oomlout_oobb_part_holder_tool_version_5/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x3x48/assembly/assembly_instructions.html) · [Print booklet (PDF)](assembly/assembly_instructions.pdf)
+[Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x3x48/assembly/assembly_instructions.html) · [Print booklet (PDF)](assembly/assembly_instructions.pdf)
 <!-- oobb-presentation:end -->

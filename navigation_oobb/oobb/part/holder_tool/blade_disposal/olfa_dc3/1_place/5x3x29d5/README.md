@@ -7,9 +7,9 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB blade disposal holder · 1 place.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work. The project is published so others can modify and regenerate the designs with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD views of OLFA DC-3 blade disposal can](../../../../../../../../parts/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5/3dpr_presentation.png)
+[![CAD views of OLFA DC-3 blade disposal can](../../../../../../../../parts/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5/3dpr_presentation.png)](../../../../../../../../parts/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5/)
 
 ## Details
 
@@ -165,6 +165,9 @@ md5_6_alpha: 7b97o
 
 ## Parts
 
+Editable Bambu Studio project · [working.3mf](../../../../../../../../output/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5_main/working.3mf) · [Plate descriptions](../../../../../../../../output/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5_main/plates.yaml)
+
+Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 
 ## Assembly
@@ -178,11 +181,11 @@ Print two copies of the holder STL. The dark teal half sits against the wall and
 
 <details><summary>Illustrated assembly steps</summary>
 
-![Assembly steps for the olfa dc-3 disposal can holder](../../../../../../../../parts/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5/assembly/pages/page_03.png)
+![Assembly steps for the olfa dc-3 disposal can holder](../../../../../../../../parts/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5/assembly/pages/page_04.png)
 
 </details>
 
 Round yellow body and red face approximation using OLFA's overall length and thickness and product photograph. The sliding door, lettering and rim details are omitted. The digital model was checked against the printed holder. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_knife_utility_blade_disposal_can_olfa_dc_3)
 
-[Open assembly viewer](https://raw.githack.com/oomlout/oomlout_oobb_part_holder_tool_version_5/main/parts/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5/assembly/assembly_instructions.html) · [Print booklet (PDF)](../../../../../../../../parts/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5/assembly/assembly_instructions.pdf)
+[Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5/assembly/assembly_instructions.html) · [Print booklet (PDF)](../../../../../../../../parts/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5/assembly/assembly_instructions.pdf)
 <!-- oobb-presentation:end -->

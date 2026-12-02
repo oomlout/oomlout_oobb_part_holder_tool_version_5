@@ -1,7 +1,7 @@
 <!-- oobb-presentation:start -->
 # Tool inventory
 
-64 printable layouts in 18 tool categories. Sizes are width × height in 15 mm grid units, followed by the source design depth in millimetres.
+70 printable layouts in 18 tool categories. Sizes are width × height in 15 mm grid units, followed by the source design depth in millimetres.
 
 ## Hierarchy
 
@@ -41,7 +41,7 @@ Each model opens into layout, then size, then the canonical part folder.
 | [Blade disposal](navigation_oobb/oobb/part/holder_tool/blade_disposal/) | OLFA DC-3 blade disposal can | 1 |
 | [Caliper](navigation_oobb/oobb/part/holder_tool/caliper/) | Mitutoyo 500-196-30 digital caliper, 150 mm | 1 |
 | [Drill cleaner](navigation_oobb/oobb/part/holder_tool/drill_cleaner/) | TDPB M3 drill cleaner<br>TDPB M6 drill cleaner | 2 |
-| [Driver bit](navigation_oobb/oobb/part/holder_tool/driver_bit/) | Driver bit, 60 mm profile<br>Quarter-inch drive bit<br>Quarter-inch drive bit block, 3 rows<br>Quarter-inch drive bit block, 5 rows<br>Quarter-inch drive bit block, 7 rows | 13 |
+| [Driver bit](navigation_oobb/oobb/part/holder_tool/driver_bit/) | Driver bit, 60 mm profile<br>Quarter-inch drive bit<br>Quarter-inch drive bit block, 3 rows<br>Quarter-inch drive bit block, 5 rows<br>Quarter-inch drive bit block, 7 rows | 19 |
 | [Glue stick](navigation_oobb/oobb/part/holder_tool/glue_stick/) | Medium Prit glue stick<br>Medium Prit glue stick and utility knife | 2 |
 | [Hex key](navigation_oobb/oobb/part/holder_tool/hex_key/) | Small metric hex keys, 1.5–5 mm | 2 |
 | [Knife](navigation_oobb/oobb/part/holder_tool/knife/) | Utility knife, 17 mm blade | 1 |

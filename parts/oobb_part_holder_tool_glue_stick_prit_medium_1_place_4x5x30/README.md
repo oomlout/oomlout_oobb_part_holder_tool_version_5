@@ -7,9 +7,9 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB glue stick holder · 1 place.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work. The project is published so others can modify and regenerate the designs with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD views of Medium Prit glue stick](3dpr_presentation.png)
+[![CAD views of Medium Prit glue stick](3dpr_presentation.png)](./)
 
 ## Details
 
@@ -164,6 +164,9 @@ md5_6_alpha: 9rt49
 
 ## Parts
 
+Editable Bambu Studio project · [working.3mf](../../output/oobb_part_holder_tool_glue_stick_prit_medium_1_place_4x5x30_main/working.3mf) · [Plate descriptions](../../output/oobb_part_holder_tool_glue_stick_prit_medium_1_place_4x5x30_main/plates.yaml)
+
+Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 
 ## Assembly
@@ -177,11 +180,11 @@ Print two copies of the holder STL. The dark teal half sits against the wall and
 
 <details><summary>Illustrated assembly steps</summary>
 
-![Assembly steps for the medium pritt glue stick holder](assembly/pages/page_03.png)
+![Assembly steps for the medium pritt glue stick holder](assembly/pages/page_04.png)
 
 </details>
 
 Representative PLUS Pritt medium NS-702, approximately 20 g and 26 × 95 mm. The red closed body and dark twist base are simplified, with estimated cap and base lengths. The workshop specimen has not been measured. The digital model was checked against the printed holder. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/stationery_glue_stick_medium_prit_style)
 
-[Open assembly viewer](https://raw.githack.com/oomlout/oomlout_oobb_part_holder_tool_version_5/main/parts/oobb_part_holder_tool_glue_stick_prit_medium_1_place_4x5x30/assembly/assembly_instructions.html) · [Print booklet (PDF)](assembly/assembly_instructions.pdf)
+[Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_glue_stick_prit_medium_1_place_4x5x30/assembly/assembly_instructions.html) · [Print booklet (PDF)](assembly/assembly_instructions.pdf)
 <!-- oobb-presentation:end -->

@@ -7,9 +7,9 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB spanner holder · 4 place.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work. The project is published so others can modify and regenerate the designs with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD views of M13, M10, M8 and M7 spanners](3dpr_presentation.png)
+[![CAD views of M13, M10, M8 and M7 spanners](3dpr_presentation.png)](./)
 
 ## Details
 
@@ -271,6 +271,9 @@ md5_6_alpha: 2qbgs
 
 ## Parts
 
+Editable Bambu Studio project · [working.3mf](../../output/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10_main/working.3mf) · [Plate descriptions](../../output/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10_main/plates.yaml)
+
+Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 
 ## Assembly
@@ -284,7 +287,7 @@ Print the supplied two-half layout once. The dark teal half sits against the wal
 
 <details><summary>Illustrated assembly steps</summary>
 
-![Assembly steps for the four metric spanners holder](assembly/pages/page_03.png)
+![Assembly steps for the four metric spanners holder](assembly/pages/page_04.png)
 
 </details>
 
@@ -296,5 +299,5 @@ Generic 8 mm combination spanner using Stahlwille OPEN BOX 14 article 40100808 a
 
 Generic 7 mm open-end spanner using the FACOM 34.7 as a dimensional reference. Length, maximum head width and thickness follow the catalogue. The square-on jaws and shank are simplified, and the workshop specimen has not been measured. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_wrench_m7)
 
-[Open assembly viewer](https://raw.githack.com/oomlout/oomlout_oobb_part_holder_tool_version_5/main/parts/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10/assembly/assembly_instructions.html) · [Print booklet (PDF)](assembly/assembly_instructions.pdf)
+[Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10/assembly/assembly_instructions.html) · [Print booklet (PDF)](assembly/assembly_instructions.pdf)
 <!-- oobb-presentation:end -->

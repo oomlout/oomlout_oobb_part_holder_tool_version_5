@@ -653,7 +653,7 @@ def get_profiles(**kwargs):
 
 def get_options(**kwargs):
     """One editable record per physical layout. Width and height count grid units."""
-    return [
+    options = [
         {
             "tool_type": "marker",
             "model": "sharpie_style_13mm",
@@ -1569,9 +1569,17 @@ def get_options(**kwargs):
     ]
 
 
+    short_bit_holders = [
+        {**option, "height": 2}
+        for option in options
+        if option["model"] == "quarter_inch" and option["height"] == 3
+    ]
+    return options + short_bit_holders
+
+
 def get_tool_assemblies(**kwargs):
     """Rigid transforms from OOMP tool coordinates to the printable holder, in mm."""
-    return {
+    assemblies = {
         "oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66": {
             "tool_id": "tool_side_cutters_110_mm_length_red",
             "model_kind": "photo_reference",
@@ -2678,6 +2686,18 @@ def get_tool_assemblies(**kwargs):
             "check": "The jaws seat inside the two-piece pocket and the spread grips extend past the wide opening.",
         },
     }
+
+
+    for identifier, recipe in list(assemblies.items()):
+        if recipe["tool_id"] != "tool_screwdriver_bit_quarter_inch_drive" or "_9x3x" not in identifier:
+            continue
+        short = deepcopy(recipe)
+        if not short.get("single_piece"):
+            # Wall meshes are centred on Y; shortening by one pitch lifts the floor by half a pitch.
+            short["translation_mm"][1] += 7.5
+        # Blocks print upright with the same distance from the bed to the pocket floor.
+        assemblies[identifier.replace("_9x3x", "_9x2x")] = short
+    return assemblies
 
 
 def get_loading_steps(**kwargs):

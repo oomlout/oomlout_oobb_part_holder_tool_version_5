@@ -10,6 +10,24 @@ python working_svg.py
 
 Use Python 3.11 or newer. Put the OOBB v5 and OOMP v5 checkouts on `PYTHONPATH`, with their Python dependencies installed. The first supplies `opsc` and the second supplies `oomp` and `oomp_populate_helper`. The catalogue also uses PyYAML, trimesh, NumPy, SciPy and Pillow. Use an OpenSCAD build with the Manifold backend on `PATH`. Put Blender on `PATH` or set `BLENDER_EXE` to its executable. On Windows the renderer also searches the Blender Foundation install directory. The migration was built with Python 3.12.2, OpenSCAD 2026.04.16 and Blender 5.2.2 LTS.
 
+## Multi-plate print projects
+
+Install the vendored writer's dependencies with
+`python -m pip install -r components/print_profiles/requirements.txt`. Run
+`python working_3mf.py --slice` from this checkout to build the printer files,
+slice every plate in Bambu Studio and refresh the README download links. Set
+`BAMBU_STUDIO_EXE` if Studio is installed outside its usual location.
+
+The combined project is in [`output/main/`](../output/main/). Plate order
+follows `parts_source/catalogue.txt`. The [plate descriptions](../output/main/plates.yaml)
+give each source STL, print quantity, file and local plate number. Each file
+holds up to nine plates. The files start at `working.3mf`, then
+`working_2.3mf` and so on. Every design also has its own 3MF and description
+in `output/<part-id>_main/`. Use `--filter <id-fragment>` to refresh those
+design folders. The full build also generates [the MakerWorld summary](../output/project_summary/).
+These projects reuse the P1S 0.4 mm process and teal PLA settings from the
+original main set, preserved in `source_file/print_profiles/default.3mf`.
+
 ## Editing a holder
 
 1. Edit the tool envelope in `get_profiles()` in [working_oomp_populate.py](../working_oomp_populate.py). Each dictionary describes a negative cylinder or extruded polygon. Positions, radii, lengths and points are in millimetres. Rotation is in degrees. A cylinder starts at its position and extends along its rotated local Z axis.
@@ -26,13 +44,17 @@ Repeat this convention for every vertical holder. Render it upright as mounted o
 
 The construction settings come from `get_construction()` in populate. Print the supplied STL once for the Quikpik and utility knife combination, the single utility knife, both metric hex-key layouts, the four-size spanner holder and the Prit and knife combination. Each file contains the two mating pieces. The spanner pockets run M13, M10, M8 and M7 from left to right on the rear face. The other two-piece holders use two copies of one half.
 
-Quarter-inch bit pockets end 1.5 mm above the upper rim of the bottom M6 row. This gives 32.25 mm insertion depth on three-unit holders and 47.25 mm on four-unit holders. The three-unit-tall blocks print as single solids with bores upright. Rows alternate eight and seven pockets on 15 mm centres with a 7.5 mm lateral offset and 6 mm between row centres. The three-, five- and seven-row blocks take 23, 38 and 53 bits respectively.
+Quarter-inch bit pockets end 1.5 mm above the upper rim of the bottom M6 row. Insertion depth is 17.25 mm on two-unit holders, 32.25 mm on three-unit holders and 47.25 mm on four-unit holders. The two- and three-unit blocks print as single solids with bores upright. Rows alternate eight and seven pockets on 15 mm centres with a 7.5 mm lateral offset and 6 mm between row centres. The three-, five- and seven-row blocks take 23, 38 and 53 bits respectively.
 
 The tests probe the exported STL directly at every quarter-inch pocket centre and compare the pocket floors to the M6 hole rims. They also count the bodies in the handed print layouts.
 
 ## Tool-loaded assembly guides
 
-The project README and each guided holder's main README include the numbered actions and illustrated steps. The catalogue links to those READMEs. Edit the step definitions in populate and regenerate to update both locations. The offline HTML and printable PDF are also available from each README.
+The root README lists the browser viewer and PDF for each guide. The part README
+contains the written steps and illustrations. Edit the step definitions in
+populate and regenerate to update both locations. Primary viewer links use
+GitHub Pages. The [deployment workflow](../.github/workflows/assembly-viewer.yml)
+publishes the standalone HTML from `main` at the same path on GitHub Pages.
 
 The [loading guides](../README.md#assembly) use coloured GLB models from the OOMP tool catalogue. Each single-place guide pairs one model with its production STL. The poses, loading instructions and page style are editable in `get_tool_assemblies()`, `get_loading_steps()` and `get_book_style()` in [the populate file](../working_oomp_populate.py). Translations use millimetres and rotations use degrees. The [tool modelling queue](tool-model-handoff/README.md) includes the staged evidence and remaining layouts for every tool.
 
