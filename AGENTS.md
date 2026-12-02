@@ -20,7 +20,9 @@
    `plates.yaml`. On the root README, generate a **3D Print** section before
    Assembly with the output location, numbered 3MF links and plate descriptions.
    Keep the project summary and MakerWorld draft in `output/main/plates.yaml`
-   and each design's printer links in its part README.
+   and render the readable plate table in `output/main/README.md`. In each
+   part README's **Parts** section, render the downloads, plate numbers,
+   print settings, counts and notes from that design's `plates.yaml`.
 5. Run `python -m pytest -q tests`. Review the assembled CAD views, the
    rendered booklet pages and the browser viewer. Verify source and output
    hashes and successful slices before pushing. Publish manufacturing files

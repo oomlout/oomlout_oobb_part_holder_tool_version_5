@@ -3,11 +3,15 @@ from collections import defaultdict
 import json
 import os
 from pathlib import Path
+import sys
 
 import yaml
 
 from holder_catalogue import ROOT, natural_key, viewer_url, write_file
 from holder_assembly import print_instruction
+
+sys.path.insert(0, str(ROOT / "components/print_profiles"))
+from print_project_readmes import render_part_print_summary
 
 NAV = ROOT / "navigation_oobb"
 DISCOVERY = NAV / "oobb" / "part" / "holder_tool"
@@ -141,8 +145,7 @@ def part_page(**kwargs):
         instruction += "\n\nThese tools also have illustrated single-place holder guides. " + " · ".join(references)
     else:
         instruction += f" [Illustrated tool-loading guides]({guide_index})"
-    profiles = print_project_links(folder, canonical)
-    print_downloads = f"Editable Bambu Studio project · {profiles}\n\n" if profiles else ""
+    print_summary = render_part_print_summary(canonical, folder, ROOT)
     return f"""# {title}
 
 {NOTICE}
@@ -177,8 +180,9 @@ OOMP ID `{part['id']}`
 
 ## Parts
 
-{print_downloads}Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
-Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
+Tool and mounting hardware are supplied separately.
+
+{print_summary}
 
 ## Assembly
 
@@ -301,16 +305,16 @@ def publish_catalogue(**kwargs):
     if profiles:
         print_section = f"""## 3D Print
 
-The combined editable Bambu Studio projects are in [`output/main/`](output/main/).
-Find your holder in the plate descriptions, then open its numbered 3MF. Each
-plate prints one complete holder, and each file holds up to nine plates.
-The plate descriptions also include the MakerWorld draft.
+The combined editable Bambu Studio projects and [print summary](output/main/README.md)
+are in [`output/main/`](output/main/). Use the table to find your holder's
+numbered 3MF and local plate. Each plate prints one complete holder, and each
+file holds up to nine plates.
 
 {profiles}
 
 Each design has its own `working.3mf` and `plates.yaml` alongside its
-production STL and README in `parts/<id>/`. Open the part README for its
-download links.
+production STL and README in `parts/<id>/`. Open the Parts section of the
+part README for its downloads, settings and print notes.
 
 """
     landing = f"""# OOBB tool holders

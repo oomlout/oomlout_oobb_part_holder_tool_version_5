@@ -19,14 +19,15 @@ slice every plate in Bambu Studio and refresh the README download links. Set
 `BAMBU_STUDIO_EXE` if Studio is installed outside its usual location.
 
 The combined project is in [`output/main/`](../output/main/). Plate order
-follows `parts_source/catalogue.txt`. The [plate descriptions](../output/main/plates.yaml)
-give each source STL, print quantity, file and local plate number. Each file
-holds up to nine plates. The files start at `working.3mf`, then
+follows `parts_source/catalogue.txt`. The [print summary](../output/main/README.md)
+shows the printer settings and each design's source STL, pieces, file and
+local plate number. The build generates it from the [plate descriptions](../output/main/plates.yaml).
+Each file holds up to nine plates. The files start at `working.3mf`, then
 `working_2.3mf` and so on. Every design has its own `working.3mf` and
 `plates.yaml` beside its production STL and README in `parts/<id>/`.
-Use `--filter <id-fragment>` to refresh those part folders. The combined
-project is the project summary. Its `plates.yaml` contains the MakerWorld
-draft under `makerworld`. The `python working_project_summary.py` command
+Use `--filter <id-fragment>` to refresh those part folders. Each part README
+renders its own plate data under **Parts**. The combined summary also shows
+the MakerWorld draft from the `makerworld` mapping. The `python working_project_summary.py` command
 runs the same full print build.
 These projects reuse the P1S 0.4 mm process and teal PLA settings from the
 original main set, preserved in `source_file/print_profiles/default.3mf`.

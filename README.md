@@ -29,16 +29,16 @@ Width and height use 15 mm grid units. A 3 × 5 holder has a nominal footprint o
 
 ## 3D Print
 
-The combined editable Bambu Studio projects are in [`output/main/`](output/main/).
-Find your holder in the plate descriptions, then open its numbered 3MF. Each
-plate prints one complete holder, and each file holds up to nine plates.
-The plate descriptions also include the MakerWorld draft.
+The combined editable Bambu Studio projects and [print summary](output/main/README.md)
+are in [`output/main/`](output/main/). Use the table to find your holder's
+numbered 3MF and local plate. Each plate prints one complete holder, and each
+file holds up to nine plates.
 
 [working.3mf](output/main/working.3mf) · [working_2.3mf](output/main/working_2.3mf) · [working_3.3mf](output/main/working_3.3mf) · [working_4.3mf](output/main/working_4.3mf) · [working_5.3mf](output/main/working_5.3mf) · [working_6.3mf](output/main/working_6.3mf) · [working_7.3mf](output/main/working_7.3mf) · [working_8.3mf](output/main/working_8.3mf) · [Plate descriptions](output/main/plates.yaml)
 
 Each design has its own `working.3mf` and `plates.yaml` alongside its
-production STL and README in `parts/<id>/`. Open the part README for its
-download links.
+production STL and README in `parts/<id>/`. Open the Parts section of the
+part README for its downloads, settings and print notes.
 
 ## Assembly
 
