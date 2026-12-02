@@ -275,38 +275,15 @@ Tool and mounting hardware are supplied separately.
 
 ### Print plates
 
-[Plate descriptions (YAML)](../../../../../../../../parts/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10/plates.yaml)
+Bambu Lab P1S · 0.4 mm nozzle · PLA
 
-| 3MF | Plate | Plate name | Pieces | Filament slots | Source STL | Print notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| [working.3mf](../../../../../../../../parts/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10/working.3mf) | 1 | spanner m13 m10 m8 m7 4 place 9x5x10 | 2 | 1 | [3dpr.stl](../../../../../../../../parts/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10/3dpr.stl) | One left half and one right half from the supplied STL. |
+**[working.3mf](../../../../../../../../parts/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10/working.3mf)**
 
-| Setting | Value |
-| --- | --- |
-| Printer | Bambu Lab P1S |
-| Nozzle | 0.4 mm |
-| Build plate | Textured PEI Plate |
-| Process preset | 0.20mm Standard @BBL X1C |
-| Layer height | 0.2 mm |
-| Walls | 2 |
-| Infill | 15% grid |
-| Supports | tree(auto) |
-
-| Slot | Material | Colour | Filament preset |
+| Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | PLA | `#00B1B7` | Bambu PLA Basic @BBL P1S 0.4 nozzle |
+| 1 | spanner m13 m10 m8 m7 4 place 9x5x10 | 2 | One left half and one right half from the supplied STL. |
 
-<details>
-<summary>Printable objects and slice verification</summary>
-
-| 3MF | Plate | Object | Filament slot |
-| --- | --- | --- | --- |
-| working.3mf | 1 | spanner m13 m10 m8 m7 4 place 9x5x10 - half 1 | 1 |
-| working.3mf | 1 | spanner m13 m10 m8 m7 4 place 9x5x10 - half 2 | 1 |
-
-Bambu Studio 02.09.02.62 sliced 1 of 1 plates. No plate warnings.
-
-</details>
+[Plate details (YAML)](../../../../../../../../parts/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10/plates.yaml)
 
 ## Assembly
 

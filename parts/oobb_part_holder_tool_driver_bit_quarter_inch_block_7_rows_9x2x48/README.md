@@ -383,37 +383,15 @@ Tool and mounting hardware are supplied separately.
 
 ### Print plates
 
-[Plate descriptions (YAML)](plates.yaml)
+Bambu Lab P1S · 0.4 mm nozzle · PLA
 
-| 3MF | Plate | Plate name | Pieces | Filament slots | Source STL | Print notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| [working.3mf](working.3mf) | 1 | driver bit quarter inch block 7 rows 9x2x48 | 1 | 1 | [3dpr.stl](3dpr.stl) | One solid bit block. |
+**[working.3mf](working.3mf)**
 
-| Setting | Value |
-| --- | --- |
-| Printer | Bambu Lab P1S |
-| Nozzle | 0.4 mm |
-| Build plate | Textured PEI Plate |
-| Process preset | 0.20mm Standard @BBL X1C |
-| Layer height | 0.2 mm |
-| Walls | 2 |
-| Infill | 15% grid |
-| Supports | tree(auto) |
-
-| Slot | Material | Colour | Filament preset |
+| Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | PLA | `#00B1B7` | Bambu PLA Basic @BBL P1S 0.4 nozzle |
+| 1 | driver bit quarter inch block 7 rows 9x2x48 | 1 | One solid bit block. |
 
-<details>
-<summary>Printable objects and slice verification</summary>
-
-| 3MF | Plate | Object | Filament slot |
-| --- | --- | --- | --- |
-| working.3mf | 1 | driver bit quarter inch block 7 rows 9x2x48 | 1 |
-
-Bambu Studio 02.09.02.62 sliced 1 of 1 plates. No plate warnings.
-
-</details>
+[Plate details (YAML)](plates.yaml)
 
 ## Assembly
 
