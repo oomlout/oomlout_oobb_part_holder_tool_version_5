@@ -234,7 +234,7 @@ md5_6_alpha: 9h3cd
 
 ## Parts
 
-Editable Bambu Studio project · [working.3mf](../../output/oobb_part_holder_tool_screwdriver_quikpik_200mm_with_knife_5x5x38_main/working.3mf) · [Plate descriptions](../../output/oobb_part_holder_tool_screwdriver_quikpik_200mm_with_knife_5x5x38_main/plates.yaml)
+Editable Bambu Studio project · [working.3mf](working.3mf) · [Plate descriptions](plates.yaml)
 
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.

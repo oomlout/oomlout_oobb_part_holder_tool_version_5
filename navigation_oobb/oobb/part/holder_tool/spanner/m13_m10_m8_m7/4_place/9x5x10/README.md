@@ -271,7 +271,7 @@ md5_6_alpha: 2qbgs
 
 ## Parts
 
-Editable Bambu Studio project · [working.3mf](../../../../../../../../output/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10_main/working.3mf) · [Plate descriptions](../../../../../../../../output/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10_main/plates.yaml)
+Editable Bambu Studio project · [working.3mf](../../../../../../../../parts/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10/working.3mf) · [Plate descriptions](../../../../../../../../parts/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10/plates.yaml)
 
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.

@@ -15,7 +15,7 @@
    `holder_catalogue.viewer_url()`, including links on the part pages.
    Verify the actual GitHub Pages URLs after the `main` deployment.
 4. Run `python working_3mf.py --slice` after changing printer files. Build the
-   combined `output/main/` collection and each `output/<id>_main/` from the
+   combined `output/main/` collection and each `parts/<id>/working.3mf` from the
    same printable BOM. Use up to nine plates per file and generate the adjacent
    `plates.yaml`. On the root README, generate a **3D Print** section before
    Assembly with the output location, numbered 3MF links and plate descriptions.

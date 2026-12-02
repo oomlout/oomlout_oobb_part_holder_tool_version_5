@@ -105,7 +105,7 @@ md5_6_alpha: 2pho1
 
 ## Parts
 
-Editable Bambu Studio project · [working.3mf](../../../../../../../../output/oobb_part_holder_tool_marker_german_big_4_place_8x5x22_main/working.3mf) · [Plate descriptions](../../../../../../../../output/oobb_part_holder_tool_marker_german_big_4_place_8x5x22_main/plates.yaml)
+Editable Bambu Studio project · [working.3mf](../../../../../../../../parts/oobb_part_holder_tool_marker_german_big_4_place_8x5x22/working.3mf) · [Plate descriptions](../../../../../../../../parts/oobb_part_holder_tool_marker_german_big_4_place_8x5x22/plates.yaml)
 
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.

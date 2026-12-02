@@ -166,7 +166,7 @@ md5_6_alpha: 9t5y1
 
 ## Parts
 
-Editable Bambu Studio project · [working.3mf](../../output/oobb_part_holder_tool_marker_sharpie_1_place_3x5x15_main/working.3mf) · [Plate descriptions](../../output/oobb_part_holder_tool_marker_sharpie_1_place_3x5x15_main/plates.yaml)
+Editable Bambu Studio project · [working.3mf](working.3mf) · [Plate descriptions](plates.yaml)
 
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.

@@ -103,7 +103,7 @@ md5_6_alpha: 65yo1
 
 ## Parts
 
-Editable Bambu Studio project · [working.3mf](../../../../../../../../output/oobb_part_holder_tool_drill_cleaner_tdpb_m3_1_place_3x5x17_main/working.3mf) · [Plate descriptions](../../../../../../../../output/oobb_part_holder_tool_drill_cleaner_tdpb_m3_1_place_3x5x17_main/plates.yaml)
+Editable Bambu Studio project · [working.3mf](../../../../../../../../parts/oobb_part_holder_tool_drill_cleaner_tdpb_m3_1_place_3x5x17/working.3mf) · [Plate descriptions](../../../../../../../../parts/oobb_part_holder_tool_drill_cleaner_tdpb_m3_1_place_3x5x17/plates.yaml)
 
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.

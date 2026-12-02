@@ -174,7 +174,7 @@ md5_6_alpha: 8ag5u
 
 ## Parts
 
-Editable Bambu Studio project · [working.3mf](../../output/oobb_part_holder_tool_caliper_mitutoyo_500_196_30_1_place_7x6x18_main/working.3mf) · [Plate descriptions](../../output/oobb_part_holder_tool_caliper_mitutoyo_500_196_30_1_place_7x6x18_main/plates.yaml)
+Editable Bambu Studio project · [working.3mf](working.3mf) · [Plate descriptions](plates.yaml)
 
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.

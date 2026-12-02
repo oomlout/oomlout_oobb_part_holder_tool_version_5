@@ -35,8 +35,9 @@ plate prints one complete holder, and each file holds up to nine plates.
 
 [working.3mf](output/main/working.3mf) · [working_2.3mf](output/main/working_2.3mf) · [working_3.3mf](output/main/working_3.3mf) · [working_4.3mf](output/main/working_4.3mf) · [working_5.3mf](output/main/working_5.3mf) · [working_6.3mf](output/main/working_6.3mf) · [working_7.3mf](output/main/working_7.3mf) · [working_8.3mf](output/main/working_8.3mf) · [Plate descriptions](output/main/plates.yaml)
 
-Each design has a separate 3MF and `plates.yaml` under
-`output/<part-id>_main/`. Open the part README for its download links.
+Each design has its own `working.3mf` and `plates.yaml` alongside its
+production STL and README in `parts/<id>/`. Open the part README for its
+download links.
 
 ## Assembly
 

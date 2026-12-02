@@ -141,7 +141,7 @@ def part_page(**kwargs):
         instruction += "\n\nThese tools also have illustrated single-place holder guides. " + " · ".join(references)
     else:
         instruction += f" [Illustrated tool-loading guides]({guide_index})"
-    profiles = print_project_links(folder, ROOT / "output" / (part["id"] + "_main"))
+    profiles = print_project_links(folder, canonical)
     print_downloads = f"Editable Bambu Studio project · {profiles}\n\n" if profiles else ""
     return f"""# {title}
 
@@ -307,8 +307,9 @@ plate prints one complete holder, and each file holds up to nine plates.
 
 {profiles}
 
-Each design has a separate 3MF and `plates.yaml` under
-`output/<part-id>_main/`. Open the part README for its download links.
+Each design has its own `working.3mf` and `plates.yaml` alongside its
+production STL and README in `parts/<id>/`. Open the part README for its
+download links.
 
 """
     landing = f"""# OOBB tool holders

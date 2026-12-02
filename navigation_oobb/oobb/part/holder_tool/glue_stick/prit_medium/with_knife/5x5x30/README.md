@@ -200,7 +200,7 @@ md5_6_alpha: 3htsp
 
 ## Parts
 
-Editable Bambu Studio project · [working.3mf](../../../../../../../../output/oobb_part_holder_tool_glue_stick_prit_medium_with_knife_5x5x30_main/working.3mf) · [Plate descriptions](../../../../../../../../output/oobb_part_holder_tool_glue_stick_prit_medium_with_knife_5x5x30_main/plates.yaml)
+Editable Bambu Studio project · [working.3mf](../../../../../../../../parts/oobb_part_holder_tool_glue_stick_prit_medium_with_knife_5x5x30/working.3mf) · [Plate descriptions](../../../../../../../../parts/oobb_part_holder_tool_glue_stick_prit_medium_with_knife_5x5x30/plates.yaml)
 
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.

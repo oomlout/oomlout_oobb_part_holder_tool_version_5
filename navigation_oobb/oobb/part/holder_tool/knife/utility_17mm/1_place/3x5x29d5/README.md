@@ -171,7 +171,7 @@ md5_6_alpha: 6objs
 
 ## Parts
 
-Editable Bambu Studio project · [working.3mf](../../../../../../../../output/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5_main/working.3mf) · [Plate descriptions](../../../../../../../../output/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5_main/plates.yaml)
+Editable Bambu Studio project · [working.3mf](../../../../../../../../parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/working.3mf) · [Plate descriptions](../../../../../../../../parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/plates.yaml)
 
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.

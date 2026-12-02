@@ -22,9 +22,10 @@ The combined project is in [`output/main/`](../output/main/). Plate order
 follows `parts_source/catalogue.txt`. The [plate descriptions](../output/main/plates.yaml)
 give each source STL, print quantity, file and local plate number. Each file
 holds up to nine plates. The files start at `working.3mf`, then
-`working_2.3mf` and so on. Every design also has its own 3MF and description
-in `output/<part-id>_main/`. Use `--filter <id-fragment>` to refresh those
-design folders. The full build also generates [the MakerWorld summary](../output/project_summary/).
+`working_2.3mf` and so on. Every design has its own `working.3mf` and
+`plates.yaml` beside its production STL and README in `parts/<id>/`.
+Use `--filter <id-fragment>` to refresh those part folders. The full build also
+generates [the MakerWorld summary](../output/project_summary/).
 These projects reuse the P1S 0.4 mm process and teal PLA settings from the
 original main set, preserved in `source_file/print_profiles/default.3mf`.
 

@@ -322,7 +322,7 @@ md5_6_alpha: 22lg7
 
 ## Parts
 
-Editable Bambu Studio project · [working.3mf](../../../../../../../../output/oobb_part_holder_tool_hex_key_small_metric_set_6_reverse_5x5x8_main/working.3mf) · [Plate descriptions](../../../../../../../../output/oobb_part_holder_tool_hex_key_small_metric_set_6_reverse_5x5x8_main/plates.yaml)
+Editable Bambu Studio project · [working.3mf](../../../../../../../../parts/oobb_part_holder_tool_hex_key_small_metric_set_6_reverse_5x5x8/working.3mf) · [Plate descriptions](../../../../../../../../parts/oobb_part_holder_tool_hex_key_small_metric_set_6_reverse_5x5x8/plates.yaml)
 
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.

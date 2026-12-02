@@ -173,7 +173,7 @@ md5_6_alpha: 65k5y
 
 ## Parts
 
-Editable Bambu Studio project · [working.3mf](../../output/oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44_main/working.3mf) · [Plate descriptions](../../output/oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44_main/plates.yaml)
+Editable Bambu Studio project · [working.3mf](working.3mf) · [Plate descriptions](plates.yaml)
 
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.

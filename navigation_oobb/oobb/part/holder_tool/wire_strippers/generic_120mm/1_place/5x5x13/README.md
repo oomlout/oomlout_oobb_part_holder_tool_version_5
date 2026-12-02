@@ -180,7 +180,7 @@ md5_6_alpha: 97yre
 
 ## Parts
 
-Editable Bambu Studio project · [working.3mf](../../../../../../../../output/oobb_part_holder_tool_wire_strippers_generic_120mm_1_place_5x5x13_main/working.3mf) · [Plate descriptions](../../../../../../../../output/oobb_part_holder_tool_wire_strippers_generic_120mm_1_place_5x5x13_main/plates.yaml)
+Editable Bambu Studio project · [working.3mf](../../../../../../../../parts/oobb_part_holder_tool_wire_strippers_generic_120mm_1_place_5x5x13/working.3mf) · [Plate descriptions](../../../../../../../../parts/oobb_part_holder_tool_wire_strippers_generic_120mm_1_place_5x5x13/plates.yaml)
 
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.

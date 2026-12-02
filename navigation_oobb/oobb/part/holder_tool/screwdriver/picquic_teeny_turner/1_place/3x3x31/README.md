@@ -171,7 +171,7 @@ md5_6_alpha: 58r03
 
 ## Parts
 
-Editable Bambu Studio project · [working.3mf](../../../../../../../../output/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31_main/working.3mf) · [Plate descriptions](../../../../../../../../output/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31_main/plates.yaml)
+Editable Bambu Studio project · [working.3mf](../../../../../../../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/working.3mf) · [Plate descriptions](../../../../../../../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/plates.yaml)
 
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.

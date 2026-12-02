@@ -230,7 +230,7 @@ md5_6_alpha: 2xj03
 
 ## Parts
 
-Editable Bambu Studio project · [working.3mf](../../../../../../../../output/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12_main/working.3mf) · [Plate descriptions](../../../../../../../../output/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12_main/plates.yaml)
+Editable Bambu Studio project · [working.3mf](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12/working.3mf) · [Plate descriptions](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12/plates.yaml)
 
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
 Use the print mesh in the part folder. Tool and mounting hardware are supplied separately.
