@@ -1,4 +1,5 @@
 preview_priority:
+  - 3dpr_presentation.png
   - initial_generated_chibi.png
   - initial_generated_icon.png
   - image.jpg
@@ -28,10 +29,11 @@ search_fields:
       label: ID
     - name: taxonomy
       label: Taxonomy
-    - name: content
-      label: Content
+    - name: title
+      label: Tool name
   default_selected:
     - id
+    - title
 image_serving:
   enabled: true
   cache_dir: auto
@@ -40,9 +42,9 @@ image_serving:
   quality_webp: 82
   presets:
     explore_thumb:
-      width: 108
-      height: 108
-      fit: cover
+      width: 320
+      height: 180
+      fit: contain
       quality: 76
     file_popover:
       width: 480

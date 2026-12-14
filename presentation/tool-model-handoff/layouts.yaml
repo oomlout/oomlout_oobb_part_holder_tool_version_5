@@ -2594,6 +2594,57 @@ oobb_part_holder_tool_nozzle_changer_tdpb_1_place_3x5x14:
     run_solidcraft: false
     spacing_mm: 15
     width: 3
+oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28:
+  construction:
+    mirror_second_print_x: false
+    mode: repeat_half
+    pocket_on_underside: false
+  members_and_quantities:
+    tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467: 1
+  published_guide_tools:
+  - tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467
+  occupancy: simultaneous
+  source: parts/oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28/working.yaml
+  production_stl: parts/oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28/3dpr.stl
+  positioned_pockets_and_repeat_settings:
+    body_style: vertical_v4
+    bottom_m6_clearance_mm: 1.5
+    corner_radius_mm: 5
+    count: 1
+    depth: 28
+    edge_reduction_mm: 1
+    height: 7
+    layered: false
+    offset_mm:
+    - 0
+    - 0
+    - 0
+    oobb_type: holder_tool
+    pitch_mm: 15
+    profile:
+    - h: 24
+      points:
+      - - -38.5
+        - 0
+      - - -38.5
+        - 96
+      - - 38.5
+        - 96
+      - - 38.5
+        - 0
+      pos:
+      - 0
+      - -40.25
+      - 1
+      rot:
+      - 0
+      - 0
+      - 0
+      shape: polygon
+    run_scad: true
+    run_solidcraft: false
+    spacing_mm: 15
+    width: 7
 oobb_part_holder_tool_pliers_needle_nose_130mm_1_place_5x5x12:
   construction:
     mirror_second_print_x: false
@@ -3679,6 +3730,57 @@ oobb_part_holder_tool_spanner_m8_1_place_3x5x7d5:
     run_solidcraft: false
     spacing_mm: 15
     width: 3
+oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30:
+  construction:
+    mirror_second_print_x: false
+    mode: repeat_half
+    pocket_on_underside: false
+  members_and_quantities:
+    tool_stapler_draper_8692: 1
+  published_guide_tools:
+  - tool_stapler_draper_8692
+  occupancy: simultaneous
+  source: parts/oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30/working.yaml
+  production_stl: parts/oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30/3dpr.stl
+  positioned_pockets_and_repeat_settings:
+    body_style: vertical_v4
+    bottom_m6_clearance_mm: 1.5
+    corner_radius_mm: 5
+    count: 1
+    depth: 30
+    edge_reduction_mm: 1
+    height: 6
+    layered: false
+    offset_mm:
+    - 0
+    - 0
+    - 0
+    oobb_type: holder_tool
+    pitch_mm: 15
+    profile:
+    - h: 26
+      points:
+      - - -51
+        - 0
+      - - -51
+        - 80
+      - - 51
+        - 80
+      - - 51
+        - 0
+      pos:
+      - 0
+      - -32.75
+      - 1
+      rot:
+      - 0
+      - 0
+      - 0
+      shape: polygon
+    run_scad: true
+    run_solidcraft: false
+    spacing_mm: 15
+    width: 9
 oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44:
   construction:
     mirror_second_print_x: false

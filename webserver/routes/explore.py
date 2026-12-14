@@ -20,10 +20,15 @@ def explore():
     cache = current_app.config["PARTS_CACHE"]
     current_ui_config = current_app.config["CONFIG_UI"]
     all_parts = cache.get_parts()
+    for identifier, job in current_app.extensions.get("holder_jobs", {}).copy().items():
+        if job["state"] == "building":
+            all_parts = [part for part in all_parts if part["id"] != identifier]
+            all_parts.append(parts_repository.building_holder_record(job, current_ui_config))
     taxonomy_filters = {
         key: request.args.get(key, "").strip()
         for key in [field for field in request.args.keys() if field.startswith("taxonomy_")]
     }
+    taxonomy_filters = parts_repository.browse_filters(all_parts, taxonomy_filters)
     query = request.args.get("q", "").strip()
     selected_fields = selected_search_fields(
         current_ui_config,
@@ -38,27 +43,18 @@ def explore():
         sort_name=sort_name,
     )
     navigation = parts_repository.build_taxonomy_navigation(all_parts, taxonomy_filters)
-    breadcrumb_params: dict[str, Any] = {}
+    breadcrumb_params: dict[str, Any] = {"sort": sort_name, "search_fields": selected_fields}
+    if query:
+        breadcrumb_params["q"] = query
+    navigation["root_url"] = url_for("explore.explore", **breadcrumb_params)
     for pair in navigation["selected"]:
+        pair["remove_url"] = url_for("explore.explore", **breadcrumb_params)
         breadcrumb_params[pair["key"]] = pair["value"]
         pair["params"] = dict(breadcrumb_params)
-        if query:
-            pair["params"]["q"] = query
-        if sort_name:
-            pair["params"]["sort"] = sort_name
-        for field_name in selected_fields:
-            pair["params"].setdefault("search_fields", [])
-            pair["params"]["search_fields"].append(field_name)
         pair["url"] = url_for("explore.explore", **pair["params"])
     for option in navigation["options"]:
-        params = {key: value for key, value in taxonomy_filters.items() if value}
+        params = dict(breadcrumb_params)
         params[option["key"]] = option["value"]
-        if query:
-            params["q"] = query
-        if selected_fields:
-            params["search_fields"] = list(selected_fields)
-        if sort_name:
-            params["sort"] = sort_name
         option["params"] = params
         option["url"] = url_for("explore.explore", **params)
     return render_template(

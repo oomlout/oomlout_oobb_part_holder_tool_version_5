@@ -84,38 +84,40 @@ Open a 3MF in Bambu Studio and select the listed plate.
 | 1 | [marker sharpie style 13mm 5 place 8x5x17](../../parts/oobb_part_holder_tool_marker_sharpie_style_13mm_5_place_8x5x17) | 2 | Two prints of the holder half. |
 | 2 | [mixed tools basic stand bench 7x10x66](../../parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66) | 1 | One upright bench stand. |
 | 3 | [nozzle changer tdpb 1 place 3x5x14](../../parts/oobb_part_holder_tool_nozzle_changer_tdpb_1_place_3x5x14) | 2 | Two prints of the holder half. |
-| 4 | [pliers needle nose 130mm 1 place 5x5x12](../../parts/oobb_part_holder_tool_pliers_needle_nose_130mm_1_place_5x5x12) | 2 | Two prints of the holder half. |
-| 5 | [screwdriver picquic teeny turner 1 place 3x3x31](../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31) | 2 | Two prints of the holder half. |
-| 6 | [screwdriver precision tall hex 60mm m1d5 1 place 3x5x20](../../parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m1d5_1_place_3x5x20) | 2 | Two prints of the holder half. |
-| 7 | [screwdriver precision tall hex 60mm m2 1 place 3x5x20](../../parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2_1_place_3x5x20) | 2 | Two prints of the holder half. |
-| 8 | [screwdriver precision tall hex 60mm m2d5 1 place 3x5x20](../../parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_1_place_3x5x20) | 2 | Two prints of the holder half. |
-| 9 | [screwdriver precision tall hex 60mm m2d5 2 place 5x5x20](../../parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_2_place_5x5x20) | 2 | Two prints of the holder half. |
+| 4 | [pliers locking stanley fmht0 75467 1 place 7x7x28](../../parts/oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28) | 2 | Two prints of the holder half. |
+| 5 | [pliers needle nose 130mm 1 place 5x5x12](../../parts/oobb_part_holder_tool_pliers_needle_nose_130mm_1_place_5x5x12) | 2 | Two prints of the holder half. |
+| 6 | [screwdriver picquic teeny turner 1 place 3x3x31](../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31) | 2 | Two prints of the holder half. |
+| 7 | [screwdriver precision tall hex 60mm m1d5 1 place 3x5x20](../../parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m1d5_1_place_3x5x20) | 2 | Two prints of the holder half. |
+| 8 | [screwdriver precision tall hex 60mm m2 1 place 3x5x20](../../parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2_1_place_3x5x20) | 2 | Two prints of the holder half. |
+| 9 | [screwdriver precision tall hex 60mm m2d5 1 place 3x5x20](../../parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_1_place_3x5x20) | 2 | Two prints of the holder half. |
 
 **[working_7.3mf](working_7.3mf)**
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | [screwdriver precision tall hex 60mm m2d5 4 place 7x5x20](../../parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_4_place_7x5x20) | 2 | Two prints of the holder half. |
-| 2 | [screwdriver precision tall hex 60mm m2d5 5 place 9x5x20](../../parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20) | 2 | Two prints of the holder half. |
-| 3 | [screwdriver quikpik 200mm with knife 5x5x38](../../parts/oobb_part_holder_tool_screwdriver_quikpik_200mm_with_knife_5x5x38) | 2 | One left half and one right half from the supplied STL. |
-| 4 | [side cutters generic 110mm 1 place 5x5x13](../../parts/oobb_part_holder_tool_side_cutters_generic_110mm_1_place_5x5x13) | 2 | Two prints of the holder half. |
-| 5 | [spanner m10 1 place 3x5x9](../../parts/oobb_part_holder_tool_spanner_m10_1_place_3x5x9) | 2 | Two prints of the holder half. |
-| 6 | [spanner m10 2 place 5x5x9](../../parts/oobb_part_holder_tool_spanner_m10_2_place_5x5x9) | 2 | Two prints of the holder half. |
-| 7 | [spanner m10 3 place 7x5x9](../../parts/oobb_part_holder_tool_spanner_m10_3_place_7x5x9) | 2 | Two prints of the holder half. |
-| 8 | [spanner m10 4 place 9x5x9](../../parts/oobb_part_holder_tool_spanner_m10_4_place_9x5x9) | 2 | Two prints of the holder half. |
-| 9 | [spanner m13 1 place 3x5x10](../../parts/oobb_part_holder_tool_spanner_m13_1_place_3x5x10) | 2 | Two prints of the holder half. |
+| 1 | [screwdriver precision tall hex 60mm m2d5 2 place 5x5x20](../../parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_2_place_5x5x20) | 2 | Two prints of the holder half. |
+| 2 | [screwdriver precision tall hex 60mm m2d5 4 place 7x5x20](../../parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_4_place_7x5x20) | 2 | Two prints of the holder half. |
+| 3 | [screwdriver precision tall hex 60mm m2d5 5 place 9x5x20](../../parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20) | 2 | Two prints of the holder half. |
+| 4 | [screwdriver quikpik 200mm with knife 5x5x38](../../parts/oobb_part_holder_tool_screwdriver_quikpik_200mm_with_knife_5x5x38) | 2 | One left half and one right half from the supplied STL. |
+| 5 | [side cutters generic 110mm 1 place 5x5x13](../../parts/oobb_part_holder_tool_side_cutters_generic_110mm_1_place_5x5x13) | 2 | Two prints of the holder half. |
+| 6 | [spanner m10 1 place 3x5x9](../../parts/oobb_part_holder_tool_spanner_m10_1_place_3x5x9) | 2 | Two prints of the holder half. |
+| 7 | [spanner m10 2 place 5x5x9](../../parts/oobb_part_holder_tool_spanner_m10_2_place_5x5x9) | 2 | Two prints of the holder half. |
+| 8 | [spanner m10 3 place 7x5x9](../../parts/oobb_part_holder_tool_spanner_m10_3_place_7x5x9) | 2 | Two prints of the holder half. |
+| 9 | [spanner m10 4 place 9x5x9](../../parts/oobb_part_holder_tool_spanner_m10_4_place_9x5x9) | 2 | Two prints of the holder half. |
 
 **[working_8.3mf](working_8.3mf)**
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | [spanner m13 m10 m8 m7 4 place 9x5x10](../../parts/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10) | 2 | One left half and one right half from the supplied STL. |
-| 2 | [spanner m21 1 place 5x5x12](../../parts/oobb_part_holder_tool_spanner_m21_1_place_5x5x12) | 2 | Two prints of the holder half. |
-| 3 | [spanner m7 1 place 3x5x6d5](../../parts/oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5) | 2 | Two prints of the holder half. |
-| 4 | [spanner m8 1 place 3x5x7d5](../../parts/oobb_part_holder_tool_spanner_m8_1_place_3x5x7d5) | 2 | Two prints of the holder half. |
-| 5 | [tape measure stanley 1 30 696 1 place 7x3x44](../../parts/oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44) | 2 | Two prints of the holder half. |
-| 6 | [timer round 80mm 1 place 7x3x34](../../parts/oobb_part_holder_tool_timer_round_80mm_1_place_7x3x34) | 2 | Two prints of the holder half. |
-| 7 | [wire strippers generic 120mm 1 place 5x5x13](../../parts/oobb_part_holder_tool_wire_strippers_generic_120mm_1_place_5x5x13) | 2 | Two prints of the holder half. |
+| 1 | [spanner m13 1 place 3x5x10](../../parts/oobb_part_holder_tool_spanner_m13_1_place_3x5x10) | 2 | Two prints of the holder half. |
+| 2 | [spanner m13 m10 m8 m7 4 place 9x5x10](../../parts/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10) | 2 | One left half and one right half from the supplied STL. |
+| 3 | [spanner m21 1 place 5x5x12](../../parts/oobb_part_holder_tool_spanner_m21_1_place_5x5x12) | 2 | Two prints of the holder half. |
+| 4 | [spanner m7 1 place 3x5x6d5](../../parts/oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5) | 2 | Two prints of the holder half. |
+| 5 | [spanner m8 1 place 3x5x7d5](../../parts/oobb_part_holder_tool_spanner_m8_1_place_3x5x7d5) | 2 | Two prints of the holder half. |
+| 6 | [stapler draper 8692 1 place 9x6x30](../../parts/oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30) | 2 | Two prints of the holder half. |
+| 7 | [tape measure stanley 1 30 696 1 place 7x3x44](../../parts/oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44) | 2 | Two prints of the holder half. |
+| 8 | [timer round 80mm 1 place 7x3x34](../../parts/oobb_part_holder_tool_timer_round_80mm_1_place_7x3x34) | 2 | Two prints of the holder half. |
+| 9 | [wire strippers generic 120mm 1 place 5x5x13](../../parts/oobb_part_holder_tool_wire_strippers_generic_120mm_1_place_5x5x13) | 2 | Two prints of the holder half. |
 
 [Plate details (YAML)](plates.yaml) · [Project README](../../README.md)
 <!-- oobb-print-projects:end -->

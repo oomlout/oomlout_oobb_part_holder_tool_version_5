@@ -1,0 +1,64 @@
+title: Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm
+oomp_id: tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467
+populate_key: tool_pliers_locking_stanley_fmht0_75467
+model_kind: box
+model_task: Reuse the existing external model
+modelling_and_seating_instructions: Use the supplied 75 × 180 × 22 mm box at full
+  scale, with its 180 mm length vertical and the jaws down. Verify the 77 × 24 mm
+  opening and about 92 mm engagement. The reference photo identifies the tool. Confirm
+  the fit with a physical print.
+existing_model_note: The box uses the supplied width, length and thickness in X, Y
+  and Z. Stanley specifies the 180 mm length. The jaws and handles are represented
+  by their overall envelope.
+declared_tool_parameters:
+  dimensions_mm:
+  - 75
+  - 180
+  - 22
+  material: yellow
+pocket_reference_only_mm:
+- h: 24
+  points:
+  - - -38.5
+    - 0
+  - - -38.5
+    - 96
+  - - 38.5
+    - 96
+  - - 38.5
+    - 0
+  pos:
+  - 0
+  - 0.0
+  - 0
+  rot:
+  - 0
+  - 0
+  - 0
+  shape: polygon
+staged_drawing_from_handoff: resources/tool_pliers_locking_stanley_fmht0_75467.svg
+staged_photo_from_handoff: resources/tool_pliers_locking_stanley_fmht0_75467.jpg
+local_originals:
+- path_from_tools_repo: parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/image.webp
+  sha256: d58cf8b86a21f0822f8724fbb98445899175f6cef2f1dba9d9075506131dfa23
+source_record_from_tools_repo: parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/working.yaml
+model_files_from_tools_repo: parts/tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467/three_d_model
+source_evidence:
+- supports: Straight-jaw locking pliers, product number and 180 mm length.
+  title: Stanley FATMAX FMHT0-75467
+  url: https://www.stanleytools.co.uk/en-gb/product/fmht0-75467/180mm-straight-jaw-lock-grip-pliers
+- file: stanley_fmht0_75467.webp
+  part_file: image.webp
+  supports: Manufacturer’s product photograph.
+  title: Stanley
+  url: https://assets.stanleytools.co.uk/EMEA/PRODUCT/IMAGES/HIRES/WHITEBG/FMHT0-75467_1_1680.webp
+- supports: Pocket dimensions for the upright tool, based on its overall bounding
+    box.
+  title: OOBB wall holder
+  url: https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28
+additional_manufacturer_references: []
+existing_loaded_guides:
+- id: oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28
+  quantity: 1
+  layout: 1_place
+remaining_holder_views: []

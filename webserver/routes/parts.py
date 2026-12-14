@@ -53,7 +53,7 @@ def _build_quick_summary_items(part: dict, tags: list[str]) -> list[dict]:
 def _build_taxonomy_breadcrumb_links(part: dict[str, object]) -> list[dict[str, object]]:
     breadcrumb_links: list[dict[str, object]] = []
     params: dict[str, str] = {}
-    for pair in part.get("taxonomy_pairs", []):
+    for pair in part.get("browse_pairs", []):
         if not isinstance(pair, dict):
             continue
         key = str(pair.get("key", "")).strip()
@@ -267,6 +267,9 @@ def _build_part_viewer_payload(part: dict[str, object]) -> dict[str, object]:
 
 @parts_blueprint.get("/parts/<part_id>")
 def part_detail(part_id: str):
+    job = current_app.extensions.get("holder_jobs", {}).get(part_id)
+    if job and job["state"] != "done":
+        return render_template("holder_build.html", job=job), 200, {"Cache-Control": "no-store"}
     part = _load_part_with_assets_or_404(part_id)
     breadcrumb_links = _build_taxonomy_breadcrumb_links(part)
     _attach_file_action_links(part)

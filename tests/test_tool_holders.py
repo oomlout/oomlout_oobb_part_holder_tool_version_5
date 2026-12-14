@@ -2,6 +2,7 @@
 from copy import deepcopy
 
 import numpy as np
+import pytest
 import trimesh
 from shapely.ops import unary_union
 
@@ -77,6 +78,33 @@ def test_all_vertical_holder_layers_meet_with_matching_pockets():
             flat, _ = section.to_2D(to_2D=np.eye(4), check=False)
             sections.append(unary_union(flat.polygons_full))
         assert sections[0].symmetric_difference(sections[1]).area < 2, identifier
+
+
+@pytest.mark.parametrize("model,width,depth,length,engagement_mm", [
+    ("stapler_draper_8692", 100, 24, 155, 77.25),
+    ("pliers_locking_stanley_fmht0_75467", 75, 22, 180, 92.25),
+])
+def test_box_pocket_in_printed_halves(model, width, depth, length, engagement_mm):
+    _, folder, part = next(records(filter=model))
+    mesh = trimesh.load_mesh(folder / "3dpr.stl")
+    halves = assembled_layers(mesh=mesh, construction=part["construction"])
+    assert mesh.is_volume and len(halves) == 2
+    seam = halves[0].bounds[1, 2]
+    for half, sign in zip(halves, (-1, 1)):
+        # Probe inside each half, avoiding the shared face at the seam.
+        origin = [0, 0, seam + sign]
+        directions = [[-1, 0, 0], [1, 0, 0], [0, 0, sign], [0, -1, 0], [0, 1, 0]]
+        hits, rays, _ = half.ray.intersects_location(
+            [origin] * len(directions), directions, multiple_hits=False
+        )
+        assert sorted(rays) == [0, 1, 2, 3]  # Open at the top.
+        left, right, back, floor = hits[np.argsort(rays)]
+        assert np.allclose([left[0], right[0]], [-width / 2 - 1, width / 2 + 1])
+        assert np.isclose(abs(back[2] - seam), depth / 2 + 1)
+        engagement = half.bounds[1, 1] - floor[1]
+        assert np.isclose(engagement, engagement_mm, atol=0.02)
+        assert np.isclose(engagement / length, 0.5, atol=0.015)
+        assert np.isclose(floor[1], part["assembly_details"]["translation_mm"][1])
 
 
 def test_quarter_inch_pocket_floors_in_exported_meshes():

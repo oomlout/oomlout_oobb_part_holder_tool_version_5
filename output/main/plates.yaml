@@ -1,7 +1,7 @@
 project: OOBB tool holders
 source_paths_relative_to: repository root
 max_plates_per_file: 9
-total_plates: 70
+total_plates: 72
 files:
 - file: working.3mf
   sha256: 3f8c971634623160810d87ac253df8f4503e496c426c81ef98073281bacc889f
@@ -682,7 +682,7 @@ files:
     printed_pieces: 2
     notes: Two prints of the holder half.
 - file: working_6.3mf
-  sha256: 21914ac0864330f1f85f6eb0348aa027d598bb11808c525fcf76dae8e192d84c
+  sha256: 06f8b94e2267fb4b5f64b8b6bea4af80defcefcc344ce49a47180573019c390e
   plates:
   - plate: 1
     catalogue_plate: 46
@@ -729,6 +729,21 @@ files:
     notes: Two prints of the holder half.
   - plate: 4
     catalogue_plate: 49
+    part_id: oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28
+    name: pliers locking stanley fmht0 75467 1 place 7x7x28
+    source_stls:
+    - parts/oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28/3dpr.stl
+    source_sha256:
+    - 1aee5646628590a531a4cf9926efd68e164b52d0c0e40934c757166aca30e991
+    objects:
+    - name: pliers locking stanley fmht0 75467 1 place 7x7x28 - half 1
+      filament: 1
+    - name: pliers locking stanley fmht0 75467 1 place 7x7x28 - half 2
+      filament: 1
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 5
+    catalogue_plate: 50
     part_id: oobb_part_holder_tool_pliers_needle_nose_130mm_1_place_5x5x12
     name: pliers needle nose 130mm 1 place 5x5x12
     source_stls:
@@ -742,8 +757,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 5
-    catalogue_plate: 50
+  - plate: 6
+    catalogue_plate: 51
     part_id: oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31
     name: screwdriver picquic teeny turner 1 place 3x3x31
     source_stls:
@@ -757,8 +772,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 6
-    catalogue_plate: 51
+  - plate: 7
+    catalogue_plate: 52
     part_id: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m1d5_1_place_3x5x20
     name: screwdriver precision tall hex 60mm m1d5 1 place 3x5x20
     source_stls:
@@ -772,8 +787,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 7
-    catalogue_plate: 52
+  - plate: 8
+    catalogue_plate: 53
     part_id: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2_1_place_3x5x20
     name: screwdriver precision tall hex 60mm m2 1 place 3x5x20
     source_stls:
@@ -787,8 +802,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 8
-    catalogue_plate: 53
+  - plate: 9
+    catalogue_plate: 54
     part_id: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_1_place_3x5x20
     name: screwdriver precision tall hex 60mm m2d5 1 place 3x5x20
     source_stls:
@@ -802,8 +817,11 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 9
-    catalogue_plate: 54
+- file: working_7.3mf
+  sha256: 7e5336227f83f0845ff0a81ce2a8346cb23ec8ecc17408612d7f755db14d6ba5
+  plates:
+  - plate: 1
+    catalogue_plate: 55
     part_id: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_2_place_5x5x20
     name: screwdriver precision tall hex 60mm m2d5 2 place 5x5x20
     source_stls:
@@ -817,11 +835,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-- file: working_7.3mf
-  sha256: 2ad9832d436ccab2b04dd64caca4c490d3a8a888203c85e7160583e72417b69d
-  plates:
-  - plate: 1
-    catalogue_plate: 55
+  - plate: 2
+    catalogue_plate: 56
     part_id: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_4_place_7x5x20
     name: screwdriver precision tall hex 60mm m2d5 4 place 7x5x20
     source_stls:
@@ -835,8 +850,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 2
-    catalogue_plate: 56
+  - plate: 3
+    catalogue_plate: 57
     part_id: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20
     name: screwdriver precision tall hex 60mm m2d5 5 place 9x5x20
     source_stls:
@@ -850,8 +865,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 3
-    catalogue_plate: 57
+  - plate: 4
+    catalogue_plate: 58
     part_id: oobb_part_holder_tool_screwdriver_quikpik_200mm_with_knife_5x5x38
     name: screwdriver quikpik 200mm with knife 5x5x38
     source_stls:
@@ -865,8 +880,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: One left half and one right half from the supplied STL.
-  - plate: 4
-    catalogue_plate: 58
+  - plate: 5
+    catalogue_plate: 59
     part_id: oobb_part_holder_tool_side_cutters_generic_110mm_1_place_5x5x13
     name: side cutters generic 110mm 1 place 5x5x13
     source_stls:
@@ -880,8 +895,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 5
-    catalogue_plate: 59
+  - plate: 6
+    catalogue_plate: 60
     part_id: oobb_part_holder_tool_spanner_m10_1_place_3x5x9
     name: spanner m10 1 place 3x5x9
     source_stls:
@@ -895,8 +910,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 6
-    catalogue_plate: 60
+  - plate: 7
+    catalogue_plate: 61
     part_id: oobb_part_holder_tool_spanner_m10_2_place_5x5x9
     name: spanner m10 2 place 5x5x9
     source_stls:
@@ -910,8 +925,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 7
-    catalogue_plate: 61
+  - plate: 8
+    catalogue_plate: 62
     part_id: oobb_part_holder_tool_spanner_m10_3_place_7x5x9
     name: spanner m10 3 place 7x5x9
     source_stls:
@@ -925,8 +940,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 8
-    catalogue_plate: 62
+  - plate: 9
+    catalogue_plate: 63
     part_id: oobb_part_holder_tool_spanner_m10_4_place_9x5x9
     name: spanner m10 4 place 9x5x9
     source_stls:
@@ -940,8 +955,11 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 9
-    catalogue_plate: 63
+- file: working_8.3mf
+  sha256: 38095f195537e5c9745ff9ce13a16b461affc19a10940c9013094ebc05a0ef0e
+  plates:
+  - plate: 1
+    catalogue_plate: 64
     part_id: oobb_part_holder_tool_spanner_m13_1_place_3x5x10
     name: spanner m13 1 place 3x5x10
     source_stls:
@@ -955,11 +973,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-- file: working_8.3mf
-  sha256: f6a1d7ad8caefb01b86d414ce19e18947952587451e3c0267627d4127f27aec4
-  plates:
-  - plate: 1
-    catalogue_plate: 64
+  - plate: 2
+    catalogue_plate: 65
     part_id: oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10
     name: spanner m13 m10 m8 m7 4 place 9x5x10
     source_stls:
@@ -973,8 +988,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: One left half and one right half from the supplied STL.
-  - plate: 2
-    catalogue_plate: 65
+  - plate: 3
+    catalogue_plate: 66
     part_id: oobb_part_holder_tool_spanner_m21_1_place_5x5x12
     name: spanner m21 1 place 5x5x12
     source_stls:
@@ -988,8 +1003,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 3
-    catalogue_plate: 66
+  - plate: 4
+    catalogue_plate: 67
     part_id: oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5
     name: spanner m7 1 place 3x5x6d5
     source_stls:
@@ -1003,8 +1018,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 4
-    catalogue_plate: 67
+  - plate: 5
+    catalogue_plate: 68
     part_id: oobb_part_holder_tool_spanner_m8_1_place_3x5x7d5
     name: spanner m8 1 place 3x5x7d5
     source_stls:
@@ -1018,8 +1033,23 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 5
-    catalogue_plate: 68
+  - plate: 6
+    catalogue_plate: 69
+    part_id: oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30
+    name: stapler draper 8692 1 place 9x6x30
+    source_stls:
+    - parts/oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30/3dpr.stl
+    source_sha256:
+    - 5384b300b2253e576555dd27969e9acee5dfaf2bef8927709913a971fc8a7da7
+    objects:
+    - name: stapler draper 8692 1 place 9x6x30 - half 1
+      filament: 1
+    - name: stapler draper 8692 1 place 9x6x30 - half 2
+      filament: 1
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 7
+    catalogue_plate: 70
     part_id: oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44
     name: tape measure stanley 1 30 696 1 place 7x3x44
     source_stls:
@@ -1033,8 +1063,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 6
-    catalogue_plate: 69
+  - plate: 8
+    catalogue_plate: 71
     part_id: oobb_part_holder_tool_timer_round_80mm_1_place_7x3x34
     name: timer round 80mm 1 place 7x3x34
     source_stls:
@@ -1048,8 +1078,8 @@ files:
       filament: 1
     printed_pieces: 2
     notes: Two prints of the holder half.
-  - plate: 7
-    catalogue_plate: 70
+  - plate: 9
+    catalogue_plate: 72
     part_id: oobb_part_holder_tool_wire_strippers_generic_120mm_1_place_5x5x13
     name: wire strippers generic 120mm 1 place 5x5x13
     source_stls:
@@ -1128,8 +1158,8 @@ makerworld:
     description: Catalogue plates 55–63. PLA, 0.2 mm layers, 2 walls and 15% grid
       infill.
   - file: working_8.3mf
-    name: OOBB tool holders · 64–70
-    description: Catalogue plates 64–70. PLA, 0.2 mm layers, 2 walls and 15% grid
+    name: OOBB tool holders · 64–72
+    description: Catalogue plates 64–72. PLA, 0.2 mm layers, 2 walls and 15% grid
       infill.
 format: oobb-print-projects-v1
 scope: catalogue
@@ -1138,49 +1168,49 @@ template_sha256: 4f5a98ccc73ffe484d7ae64fcaf74afc25e3aa2cce30a7c93b0283bd32b3055
 slice_validation:
 - file: working.3mf
   sha256: 3f8c971634623160810d87ac253df8f4503e496c426c81ef98073281bacc889f
-  slicer: Bambu Studio 02.09.02.62
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3421782
+    gcode_bytes: 3422379
     warnings: ''
   - plate: 2
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 4958799
+    gcode_bytes: 4953201
     warnings: ''
   - plate: 3
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2821984
+    gcode_bytes: 2820567
     warnings: ''
   - plate: 4
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2843062
+    gcode_bytes: 2842762
     warnings: ''
   - plate: 5
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1352289
+    gcode_bytes: 1353304
     warnings: ''
   - plate: 6
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2239368
+    gcode_bytes: 2235369
     warnings: ''
   - plate: 7
     objects: 2
@@ -1194,247 +1224,247 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3328582
+    gcode_bytes: 3333466
     warnings: ''
   - plate: 9
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3013752
+    gcode_bytes: 3014897
     warnings: ''
 - file: working_2.3mf
   sha256: 93aa23a8eff76118c726aadde8240f855f5ca23e444508c6d7d864bf729c9091
-  slicer: Bambu Studio 02.09.02.62
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3636501
+    gcode_bytes: 3637504
     warnings: ''
   - plate: 2
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 4183739
+    gcode_bytes: 4182640
     warnings: ''
   - plate: 3
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3175778
+    gcode_bytes: 3175210
     warnings: ''
   - plate: 4
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3854270
+    gcode_bytes: 3852806
     warnings: ''
   - plate: 5
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 4489198
+    gcode_bytes: 4481729
     warnings: ''
   - plate: 6
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 4425864
+    gcode_bytes: 4424372
     warnings: ''
   - plate: 7
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 5729910
+    gcode_bytes: 5729683
     warnings: ''
   - plate: 8
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 7044570
+    gcode_bytes: 7041907
     warnings: ''
   - plate: 9
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 9265213
+    gcode_bytes: 9265105
     warnings: ''
 - file: working_3.3mf
   sha256: 217ed9e26d86de00198699a7124b81184371a6210b37c3b13953a58f3332cce1
-  slicer: Bambu Studio 02.09.02.62
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 15187351
+    gcode_bytes: 15185321
     warnings: ''
   - plate: 2
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 14256507
+    gcode_bytes: 14243328
     warnings: ''
   - plate: 3
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 24067380
+    gcode_bytes: 24070329
     warnings: ''
   - plate: 4
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 18947854
+    gcode_bytes: 18939246
     warnings: ''
   - plate: 5
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 32327760
+    gcode_bytes: 32337397
     warnings: ''
   - plate: 6
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 5583820
+    gcode_bytes: 5580607
     warnings: ''
   - plate: 7
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 6412620
+    gcode_bytes: 6413360
     warnings: ''
   - plate: 8
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2691652
+    gcode_bytes: 2691195
     warnings: ''
   - plate: 9
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2696701
+    gcode_bytes: 2696029
     warnings: ''
 - file: working_4.3mf
   sha256: 07bc37972e20aa3e9b4683ed7711981e519566b336edb6152f2a2d61515edf88
-  slicer: Bambu Studio 02.09.02.62
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 4423456
+    gcode_bytes: 4423375
     warnings: ''
   - plate: 2
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2152665
+    gcode_bytes: 2152820
     warnings: ''
   - plate: 3
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 4128857
+    gcode_bytes: 4130116
     warnings: ''
   - plate: 4
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 4085924
+    gcode_bytes: 4084915
     warnings: ''
   - plate: 5
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 7053210
+    gcode_bytes: 7055818
     warnings: ''
   - plate: 6
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3093741
+    gcode_bytes: 3092911
     warnings: ''
   - plate: 7
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 5502184
+    gcode_bytes: 5512364
     warnings: ''
   - plate: 8
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2588770
+    gcode_bytes: 2583305
     warnings: ''
   - plate: 9
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 5036909
+    gcode_bytes: 5035008
     warnings: ''
 - file: working_5.3mf
   sha256: 7e07d386d0aa8e42612f5c4f219a76b5a9768393e5cfa555fac7795f462a58d1
-  slicer: Bambu Studio 02.09.02.62
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2926633
+    gcode_bytes: 2923338
     warnings: ''
   - plate: 2
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3494784
+    gcode_bytes: 3495158
     warnings: ''
   - plate: 3
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 5169824
+    gcode_bytes: 5169656
     warnings: ''
   - plate: 4
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 5785790
+    gcode_bytes: 5786510
     warnings: ''
   - plate: 5
     objects: 2
@@ -1448,213 +1478,227 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3238857
+    gcode_bytes: 3238379
     warnings: ''
   - plate: 7
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3745356
+    gcode_bytes: 3747985
     warnings: ''
   - plate: 8
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 4702058
+    gcode_bytes: 4703573
     warnings: ''
   - plate: 9
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 5215150
+    gcode_bytes: 5215092
     warnings: ''
 - file: working_6.3mf
-  sha256: 21914ac0864330f1f85f6eb0348aa027d598bb11808c525fcf76dae8e192d84c
-  slicer: Bambu Studio 02.09.02.62
+  sha256: 06f8b94e2267fb4b5f64b8b6bea4af80defcefcc344ce49a47180573019c390e
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 5674986
+    gcode_bytes: 5684410
     warnings: ''
   - plate: 2
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 11810109
+    gcode_bytes: 11809869
     warnings: ''
   - plate: 3
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2588427
+    gcode_bytes: 2582965
     warnings: ''
   - plate: 4
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2836412
+    gcode_bytes: 8369711
     warnings: ''
   - plate: 5
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2980020
+    gcode_bytes: 2835609
     warnings: ''
   - plate: 6
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3241072
+    gcode_bytes: 2980108
     warnings: ''
   - plate: 7
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3240895
+    gcode_bytes: 3239996
     warnings: ''
   - plate: 8
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3232106
+    gcode_bytes: 3239821
     warnings: ''
   - plate: 9
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 4090142
+    gcode_bytes: 3231806
     warnings: ''
 - file: working_7.3mf
-  sha256: 2ad9832d436ccab2b04dd64caca4c490d3a8a888203c85e7160583e72417b69d
-  slicer: Bambu Studio 02.09.02.62
+  sha256: 7e5336227f83f0845ff0a81ce2a8346cb23ec8ecc17408612d7f755db14d6ba5
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 5283935
+    gcode_bytes: 4088221
     warnings: ''
   - plate: 2
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 5927864
+    gcode_bytes: 5281664
     warnings: ''
   - plate: 3
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 6726458
+    gcode_bytes: 5926325
     warnings: ''
   - plate: 4
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2671946
+    gcode_bytes: 6726757
     warnings: ''
   - plate: 5
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2211166
+    gcode_bytes: 2672357
     warnings: ''
   - plate: 6
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2761162
+    gcode_bytes: 2209774
     warnings: ''
   - plate: 7
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3250454
+    gcode_bytes: 2762027
     warnings: ''
   - plate: 8
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3759987
+    gcode_bytes: 3248224
     warnings: ''
   - plate: 9
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1608979
+    gcode_bytes: 3757983
     warnings: ''
 - file: working_8.3mf
-  sha256: f6a1d7ad8caefb01b86d414ce19e18947952587451e3c0267627d4127f27aec4
-  slicer: Bambu Studio 02.09.02.62
+  sha256: 38095f195537e5c9745ff9ce13a16b461affc19a10940c9013094ebc05a0ef0e
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 4157395
+    gcode_bytes: 1606096
     warnings: ''
   - plate: 2
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3117739
+    gcode_bytes: 4157992
     warnings: ''
   - plate: 3
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1712376
+    gcode_bytes: 3117364
     warnings: ''
   - plate: 4
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1895285
+    gcode_bytes: 1710134
     warnings: ''
   - plate: 5
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 6760792
+    gcode_bytes: 1895975
     warnings: ''
   - plate: 6
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 5281688
+    gcode_bytes: 8901501
     warnings: ''
   - plate: 7
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2699057
+    gcode_bytes: 6761976
+    warnings: ''
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5282158
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2698017
     warnings: ''

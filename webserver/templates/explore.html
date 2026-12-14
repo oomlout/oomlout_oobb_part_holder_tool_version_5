@@ -4,10 +4,10 @@
 {% block page_title %}Explore Parts{% endblock %}
 
 {% block content %}
-  <section class="hero-panel">
+  <section class="explore-heading">
     <div class="hero-panel__copy">
-      <p class="eyebrow">Catalogue</p>
-      <h2 class="page-title">Explore Parts</h2>
+      <h1 class="page-title">Tool holders</h1>
+      <a class="button" href="{{ url_for('holders.new') }}">+ New holder</a>
     </div>
     <form class="explore-toolbar" method="get" action="{{ url_for('explore.explore') }}">
       <div class="explore-toolbar__search">
@@ -20,7 +20,7 @@
           type="search"
           name="q"
           value="{{ query }}"
-          placeholder="search current path"
+          placeholder="Search holders by tool, model or size" aria-label="Search holders"
           autocomplete="off"
         >
       </div>
@@ -43,7 +43,7 @@
       <div class="explore-toolbar__footer">
         <div class="hero-panel__meta">
           <span class="hero-count"><span class="hero-count__number" id="visible-count">{{ parts|length }}</span> visible</span>
-          <span class="hero-count"><span class="hero-count__number">{{ all_parts|length }}</span> cached</span>
+          <span class="hero-count"><span class="hero-count__number">{{ all_parts|length }}</span> total</span>
         </div>
         <label class="field field--sort">
           <span class="field__label">Sort</span>
@@ -76,8 +76,13 @@
     <div id="taxonomy-panel-body" class="taxonomy-panel__body">
       {% if navigation.selected %}
         <div class="chip-row chip-row--dense taxonomy-panel__selected">
+          <a class="chip" href="{{ navigation.root_url }}">All holders</a>
           {% for pair in navigation.selected %}
-            <a class="chip chip--active chip--depth-{{ pair.index }}" href="{{ pair.url }}">{{ pair.label }}</a>
+            <span class="chip chip--active chip--depth-{{ pair.index }}">
+              <a href="{{ pair.url }}">{{ pair.label }}</a>
+              <a class="taxonomy-remove" href="{{ pair.remove_url }}"
+                 title="Remove {{ pair.label }} filter" aria-label="Remove {{ pair.label }} filter">×</a>
+            </span>
           {% endfor %}
         </div>
       {% endif %}
@@ -134,36 +139,35 @@
                 <img
                   class="result-row__image"
                   src="{{ part_image_url(part.id, part.preview_file, preset='explore_thumb') }}"
-                  srcset="{{ part_image_url(part.id, part.preview_file, width=108, height=108) }} 1x, {{ part_image_url(part.id, part.preview_file, width=216, height=216) }} 2x"
-                  sizes="54px"
                   alt="{{ part.name }}"
-                  width="108"
-                  height="108"
+                  width="160"
+                  height="90"
                   loading="lazy"
                   decoding="async"
                 >
               </a>
             {% else %}
-              <div class="result-row__image result-row__image--empty">No Preview</div>
+              <div class="result-row__image result-row__image--empty">{{ "Building…" if part.building else "No Preview" }}</div>
             {% endif %}
           </div>
 
           <div class="result-row__identity">
             <h3 class="result-row__title">
-              <a href="{{ url_for('parts.part_detail', part_id=part.id) }}">{{ part.name }}</a>
+              <a href="{{ url_for('parts.part_detail', part_id=part.id) }}">{{ part.data.title or part.name }}</a>
             </h3>
             <p class="result-row__id">{{ part.id }}</p>
+            {% if part.data.width and part.data.height and part.data.depth %}
+            <p class="result-row__taxonomy">{{ part.data.layout|replace('_', ' ') }} · {{ part.data.width }} × {{ part.data.height }} grid · {{ part.data.depth }} mm deep</p>
+            {% else %}
             <p class="result-row__taxonomy">{{ part.taxonomy_breadcrumb or "No taxonomy path yet" }}</p>
-            <div class="meta-pill-row result-row__meta">
-              <span class="meta-pill meta-pill--images">{{ part.image_count }} images</span>
-              <span class="meta-pill meta-pill--files">{{ part.file_count }} files</span>
-              <span class="meta-pill">{{ part.source_label }}</span>
-            </div>
+            {% endif %}
           </div>
 
           <div class="result-row__actions">
             <a class="button button--ghost button--small" href="{{ url_for('parts.part_detail', part_id=part.id) }}">Open</a>
-            {% if part.preview_file %}
+            {% if part.has_print_project %}
+              <a class="button button--ghost button--small" href="{{ url_for('parts.part_file', part_id=part.id, relative_path='working.3mf') }}">3MF</a>
+            {% elif part.preview_file %}
               <a
                 class="button button--ghost button--small"
                 href="{{ url_for('parts.part_file', part_id=part.id, relative_path=part.preview_file) }}"

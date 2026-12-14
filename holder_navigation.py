@@ -60,6 +60,10 @@ def assembly_instructions(**kwargs):
     recipe = part["assembly_details"]
     assembly = ROOT / "parts" / part["id"] / "assembly"
     source_file = ROOT / "source_file" / "tool_models" / recipe["tool_id"] / "source.json"
+    tool_link = f"[OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/{recipe['tool_id']})"
+    if "box_config" in part:
+        source_file = assembly.parent / "tool_box" / "source.json"
+        tool_link = f"Tool OOMP ID `{recipe['tool_id']}`."
     source = json.loads(source_file.read_text(encoding="utf-8"))
     single_piece = part["construction"]["mode"] in ("block", "stand")
     placement = " Place the holder upright with its openings facing up." if single_piece else " The dark teal half sits against the wall and the light teal half faces the room."
@@ -85,7 +89,7 @@ def assembly_instructions(**kwargs):
     lines.extend([
         "",
         f"{source['model_note']} The digital model was checked against the printed holder. Physical fit remains unverified. "
-        f"[OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/{recipe['tool_id']})",
+        + tool_link,
     ])
     for extra in recipe.get("additional_tools", []):
         extra_file = ROOT / "source_file" / "tool_models" / extra["tool_id"] / "source.json"
@@ -110,6 +114,7 @@ def part_page(**kwargs):
     guide_holders = kwargs.get("guide_holders", [])
     title = part["title"]
     layout = part["layout"].replace("_", " ")
+    fit_note = " " + part["fit_note"] if part.get("fit_note") else ""
     depth = part["depth"]
     stand = part["body_style"] == "stand"
     block = part["body_style"] == "bit_block"
@@ -129,8 +134,10 @@ def part_page(**kwargs):
         instruction = "Print the supplied two-body layout once. Move the right-hand half onto the left-hand half, keeping the pocket faces together and the openings aligned."
     if "bottom_m6_clearance_mm" in part:
         instruction += f" The pocket floors stop {part['bottom_m6_clearance_mm']:g} mm above the rim of the bottom M6 mounting holes."
-    if block or part["profile"] == "four_spanners":
+    if block or part["profile"] == "four_spanners" or part.get("assembly_details", {}).get("model_kind") == "box":
         source = relative(folder, ROOT / "working_oomp_populate.py")
+    if "box_config" in part:
+        source = relative(folder, ROOT / "config" / part["id"] / "working.yaml")
     guide_index = relative(folder, ROOT / "README.md") + "#assembly"
     if part.get("assembly_details"):
         assembly = canonical / "assembly"
@@ -152,7 +159,7 @@ def part_page(**kwargs):
 
 ## Summary
 
-OOBB {part['tool_type'].replace('_', ' ')} holder · {layout}.
+OOBB {part['tool_type'].replace('_', ' ')} holder · {layout}.{fit_note}
 
 {PROJECT_ORIGIN}
 
@@ -307,8 +314,8 @@ def publish_catalogue(**kwargs):
 
 The combined editable Bambu Studio projects and [print summary](output/main/README.md)
 are in [`output/main/`](output/main/). Use the table to find your holder's
-numbered 3MF and local plate. Each plate prints one complete holder, and each
-file holds up to nine plates.
+numbered 3MF and local plate. If a holder spans two plates, print both once.
+Each file holds up to nine plates.
 
 {profiles}
 

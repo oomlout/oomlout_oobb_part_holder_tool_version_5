@@ -24,6 +24,9 @@ def main(**kwargs):
         for field in ("id", "directory", "md5", "md5_6", "md5_6_alpha"):
             part[field] = result[field]
         write_file(destination / "working.yaml", yaml.safe_dump(part, sort_keys=False, allow_unicode=True))
+        if "box_config" in part:
+            from holder_config import materialize_box
+            materialize_box(destination, part["box_config"])
 
 
 load_parts = main

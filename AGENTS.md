@@ -1,5 +1,10 @@
 # OOBB tool-holder publishing
 
+The explorer's [box holder definitions](config/README.md) live in
+`config/<full-holder-id>/working.yaml`. Keep the preview and populate stage
+on the same sizing rules in `holder_config.py`. Preserve these definitions
+and their local fit references when updating the built-in catalogue.
+
 1. Edit active designs and assembly actions in `working_oomp_populate.py`.
    Follow the catalogue order in `parts_source/catalogue.txt`.
    Run `python working.py` to build the catalogue, or add `--filter` with

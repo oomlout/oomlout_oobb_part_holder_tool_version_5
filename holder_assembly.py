@@ -133,9 +133,12 @@ def publish_book(**kwargs):
     part = kwargs["part"]
     output = kwargs["output"]
     recipe = part["assembly_details"]
-    reference = REFERENCES / recipe["tool_id"]
+    local_box = "box_config" in part
+    reference = folder / "tool_box" if local_box else REFERENCES / recipe["tool_id"]
     source = json.loads((reference / "source.json").read_text(encoding="utf-8"))
     source_url = "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/" + source["id"]
+    if local_box:
+        source_url = "https://github.com/oomlout/" + ROOT.name + "/tree/main/config/" + part["id"]
     fit = kwargs["fit"]
     quantity = len(recipe.get("instance_offsets_mm", recipe.get("instance_x_mm", [0])))
     single_piece = part["construction"]["mode"] in ("block", "stand")
@@ -152,13 +155,18 @@ def publish_book(**kwargs):
             "id": source["id"],
             "name": recipe.get("primary_label", recipe["label"]),
             "quantity": quantity,
+            "identity_source": source_url,
+        },
+    }
+    if not local_box:
+        parts["tool"].update({
             "md5": source["md5"],
             "md5_6_alpha": source["md5_6_alpha"],
             "short_label": "oom.lt/a/" + source["md5_6_alpha"],
             "short_url": "https://oom.lt/a/" + source["md5_6_alpha"],
-            "identity_source": source_url,
-        },
-    }
+        })
+    else:
+        fit["physical_fit"] = "Unverified. The digital check uses a dimensioned box."
     for extra in recipe.get("additional_tools", []):
         extra_source = json.loads((REFERENCES / extra["tool_id"] / "source.json").read_text(encoding="utf-8"))
         extra_url = "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/" + extra_source["id"]
@@ -209,7 +217,7 @@ def publish_book(**kwargs):
         "book": {
             "cover_title": title,
             "cover_subtitle": "Loading the tool holder" if single_piece else "Assembling the two halves and loading the tool",
-            "project_name": ROOT.name + " / OOMP tool reference",
+            "project_name": ROOT.name + (" / Holder configuration" if local_box else " / OOMP tool reference"),
             "project_url": source_url,
             "details_title": "Tool and holder",
             "details": details,
@@ -269,7 +277,7 @@ AI-generated CAD images and instructions. Errors possible.
 
 ## Model and fit
 
-{source['model_note']} The illustrated pose was checked against the production STL at the original model scale. Physical fit remains unverified. [OOMP tool record]({source_url})
+{source['model_note']} The illustrated pose was checked against the production STL at the original model scale. Physical fit remains unverified. [{"Holder configuration" if local_box else "OOMP tool record"}]({source_url})
 
 {extra_notes}
 
@@ -299,7 +307,7 @@ def build_assemblies(**kwargs):
         recipe = part.get("assembly_details")
         if not recipe:
             continue
-        reference = REFERENCES / recipe["tool_id"]
+        reference = folder / "tool_box" if "box_config" in part else REFERENCES / recipe["tool_id"]
         assets = [folder/"3dpr.stl", reference/"working.glb", reference/"working.stl", reference/"source.json",
                   REFERENCES/"oomlout-LOGO-unshaded-vector.svg"]
         for extra in recipe.get("additional_tools", []):
@@ -329,9 +337,14 @@ def build_assemblies(**kwargs):
                 path = work / f"layer_{number}.stl"
                 write_file(path, layer.export(file_type="stl"))
                 sources.append(str(path))
+            # Blender's file picker can reject long Windows paths. Stage the
+            # generated box beside the two STL layers, keeping its full ID on disk.
+            tool_glb = reference / "working.glb"
+            if "box_config" in part:
+                tool_glb = Path(shutil.copyfile(tool_glb, work / "tool.glb"))
             job = {
                 "sources": sources,
-                "tool": str(reference/"working.glb"),
+                "tool": str(tool_glb),
                 "output": str(output/"render/raw"),
                 "recipe": recipe,
                 "additional_tools": {

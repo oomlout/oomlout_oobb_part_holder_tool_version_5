@@ -15,6 +15,8 @@ def run(**kwargs):
     import working_cad
     selected_solidcraft = working_cad.solidcraft_mode(kwargs.get("run_solidcraft", False))
     native_context = dict(kwargs.pop("solidcraft_context", None) or {})
+    if kwargs.get("filter"):
+        native_context.setdefault("part_filter", kwargs["filter"])
     if selected_solidcraft == "working_scad":
         native_context["recipe_source"] = "working_scad"
     native_context["export_extras"] = kwargs.pop("export_extras", native_context.get("export_extras", False))

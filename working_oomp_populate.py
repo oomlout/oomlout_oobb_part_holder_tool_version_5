@@ -3,12 +3,31 @@ from contextlib import chdir
 from copy import deepcopy
 
 from holder_catalogue import ROOT, write_file
+from holder_config import configured_holders, declare
 from oomp_populate_helper import write_extras
 
 
 def get_profiles(**kwargs):
     """Negative tool envelopes. Each position locates the start of its extrusion."""
+    pliers_profile = []
+    pliers_profile.append({
+        "shape": "polygon",
+        "pos": [0, -40.25, 1],
+        "rot": [0, 0, 0],
+        "points": [[-38.5, 0], [-38.5, 96], [38.5, 96], [38.5, 0]],
+        "h": 24,
+    })
+    stapler_profile = []
+    stapler_profile.append({
+        "shape": "polygon",
+        "pos": [0, -32.75, 1],
+        "rot": [0, 0, 0],
+        "points": [[-51, 0], [-51, 80], [51, 80], [51, 0]],
+        "h": 26,
+    })
     return {
+        "tool_pliers_locking_stanley_fmht0_75467": pliers_profile,
+        "tool_stapler_draper_8692": stapler_profile,
         "sharpie_style_13mm": [
             {
                 "shape": "cylinder",
@@ -1569,6 +1588,40 @@ def get_options(**kwargs):
     ]
 
 
+    options.append({
+        "tool_type": "pliers",
+        "model": "locking_stanley_fmht0_75467",
+        "title": "Stanley FATMAX straight-jaw locking pliers, 180 mm",
+        "fit_note": (
+            "The 77 × 24 mm opening gives 1 mm clearance on each side of the 75 × 180 × 22 mm box. "
+            "The pocket supports 92.25 mm of the length, leaving about 88 mm above the rim."
+        ),
+        "layout": "1_place",
+        "width": 7,
+        "height": 7,
+        "depth": 28,
+        "profile": "tool_pliers_locking_stanley_fmht0_75467",
+        "body_style": "vertical_v4",
+        "bottom_m6_clearance_mm": 1.5,
+        "source_id": "tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467",
+    })
+    options.append({
+        "tool_type": "stapler",
+        "model": "draper_8692",
+        "title": "Draper 8692 stapler",
+        "fit_note": (
+            "The 102 × 26 mm opening leaves 1 mm on each side of the upright 100 × 24 mm tool. "
+            "The pocket holds 77.25 mm of its 155 mm length, leaving about half above the rim."
+        ),
+        "layout": "1_place",
+        "width": 9,
+        "height": 6,
+        "depth": 30,
+        "profile": "tool_stapler_draper_8692",
+        "body_style": "vertical_v4",
+        "bottom_m6_clearance_mm": 1.5,
+        "source_id": "tool_stapler_draper_8692",
+    })
     short_bit_holders = [
         {**option, "height": 2}
         for option in options
@@ -1580,6 +1633,28 @@ def get_options(**kwargs):
 def get_tool_assemblies(**kwargs):
     """Rigid transforms from OOMP tool coordinates to the printable holder, in mm."""
     assemblies = {
+        "locking_stanley_fmht0_75467": {
+            "tool_id": "tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467",
+            "model_kind": "box",
+            "layout": "1_place",
+            "label": "Stanley locking pliers",
+            "translation_mm": [-37.5, -40.25, 2],
+            "rotation_deg": [0, 0, 0],
+            "withdraw_mm": 105,
+            "alignment": "Hold the closed pliers upright with the jaws down and the broad side parallel to the wall.",
+            "check": "Rest the jaws on the pocket floor. Leave the handles above the rim.",
+        },
+        "draper_8692": {
+            "tool_id": "tool_stapler_draper_8692",
+            "model_kind": "box",
+            "layout": "1_place",
+            "label": "Draper 8692 stapler",
+            "translation_mm": [50, -32.75, 2],
+            "rotation_deg": [0, 0, 90],
+            "withdraw_mm": 90,
+            "alignment": "Hold the stapler upright with its 155 mm length vertical and its broad side parallel to the wall.",
+            "check": "Seat the stapler on the pocket floor. About half its length should project above the holder.",
+        },
         "oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66": {
             "tool_id": "tool_side_cutters_110_mm_length_red",
             "model_kind": "photo_reference",
@@ -2702,6 +2777,7 @@ def get_tool_assemblies(**kwargs):
 
 def get_loading_steps(**kwargs):
     tool = kwargs["tool"]
+    withdraw_mm = tool.get("withdraw_mm", 70)
     quantity = len(tool.get("instance_offsets_mm", tool.get("instance_x_mm", [0])))
     if "custom_steps" in tool:
         return deepcopy(tool["custom_steps"])
@@ -2749,7 +2825,7 @@ def get_loading_steps(**kwargs):
             "action": "Bring the halves together until their rims meet. " + tool["alignment"],
             "add": ["tool"] * quantity + [extra["key"] for extra in tool.get("additional_tools", [])],
             "upper_lift_mm": 0,
-            "withdraw_mm": 70,
+            "withdraw_mm": withdraw_mm,
         },
         {
             "key": "step_04",
@@ -2802,9 +2878,14 @@ def get_construction(**kwargs):
 
 def main(**kwargs):
     selected = kwargs.get("filter", "")
-    profiles = kwargs.get("profiles", get_profiles())
-    options = kwargs.get("options", get_options())
-    assemblies = kwargs.get("assemblies", get_tool_assemblies())
+    profiles = dict(kwargs.get("profiles", get_profiles()))
+    options = list(kwargs.get("options", get_options()))
+    assemblies = dict(kwargs.get("assemblies", get_tool_assemblies()))
+    for design in configured_holders(**kwargs):
+        option, profile, assembly = declare(design)
+        options.append(option)
+        profiles[option["profile"]] = profile
+        assemblies[design["oomp_id"]] = assembly
     geometry_defaults = {
         "oobb_type": "holder_tool",
         "run_scad": True,

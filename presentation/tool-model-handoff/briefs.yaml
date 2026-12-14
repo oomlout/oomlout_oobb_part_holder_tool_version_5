@@ -1,4 +1,6 @@
 # Keys match get_tools() in the OOMP populate declarations. Dimensions are mm.
+tool_pliers_locking_stanley_fmht0_75467: Use the supplied 75 × 180 × 22 mm box at full scale, with its 180 mm length vertical and the jaws down. Verify the 77 × 24 mm opening and about 92 mm engagement. The reference photo identifies the tool. Confirm the fit with a physical print.
+tool_stapler_draper_8692: Use the OOMP 155 × 100 × 24 mm bounding box at full scale. Stand the 155 mm length upright with the broad face parallel to the wall. The 102 × 26 mm opening gives 1 mm clearance per side and the pocket supports about 77.25 mm. Verify seating with the physical stapler before claiming a tested fit.
 sharpie_style_13mm: Reuse the 13 × 137 generic capped marker. Seat its narrow end in the vertical project's bores. Confirm the cap clears neighbouring copies in both staggered layers.
 tool_marker_sharpie: Reuse the existing capped Sharpie model. Check shoulder seating in the v4 single row and the bench stand separately. Keep its branded identity separate from the generic 13 mm model.
 tool_marker_bic_clear_lid: Identify the BIC variant from a sample or labelled source. Measure capped length, cap and barrel diameters, and clip projection. Use a clear or translucent cap material. Check clip clearance at the multi-place pitch.

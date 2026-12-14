@@ -47,6 +47,9 @@ def export_guides(**kwargs):
         "| Holder README | Print booklet | Tool model |", "| --- | --- | --- |",
     ]
     for identifier, folder, part in records():
+        if "box_config" in part:
+            # Locally measured boxes do not imply a published OOMP tool record.
+            continue
         recipe = part.get("assembly_details")
         buffer = io.BytesIO()
         with Image.open(folder/"3dpr_presentation.png") as img:

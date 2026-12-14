@@ -1,0 +1,16 @@
+{
+  "id": "tool_stapler_draper_8692",
+  "title": "Draper 8692 DIY Series stapler",
+  "model_kind": "box",
+  "model_note": "The box represents the user-supplied overall dimensions in X, Y and Z.",
+  "md5": "40e8ecfbffdbc69aa5ec59ab3f8d9a03",
+  "md5_6_alpha": "2j6cs",
+  "holders": [
+    {
+      "id": "oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30",
+      "layout": "1_place",
+      "quantity": 1,
+      "source_id": "tool_stapler_draper_8692"
+    }
+  ]
+}

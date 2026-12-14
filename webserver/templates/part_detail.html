@@ -173,24 +173,20 @@
   <section class="detail-hero">
     <div class="detail-hero__identity">
       <p class="eyebrow">Part</p>
-      <h1 class="page-title">{{ part.name }}</h1>
+      <h1 class="page-title">{{ part.data.title or part.name }}</h1>
+      {% if part.data.fit_note %}<p class="fit-note">{{ part.data.fit_note }}</p>{% endif %}
       {% if breadcrumb_links %}
         <nav class="detail-breadcrumb" aria-label="Part taxonomy" data-selectable-breadcrumb="true">
-          {% for crumb in breadcrumb_links %}
+          {% for crumb in part.taxonomy_pairs %}
             {% if not loop.first %}
               <span class="detail-breadcrumb__separator" aria-hidden="true">_</span>
             {% endif %}
-            <span class="detail-breadcrumb__text">{{ crumb.breadcrumb_text }}</span>
+            <span class="detail-breadcrumb__text">{{ crumb.value }}</span>
           {% endfor %}
         </nav>
       {% else %}
         <p class="detail-hero__breadcrumb">No taxonomy path yet</p>
       {% endif %}
-      <div class="meta-pill-row detail-hero__meta">
-        <span class="meta-pill meta-pill--images">{{ part.image_count }} images</span>
-        <span class="meta-pill meta-pill--files">{{ part.file_count }} files</span>
-        <span class="meta-pill">{{ part.source_label }}</span>
-      </div>
       <div class="chip-row chip-row--dense">
         {% for crumb in breadcrumb_links %}
           <a class="chip chip--depth-{{ crumb.index }}" href="{{ crumb.url }}">{{ crumb.breadcrumb_text }}</a>
@@ -201,7 +197,7 @@
 
   <section class="two-column">
     <article class="panel panel--dense panel--accent">
-      <h2 class="section-title">Primary Preview</h2>
+      <h2 class="section-title">Preview</h2>
       {% if previewable and previewable.endswith('.stl') %}
         <div class="preview-frame preview-frame--bold stl-viewer-frame">
           <canvas
@@ -239,10 +235,18 @@
       {% else %}
         <p class="empty-state">No previewable image found in this part folder yet.</p>
       {% endif %}
+      {% if part.has_print_project %}
+        <div class="form-controls">
+          <a class="button" href="{{ url_for('parts.part_file', part_id=part.id, relative_path='working.3mf') }}">Download 3MF</a>
+          {% if part.data.assembly_details %}
+            <a class="button button--ghost" href="{{ url_for('parts.part_file', part_id=part.id, relative_path='assembly/assembly_instructions.pdf') }}">Assembly PDF</a>
+          {% endif %}
+        </div>
+      {% endif %}
     </article>
 
     <article class="panel panel--dense">
-      <h2 class="section-title">File Inventory</h2>
+      <h2 class="section-title" id="files">Files</h2>
       <div class="detail-paths" aria-label="Part paths">
         <div class="detail-path">
           <span class="detail-path__label">Part Folder</span>

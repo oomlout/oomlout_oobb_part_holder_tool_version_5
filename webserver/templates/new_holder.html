@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}New holder | OOBB{% endblock %}
+{% block content %}
+<h1 class="page-title">New tool holder</h1>
+<div class="holder-layout">
+  <form id="holder-form" action="{{ url_for('holders.create') }}" method="post"
+        data-preview="{{ url_for('holders.preview') }}">
+    <fieldset id="holder-inputs">
+      <legend>Tool taxonomy</legend>
+      <label for="taxonomy">Comma-separated levels</label>
+      <input class="input" name="taxonomy" id="taxonomy" placeholder="tool, pliers, locking"
+             value="{{ request.args.get('taxonomy', '') }}" maxlength="200" required autocomplete="off">
+      <p class="hint">Start with the root and family. Leave a level empty between commas to skip it.</p>
+      <h2>Tool dimensions</h2>
+      <p class="hint">Measure the upright tool in millimetres. The rectangular cutout adds 1 mm clearance on each side.</p>
+      <div class="measurements">
+        {% for key, label, value in [('width','Width',75),('height','Height',180),('depth','Depth',22)] %}
+        <label>{{ label }} <span class="unit-field">
+          <input name="{{ key }}" class="input" type="number" min="1" max="10000" step="0.001" value="{{ request.args.get(key, value) }}" required>
+          <span>mm</span>
+        </span></label>
+        {% endfor %}
+      </div>
+      <h2><label for="coverage">Height covered</label></h2>
+      <div class="coverage-row">
+        <input aria-label="Height covered" type="range" min="1" max="100" value="{{ request.args.get('coverage', 50) }}" id="coverage-slider">
+        <span class="unit-field"><input class="input" type="number" name="coverage" id="coverage" min="0.001" max="100" step="0.001" required value="{{ request.args.get('coverage', 50) }}"><span>%</span></span>
+      </div>
+      <p class="hint" id="engagement"></p>
+    </fieldset>
+    <div class="form-controls">
+      <button class="button" id="build-holder" disabled>Save and build</button>
+      <button class="button button--ghost" type="reset">Reset</button>
+    </div>
+    <p id="build-status" role="status"></p>
+    <a id="view-part" hidden>Open holder files</a>
+  </form>
+  {% include "_holder_preview.html" %}
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='holder.js') }}"></script>{% endblock %}
+

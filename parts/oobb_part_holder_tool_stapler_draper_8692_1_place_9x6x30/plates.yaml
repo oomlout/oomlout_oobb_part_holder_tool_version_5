@@ -1,0 +1,56 @@
+project: stapler draper 8692 1 place 9x6x30
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 2250698bf21f53235b04339286d78fb5cf3824093e4572c81c345a0628737fe2
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30
+    name: stapler draper 8692 1 place 9x6x30
+    source_stls:
+    - parts/oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30/3dpr.stl
+    source_sha256:
+    - 5384b300b2253e576555dd27969e9acee5dfaf2bef8927709913a971fc8a7da7
+    objects:
+    - name: stapler draper 8692 1 place 9x6x30 - half 1
+      filament: 1
+    - name: stapler draper 8692 1 place 9x6x30 - half 2
+      filament: 1
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: 0.20mm Standard @BBL X1C
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 15%
+    infill_pattern: grid
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 4f5a98ccc73ffe484d7ae64fcaf74afc25e3aa2cce30a7c93b0283bd32b30550
+slice_validation:
+- file: working.3mf
+  sha256: 2250698bf21f53235b04339286d78fb5cf3824093e4572c81c345a0628737fe2
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8900801
+    warnings: ''

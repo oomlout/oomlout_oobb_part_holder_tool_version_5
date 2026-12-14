@@ -1,0 +1,61 @@
+title: Draper 8692 DIY Series stapler
+oomp_id: tool_stapler_draper_8692
+populate_key: tool_stapler_draper_8692
+model_kind: box
+model_task: Reuse the existing external model
+modelling_and_seating_instructions: Use the OOMP 155 × 100 × 24 mm bounding box at
+  full scale. Stand the 155 mm length upright with the broad face parallel to the
+  wall. The 102 × 26 mm opening gives 1 mm clearance per side and the pocket supports
+  about 77.25 mm. Verify seating with the physical stapler before claiming a tested
+  fit.
+existing_model_note: The box represents the user-supplied overall dimensions in X,
+  Y and Z.
+declared_tool_parameters:
+  dimensions_mm:
+  - 155
+  - 100
+  - 24
+  material: yellow
+pocket_reference_only_mm:
+- h: 26
+  points:
+  - - -51
+    - 0
+  - - -51
+    - 80
+  - - 51
+    - 80
+  - - 51
+    - 0
+  pos:
+  - 0
+  - 0.0
+  - 0
+  rot:
+  - 0
+  - 0
+  - 0
+  shape: polygon
+staged_drawing_from_handoff: resources/tool_stapler_draper_8692.svg
+staged_photo_from_handoff: resources/tool_stapler_draper_8692.jpg
+local_originals:
+- path_from_tools_repo: parts/tool_stapler_draper_8692/image.jpg
+  sha256: c6a7479195ee55e86a5c64b5530c86305ec54e578c23a57976eebd03bc3c7a56
+source_record_from_tools_repo: parts/tool_stapler_draper_8692/working.yaml
+model_files_from_tools_repo: parts/tool_stapler_draper_8692/three_d_model
+source_evidence:
+- file: draper_8692.jpg
+  part_file: image.jpg
+  supports: Product photograph of the Draper 8692 with its anvil fitted.
+  title: Rapid Electronics
+  url: https://static.rapidonline.com/catalogueimages/product/91/70/s91-7069p01wl.jpg
+- supports: Pocket dimensions for the upright tool, based on its overall bounding
+    box.
+  title: OOBB wall holder
+  url: https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30
+additional_manufacturer_references: []
+existing_loaded_guides:
+- id: oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30
+  quantity: 1
+  layout: 1_place
+remaining_holder_views: []

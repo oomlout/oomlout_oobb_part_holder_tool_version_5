@@ -13,6 +13,7 @@ from webserver.config_app import TAXONOMY_FIELD_COUNT, taxonomy_key
 from webserver.services import file_actions, file_previews, image_derivatives
 
 TRACKED_METADATA_FILES = {"working.yaml", "working_manual.yaml"}
+HOLDER_PREFIX = {"taxonomy_1": "oobb", "taxonomy_2": "part", "taxonomy_3": "holder_tool"}
 
 
 def format_file_size(size_bytes: int) -> str:
@@ -103,6 +104,61 @@ def _taxonomy_pairs(data: dict[str, Any]) -> list[dict[str, Any]]:
             }
         )
     return pairs
+
+
+def _browse_pairs(data, pairs):
+    """Keep the printable part ID intact while browsing by the item it holds."""
+    if not HOLDER_PREFIX.items() <= data.items():
+        return pairs
+    config = data.get("box_config") or {}
+    taxonomy = config.get("taxonomy", "")
+    if taxonomy:
+        # The saved taxonomy already contains normalized slugs. Skip unused levels.
+        levels = [value.strip() for value in taxonomy.split(",") if value.strip()]
+        if not data.get("taxonomy_5"):
+            levels = levels[:2]
+        levels.extend(item["value"] for item in pairs if item["index"] >= 6)
+    else:
+        levels = ["tool", *(item["value"] for item in pairs[3:])]
+    return _taxonomy_pairs({taxonomy_key(i): value for i, value in enumerate(levels, 1)})
+
+
+def browse_filters(parts, filters):
+    """Translate old bookmarks that included the printable holder prefix."""
+    if not HOLDER_PREFIX.items() <= filters.items():
+        return filters
+    if not filters.get("taxonomy_4"):
+        return {}
+    match = next((p["data"] for p in parts if filters.items() <= p["data"].items()), {})
+    data = {**filters, "box_config": match.get("box_config")}
+    return {p["key"]: p["value"] for p in _browse_pairs(data, _taxonomy_pairs(data))}
+
+
+def building_holder_record(job, ui_config):
+    """Show a saved holder in Explore without reading partially written files."""
+    design = job["design"]
+    data = {
+        **HOLDER_PREFIX,
+        "taxonomy_4": design["family"],
+        "taxonomy_5": design["model"],
+        "taxonomy_6": "1_place",
+        "taxonomy_7": design["oomp_id"].rsplit("_", 1)[1],
+        "box_config": design,
+        "title": job["title"],
+    }
+    pairs = _taxonomy_pairs(data)
+    record = {
+        "id": design["oomp_id"],
+        "name": job["title"],
+        "data": data,
+        "building": True,
+        "taxonomy_pairs": pairs,
+        "taxonomy_values": {p["key"]: p["value"] for p in _browse_pairs(data, pairs)},
+        "taxonomy_breadcrumb": "Building files…",
+    }
+    fields = [field["name"] for field in ui_config["search_fields"]["available"]]
+    record["search_index_by_field"] = _build_search_index(record, fields)
+    return record
 
 
 def _build_search_text(record: dict[str, Any]) -> str:
@@ -344,6 +400,7 @@ def load_part_record(
 
     part_id = part_dir.name
     taxonomy_pairs = _taxonomy_pairs(combined_data)
+    browse_pairs = _browse_pairs(combined_data, taxonomy_pairs)
     snapshot = build_part_snapshot(part_dir)
     image_relative_paths = list(snapshot["image_relative_paths"])
     preview_file = _pick_preview_file(
@@ -368,13 +425,15 @@ def load_part_record(
         "relative_dir": part_dir.relative_to(parts_dir).as_posix(),
         "data": combined_data,
         "taxonomy_pairs": taxonomy_pairs,
-        "taxonomy_values": {pair["key"]: pair["value"] for pair in taxonomy_pairs},
+        "browse_pairs": browse_pairs,
+        "taxonomy_values": {pair["key"]: pair["value"] for pair in browse_pairs},
         "taxonomy_breadcrumb": _build_taxonomy_breadcrumb(taxonomy_pairs),
         "preview_file": preview_file,
         "preview_file_index": 0 if preview_file else 0,
         "image_relative_paths": image_relative_paths,
         "image_index_by_relative_path": image_index_by_relative_path,
         "file_count": snapshot["file_count"],
+        "has_print_project": (part_dir / "working.3mf").is_file(),
         "image_count": len(image_relative_paths),
         "working_yaml": data,
         "working_manual": working_manual,

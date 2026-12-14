@@ -1,0 +1,9 @@
+oomp_id: oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36
+tool_oomp_id: packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height
+taxonomy: packaging, bag_grip_seal, 100_micron_thickness, clear_front_silver_back,
+  115_mm_width, 170_mm_height
+shape: cube
+width: 120.0
+height: 170.0
+depth: 30.0
+coverage: 75.0

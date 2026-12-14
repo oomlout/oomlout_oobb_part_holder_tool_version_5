@@ -1,6 +1,6 @@
 # Tool modelling queue
 
-37 tool packets cover 70 production layouts. Each packet includes the tool brief, evidence, dimensional inputs, holder IDs, quantities and outstanding views.
+39 tool packets cover 72 production layouts. Each packet includes the tool brief, evidence, dimensional inputs, holder IDs, quantities and outstanding views.
 
 [Agent instructions](AGENTS.md) · [Launch prompt](LAUNCH.md) · [Layout placements and dependencies](layouts.yaml) · [Outstanding evidence](OUTSTANDING.md)
 
@@ -27,6 +27,7 @@
 | [Mitutoyo 500-196-30 digital caliper, 150 mm](packets/tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30.yaml) | caliper | 1 / 1 |
 | [Stanley 1-30-696 tape measure, 5 m](packets/tool_measure_tape_measure_5000_mm_length_stanley_1_30_696.yaml) | tape measure | 1 / 1 |
 | [TDPB nozzle changer](packets/tool_tdpb_nozzle_changer.yaml) | holder envelope | 0 / 1 |
+| [Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm](packets/tool_pliers_locking_stanley_fmht0_75467.yaml) | box | 1 / 1 |
 | [Blue needle-nose pliers, 130 mm](packets/tool_pliers_needlenose_generic_130_mm_blue.yaml) | photo reference | 2 / 2 |
 | [Quikpik multi-driver, 200 mm](packets/tool_screwdriver_multi_quikpik_200_mm_knife.yaml) | picquic sixpac | 2 / 2 |
 | [Picquic Teeny Turner precision multi-driver](packets/picquic_teeny_turner.yaml) | stepped body | 1 / 1 |
@@ -36,6 +37,7 @@
 | [Driver bit, 60 mm profile](packets/tool_screwdriver_driver_bit.yaml) | double ended bit | 4 / 4 |
 | [Quarter-inch drive bit](packets/quarter_inch.yaml) | long driver bit | 15 / 15 |
 | [Red side cutters, 110 mm](packets/tool_side_cutters_generic_110_mm_red.yaml) | photo reference | 2 / 2 |
+| [Draper 8692 DIY Series stapler](packets/tool_stapler_draper_8692.yaml) | box | 1 / 1 |
 | [Round black timer, 80 × 30 mm](packets/tool_timer_80_mm_diameter_30_mm_depth_black.yaml) | timer disc | 1 / 1 |
 | [Red wire strippers, 120 mm](packets/tool_wire_strippers_generic_120_red.yaml) | photo reference | 2 / 2 |
 | [M10 spanner](packets/tool_wrench_m10.yaml) | combination spanner | 6 / 6 |

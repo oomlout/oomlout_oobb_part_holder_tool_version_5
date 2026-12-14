@@ -3,22 +3,27 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f4faf6">
+    <meta name="theme-color" content="#ffffff">
     <title>{% block title %}{{ app_title }}{% endblock %}</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='oobb.css') }}">
     {% block head_extra %}{% endblock %}
   </head>
   <body>
     {% set endpoint = request.endpoint or '' %}
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="app-shell">
-      <aside class="sidebar">
+      <header class="sidebar">
         <div class="sidebar__brand">
-          <a class="site-title" href="{{ url_for('explore.explore') }}">{{ app_title }}</a>
-          <p class="site-subtitle">Parts intelligence</p>
+          <a class="site-title" href="{{ url_for('explore.explore') }}">
+            <svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true">
+              <rect width="36" height="36" rx="5" fill="#00B1B7"/>
+              {% for y in [7,18,29] %}{% for x in [7,18,29] %}
+              <circle cx="{{ x }}" cy="{{ y }}" r="3.3" fill="{{ '#FEC601' if x == y == 18 else '#111' }}"/>
+              {% endfor %}{% endfor %}
+            </svg>
+            OOBB <span>Tool holders</span>
+          </a>
         </div>
 
         <nav class="sidebar__nav">
@@ -27,6 +32,8 @@
             href="{{ url_for('explore.explore') }}"
             {% if endpoint.startswith('explore.') or endpoint.startswith('parts.') %}aria-current="page"{% endif %}
           >Explore</a>
+          <a class="sidebar__link" href="{{ url_for('holders.new') }}"
+            {% if endpoint.startswith('holders.') %}aria-current="page"{% endif %}>New holder</a>
           <a
             class="sidebar__link{% if endpoint.startswith('short_names.') %} is-active{% endif %}"
             href="{{ url_for('short_names.short_names') }}"
@@ -36,11 +43,12 @@
             class="sidebar__link{% if endpoint.startswith('manual.') %} is-active{% endif %}"
             href="{{ url_for('manual.add_item') }}"
             {% if endpoint.startswith('manual.') %}aria-current="page"{% endif %}
-          >Add Item</a>
+          >Manual entry</a>
         </nav>
 
-        <div class="sidebar__section">
-          <p class="sidebar__label">Actions</p>
+        <details class="actions-menu">
+          <summary>Actions</summary>
+          <div class="sidebar__section">
           <form method="post" action="{{ url_for('actions.reload_fast') }}">
             <button class="sidebar__action" type="submit">Reload Fast</button>
           </form>
@@ -53,16 +61,11 @@
           <form method="post" action="{{ url_for('actions.run_git') }}">
             <button class="sidebar__action sidebar__action--accent" type="submit">Git Update</button>
           </form>
-        </div>
-      </aside>
+          </div>
+        </details>
+      </header>
 
       <main id="main-content" class="content-shell">
-        <header class="site-header">
-          <div class="site-header__inner">
-            <h1 class="site-header__title">{% block page_title %}{{ app_title }}{% endblock %}</h1>
-          </div>
-        </header>
-
         <div class="page-content">
           {% with messages = get_flashed_messages(with_categories=true) %}
             {% if messages %}

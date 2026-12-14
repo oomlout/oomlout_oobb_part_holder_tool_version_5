@@ -7,10 +7,14 @@ Flask app for browsing generated parts from `parts/` and recording new manual en
 From the repo root:
 
 ```bash
-python -m webserver.app
+python -X utf8 -m webserver.app
 ```
 
-Then open `http://<host>:<port>/explore`.
+Open the [tool holder explorer](http://127.0.0.1:5704/explore) or [new holder form](http://127.0.0.1:5704/holders/new). The live preview and make-all share the sizing routine in `holder_config.py`. See the [configuration format and build sequence](../config/README.md).
+
+Explore starts with the root of the item being held. Built-in holders appear under `tool`. After a successful build, a configured holder appears under its saved taxonomy, including new roots such as `packaging`. Select × to remove that level and all deeper selections. The part page retains the full printable holder ID.
+
+The fit preview shows the full holder folder name, the item ID and the number of print plates. If the two halves need separate plates, both go into the same holder 3MF. If an individual half is too large, the preview explains the problem before saving.
 The default host is `127.0.0.1`, and both host and port are configurable through `config_port.yaml`.
 Part source directories are configurable through `config_part_source.yaml`.
 

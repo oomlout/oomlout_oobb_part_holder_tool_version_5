@@ -1,0 +1,16 @@
+{
+  "id": "tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467",
+  "title": "Stanley FATMAX FMHT0-75467 straight-jaw locking pliers, 180 mm",
+  "model_kind": "box",
+  "model_note": "The box uses the supplied width, length and thickness in X, Y and Z. Stanley specifies the 180 mm length. The jaws and handles are represented by their overall envelope.",
+  "md5": "25631bf863121079600419ec03ea2d86",
+  "md5_6_alpha": "1gil7",
+  "holders": [
+    {
+      "id": "oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28",
+      "layout": "1_place",
+      "quantity": 1,
+      "source_id": "tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467"
+    }
+  ]
+}

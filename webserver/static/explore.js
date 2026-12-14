@@ -30,7 +30,27 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  if (!searchInput || !rows.length || !emptyState) {
+  if (!searchInput) return;
+
+  // Carry live edits through taxonomy links even before Apply is pressed.
+  const form = searchInput.form;
+  if (form && taxonomyPanel) {
+    form.addEventListener("input", () => {
+      const fields = new FormData(form);
+      taxonomyPanel.querySelectorAll("a").forEach(link => {
+        const url = new URL(link.href);
+        for (const name of ["q", "sort", "search_fields"]) {
+          url.searchParams.delete(name);
+          for (const value of fields.getAll(name)) {
+            if (value) url.searchParams.append(name, value);
+          }
+        }
+        link.href = url;
+      });
+    });
+  }
+
+  if (!rows.length || !emptyState) {
     return;
   }
 

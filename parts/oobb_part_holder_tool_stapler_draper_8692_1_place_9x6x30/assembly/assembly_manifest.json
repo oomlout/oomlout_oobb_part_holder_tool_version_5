@@ -1,0 +1,207 @@
+{
+  "configuration_title": "Draper 8692 stapler holder",
+  "style": {
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "columns": 2,
+    "component_border_width_pt": 1.1,
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "gutter_mm": 4,
+    "margin_mm": 6,
+    "page_mm": [
+      297,
+      210
+    ],
+    "quantity_pt": 5.8,
+    "quantity_shift_mm": 1,
+    "rows": 2,
+    "thumbnail_height_mm": 8.5
+  },
+  "book": {
+    "cover_title": "Draper 8692 stapler holder",
+    "cover_subtitle": "Assembling the two halves and loading the tool",
+    "project_name": "oomlout_oobb_part_holder_tool_version_5 / OOMP tool reference",
+    "project_url": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_stapler_draper_8692",
+    "details_title": "Tool and holder",
+    "details": [
+      "9 \u00d7 6 OOBB grid. Each half is 15 mm thick. The assembled holder is 30 mm thick.",
+      "Print two copies of the holder STL. Face the pockets inward and align the mounting holes. With the opening at the top, lower the tool into the assembled holder.",
+      "Hold the stapler upright with its 155 mm length vertical and its broad side parallel to the wall.",
+      "Seat the stapler on the pocket floor. About half its length should project above the holder.",
+      "The box represents the user-supplied overall dimensions in X, Y and Z.",
+      "Digital check: the seated tool occupies the pocket with no measurable solid overlap.",
+      "AI-generated CAD images and instructions. Physical fit has yet to be tested."
+    ],
+    "summary_title": "Printed halves",
+    "hardware_title": "Workshop tool",
+    "summary_view": "loaded_top",
+    "signature_pages": 4,
+    "summary_step": true,
+    "viewer_start": "page-01",
+    "logo_svg": "source_file/tool_models/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "viewer_layout": "a4-landscape-four-step"
+  },
+  "parts": {
+    "holder": {
+      "key": "holder",
+      "id": "oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30",
+      "name": "Holder half",
+      "quantity": 2
+    },
+    "tool": {
+      "key": "tool",
+      "id": "tool_stapler_draper_8692",
+      "name": "Draper 8692 stapler",
+      "quantity": 1,
+      "md5": "40e8ecfbffdbc69aa5ec59ab3f8d9a03",
+      "md5_6_alpha": "2j6cs",
+      "short_label": "oom.lt/a/2j6cs",
+      "short_url": "https://oom.lt/a/2j6cs",
+      "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_stapler_draper_8692"
+    }
+  },
+  "steps": [
+    {
+      "action": "Orient the rear half as it sits on the wall, with the pocket facing you and the opening at the top.",
+      "add": [
+        "holder"
+      ],
+      "key": "step_01",
+      "upper_lift_mm": 0,
+      "withdraw_mm": 0,
+      "title": "Loading operation 1",
+      "number": 1,
+      "loose_parts": {
+        "holder": 1
+      }
+    },
+    {
+      "action": "Face the front half toward the rear pocket. Align the mounting holes and both top openings.",
+      "add": [
+        "holder"
+      ],
+      "key": "step_02",
+      "upper_lift_mm": 36,
+      "withdraw_mm": 0,
+      "title": "Loading operation 2",
+      "number": 2,
+      "loose_parts": {
+        "holder": 1
+      }
+    },
+    {
+      "action": "Bring the halves together until their rims meet. Hold the stapler upright with its 155 mm length vertical and its broad side parallel to the wall.",
+      "add": [
+        "tool"
+      ],
+      "key": "step_03",
+      "upper_lift_mm": 0,
+      "withdraw_mm": 90,
+      "title": "Loading operation 3",
+      "number": 3,
+      "loose_parts": {
+        "tool": 1
+      }
+    },
+    {
+      "action": "Lower the tool through the top opening. Seat the stapler on the pocket floor. About half its length should project above the holder.",
+      "add": [],
+      "key": "step_04",
+      "upper_lift_mm": 0,
+      "withdraw_mm": 0,
+      "title": "Loading operation 4",
+      "number": 4,
+      "loose_parts": {}
+    }
+  ],
+  "physical_item_count": 3,
+  "printed_keys": [
+    "holder"
+  ],
+  "pose": {
+    "rotation_deg": [
+      0,
+      0,
+      90
+    ],
+    "translation_mm": [
+      50,
+      -32.75,
+      2
+    ]
+  },
+  "fit_check": {
+    "holder_intersection_mm3": 0.0,
+    "insertion_positions_checked": 15,
+    "printed_halves_checked": 2,
+    "tool_volume_inside_pocket_mm3": 185376.324,
+    "tool_count": 1,
+    "physical_fit": "Unverified. See the OOMP tool record for dimensional evidence."
+  },
+  "source_sha256": {
+    "holder_stl": "5384b300b2253e576555dd27969e9acee5dfaf2bef8927709913a971fc8a7da7",
+    "tool_glb": "484da96416e525c510d5157ae44aef76f5abbaada1428189f4456539a5e0a15e",
+    "tool_stl": "93e914d7be560f9d3fa250000cdaaf20be0edc21e2f38c15734a4d8c1d2b78d0",
+    "logo": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "holder",
+        "id": "oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30",
+        "name": "Holder half",
+        "quantity": 2
+      }
+    ],
+    "hardware": [
+      {
+        "key": "tool",
+        "id": "tool_stapler_draper_8692",
+        "name": "Draper 8692 stapler",
+        "quantity": 1,
+        "md5": "40e8ecfbffdbc69aa5ec59ab3f8d9a03",
+        "md5_6_alpha": "2j6cs",
+        "short_label": "oom.lt/a/2j6cs",
+        "short_url": "https://oom.lt/a/2j6cs",
+        "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_stapler_draper_8692"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 2
+}

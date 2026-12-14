@@ -49,6 +49,9 @@ def stage(**kwargs):
     tools = read_records(tools_root)
     holders = read_records(ROOT)
     memberships = defaultdict(dict)
+    for identifier, part in holders.items():
+        if "box_config" in part:
+            memberships[identifier][part["box_config"]["tool_oomp_id"]] = 1
     for tool_id, tool in tools.items():
         for holder in tool["holders"]:
             memberships[holder["id"]][tool_id] = holder["quantity"]
@@ -84,12 +87,12 @@ def stage(**kwargs):
         write_file(HERE / drawing, (folder / "working.svg").read_bytes())
         evidence = []
         for path in sorted(folder.iterdir()):
-            if path.suffix.lower() in (".jpg", ".cdr", ".pdf") or path.name.startswith(("measurements.", "photo_overlay.", "research_")):
+            if path.suffix.lower() in (".jpg", ".webp", ".cdr", ".pdf") or path.name.startswith(("measurements.", "photo_overlay.", "research_")):
                 evidence.append({
                     "path_from_tools_repo": path.relative_to(tools_root).as_posix(),
                     "sha256": sha256(path.read_bytes()).hexdigest(),
                 })
-        images = sorted(folder.glob("*.jpg"))
+        images = sorted([*folder.glob("*.jpg"), *folder.glob("*.webp")])
         preview = None
         if images:
             preview = f"resources/{key}.jpg"
