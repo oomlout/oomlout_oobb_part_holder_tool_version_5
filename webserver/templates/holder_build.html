@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}{{ job.title }} | OOBB{% endblock %}
+{% block content %}
+<h1 class="page-title">{{ job.title }}</h1>
+<div class="holder-layout">
+  <section id="holder-build" data-status="{{ url_for('holders.status', identifier=job.design.oomp_id) }}">
+    <h2 id="build-status" role="status">Building holder files…</h2>
+    <p id="build-description">The configuration is saved. This page updates automatically when the CAD files, print project and assembly guide are ready.</p>
+    <p id="engagement" class="hint"></p>
+    <div class="build-links" id="files">
+      <a id="view-part" href="{{ job.part }}#files">Permanent link to all files</a>
+      <a id="retry-holder" href="{{ job.retry }}" hidden>Review and retry</a>
+    </div>
+    <script type="application/json" id="saved-design">{{ job.design|tojson }}</script>
+  </section>
+  {% include "_holder_preview.html" %}
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='holder.js') }}"></script>{% endblock %}

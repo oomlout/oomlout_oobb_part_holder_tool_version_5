@@ -12,7 +12,9 @@ python -X utf8 -m webserver.app
 
 Open the [tool holder explorer](http://127.0.0.1:5704/explore) or [new holder form](http://127.0.0.1:5704/holders/new). The live preview and make-all share the sizing routine in `holder_config.py`. See the [configuration format and build sequence](../config/README.md).
 
-Explore starts with the root of the item being held. Built-in holders appear under `tool`. After a successful build, a configured holder appears under its saved taxonomy, including new roots such as `packaging`. Select × to remove that level and all deeper selections. The part page retains the full printable holder ID.
+Explore starts with the root of the item being held. Built-in holders appear under `tool`. Saved holders appear immediately under their own taxonomy, including new roots such as `packaging`. Select × to remove that level and all deeper selections. The part page retains the full printable holder ID.
+
+**Save and build** opens `/parts/<holder-id>` immediately. Bookmark `/parts/<holder-id>#files` for the file list. The page shows the fit preview during generation, then reloads with the finished files. You can leave the page and return while the server runs the build. If generation fails, the page shows the error and a link to retry with the saved inputs.
 
 The fit preview shows the full holder folder name, the item ID and the number of print plates. If the two halves need separate plates, both go into the same holder 3MF. If an individual half is too large, the preview explains the problem before saving.
 The default host is `127.0.0.1`, and both host and port are configurable through `config_port.yaml`.

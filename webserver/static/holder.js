@@ -2,12 +2,12 @@
   const byId = id => document.getElementById(id);
   const form = byId("holder-form");
   const button = byId("build-holder");
-  const reset = form.querySelector("[type=reset]");
+  const reset = form?.querySelector("[type=reset]");
   const slider = byId("coverage-slider");
   const coverage = byId("coverage");
   const error = byId("holder-error");
   const status = byId("build-status");
-  const links = form.querySelector(".build-links");
+  const partLink = byId("view-part");
   const mm = number => Number(number.toFixed(3));
   const dimensions = values => values.map(mm).join(" × ") + " mm";
   let revision = 0;
@@ -107,11 +107,41 @@
     draw(result);
   }
 
+  async function watchBuild(panel) {
+    renderPreview(JSON.parse(byId("saved-design").textContent),false);
+    try {
+      while (true) {
+        const job = await request(panel.dataset.status);
+        if (job.state === "done") {
+          window.location.reload();
+          return;
+        }
+        if (job.state === "failed") {
+          status.textContent = "Build failed";
+          byId("build-description").textContent = "Your configuration is saved. Review the error and retry the build.";
+          byId("retry-holder").hidden = false;
+          showError(job.error);
+          return;
+        }
+        await new Promise(resolve => setTimeout(resolve,1500));
+      }
+    } catch (err) {
+      status.textContent = "Build status unavailable";
+      byId("build-description").textContent = "Reload this page to check for the finished files.";
+      showError(err.message);
+    }
+  }
+
+  if (byId("holder-build")) {
+    watchBuild(byId("holder-build"));
+    return;
+  }
+
   function schedule() {
     const current = ++revision;
     clearTimeout(timer);
     button.disabled = true;
-    links.hidden = true;
+    partLink.hidden = true;
     status.textContent = "";
     showError("");
     timer = setTimeout(async () => {
@@ -145,19 +175,10 @@
     status.textContent = "Saving configuration…";
     try {
       const job = await request(form.action,data);
-      status.textContent = "Saved to config/" + job.oomp_id + "/working.yaml. Building the CAD files, print layout and assembly guide…";
-      while (true) {
-        await new Promise(resolve => setTimeout(resolve,1500));
-        const result = await request(job.status);
-        if (result.state === "failed") throw new Error(result.error);
-        if (result.state !== "done") continue;
-        byId("view-part").href = result.part;
-        byId("view-3mf").href = result.print;
-        byId("view-guide").href = result.guide;
-        links.hidden = false;
-        status.textContent = "Holder added to the catalogue. Saved to config/" + job.oomp_id + "/working.yaml";
-        break;
-      }
+      status.textContent = "Configuration saved. Opening the holder…";
+      partLink.href = job.part + "#files";
+      partLink.hidden = false;
+      window.location.assign(job.part);
     } catch (err) {
       status.textContent = "";
       button.disabled = false;

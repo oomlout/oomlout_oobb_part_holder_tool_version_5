@@ -169,6 +169,37 @@ def test_save_reload_and_populate_two_boxes(tmp_path, monkeypatch):
         assert mesh.extents == pytest.approx([entry[k] for k in ("width", "height", "depth")])
 
 
+def test_part_page_and_explore_are_available_before_build_starts(tmp_path, monkeypatch):
+    app = create_app({"TESTING": True, "REPO_ROOT": tmp_path})
+    client = app.test_client()
+    queued = []
+    monkeypatch.setattr("webserver.routes.holders.Thread.start", lambda thread: queued.append(thread))
+    result = design(taxonomy="packaging, bag, , clear", coverage=75)
+    response = client.post("/holders", json=definition(result))
+    assert response.status_code == 202
+    part_url = "/parts/" + result["oomp_id"]
+    assert response.headers["Location"] == response.json["part"] == part_url
+    assert not (tmp_path / "parts").exists()
+    status = client.get(response.json["status"]).json
+    assert status["state"] == "building"
+    assert status["design"]["oomp_id"] == result["oomp_id"]
+    assert "coverage=75" in status["retry"]
+    page = client.get(part_url)
+    assert page.status_code == 200
+    assert part_url + "#files" in page.text
+    assert "Building holder files" in page.text
+    assert response.json["status"] in page.text
+    assert "Download 3MF" not in page.text
+    assert "taxonomy_1=packaging" in client.get("/explore").text
+    assert part_url in client.get("/explore?taxonomy_1=packaging&taxonomy_2=bag&q=clear").text
+    assert part_url not in client.get("/explore?taxonomy_1=tool").text
+    monkeypatch.setattr("webserver.routes.holders.subprocess.run", lambda *args, **kw: None)
+    queued[0].run()
+    assert client.get(response.json["status"]).json["state"] == "failed"
+    assert client.get(part_url).status_code == 200
+    assert "retry-holder" in client.get(part_url).text
+
+
 def test_web_preview_is_read_only_and_build_uses_the_generated_id(tmp_path, monkeypatch):
     app = create_app({"TESTING": True, "REPO_ROOT": tmp_path})
     client = app.test_client()
