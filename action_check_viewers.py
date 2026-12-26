@@ -17,8 +17,19 @@ async def check(browser,keys,live):
             path=folder/"assembly_instructions.html"
             url=viewer_url(key) if live else path.as_uri()
             response=await page.goto(url,timeout=60000)
-            if live and (not response.ok or await response.body()!=path.read_bytes()):
-                raise ValueError(f"Stale guide {url}")
+            if live:
+                if not response.ok:
+                    raise ValueError(f"Guide unavailable at {url}")
+                # Chromium may evict large responses from its inspector cache.
+                import hashlib
+                local=path.read_text(encoding="utf-8").split('<script id="viewer-data" type="application/json">',1)[1].split("</script>",1)[0]
+                current=await page.locator("#viewer-data").evaluate("""async tag=>{
+                    const bytes=new TextEncoder().encode(tag.textContent);
+                    const hash=await crypto.subtle.digest("SHA-256",bytes);
+                    return Array.from(new Uint8Array(hash),v=>v.toString(16).padStart(2,"0")).join("");
+                }""")
+                if current!=hashlib.sha256(local.encode()).hexdigest():
+                    raise ValueError(f"Stale guide at {url}")
             for width,height in ((390,844),(1366,768)):
                 await page.set_viewport_size(dict(width=width,height=height))
                 await page.select_option("#jump","page-01")
