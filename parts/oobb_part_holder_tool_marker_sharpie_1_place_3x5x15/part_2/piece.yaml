@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_marker_sharpie_1_place_3x5x15
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/9t5y1r_2
+  bip: https://oom.lt/bip/window_glare_home_walnut_2
+  md5: https://oom.lt/md5/fb6c59_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_marker_sharpie_1_place_3x5x15_2
+source_sha256: 524f104249377c569a2b9e233a80edc4937f67508c7b8aab547f0722586e795e
+stl_sha256: d39bef7a421bf975fe1a3638f202528bd72813bb9cdf63a22ec15f818b160973
+construction: repeat_half

@@ -1,0 +1,13 @@
+id: oobb_part_holder_tool_marker_patterned_thick_1_place_3x5x14
+option:
+  tool_type: marker
+  model: patterned_thick
+  title: Thick patterned marker
+  layout: 1_place
+  width: 3
+  height: 5
+  depth: 14
+  profile: tool_marker_patterned_thicker
+  body_style: vertical_v4
+  show_underside: true
+  source_id: tool_marker_patterned_thicker

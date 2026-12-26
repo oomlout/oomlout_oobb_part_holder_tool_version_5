@@ -1,0 +1,213 @@
+{
+  "configuration_title": "BIC clear-lid marker holder",
+  "book": {
+    "cover_title": "BIC clear-lid marker holder",
+    "cover_subtitle": "Joining the two printed halves",
+    "project_name": "OOBB / Tool holders",
+    "project_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5",
+    "details_title": "Dry fit before mounting",
+    "details": [
+      "8 \u00d7 5 grid. Print two 5.5 mm halves from the supplied project. The assembled depth is 11 mm.",
+      "1. Set the rear half down with its pocket facing you and the open end up.",
+      "2. Turn the second copy over about its long axis. Face the pockets inward, keeping both open ends at the top.",
+      "3. Bring the flat faces together. Check the outer edges and mounting holes align without forcing them.",
+      "4. Look through the opening and check for obstructions. Try the real tool before choosing mounting hardware.",
+      "Holder geometry only. Tool fit, mounting and retention are unverified. Mounting hardware is separate."
+    ],
+    "summary_title": "Printed halves",
+    "hardware_title": "Tools",
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "summary_step": true,
+    "logo_svg": "source_file/tool_models/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11",
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1,
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8
+  },
+  "steps": [
+    {
+      "key": "step_01",
+      "number": 1,
+      "title": "Dry fit / Rear",
+      "action": "Set the rear half down with its pocket facing you and the open end up.",
+      "add": [
+        "rear"
+      ],
+      "loose_parts": {
+        "rear": 1
+      }
+    },
+    {
+      "key": "step_02",
+      "number": 2,
+      "title": "Dry fit / Front",
+      "action": "Turn the second copy over about its long axis. Face the pockets inward, keeping both open ends at the top.",
+      "add": [
+        "front"
+      ],
+      "loose_parts": {
+        "front": 1
+      }
+    },
+    {
+      "key": "step_03",
+      "number": 3,
+      "title": "Dry fit / Alignment",
+      "action": "Bring the flat faces together. Check the outer edges and mounting holes align without forcing them.",
+      "add": [],
+      "loose_parts": {}
+    },
+    {
+      "key": "loaded_top",
+      "number": 4,
+      "title": "Dry fit / Check",
+      "action": "Look through the opening and check for obstructions. Try the real tool before choosing mounting hardware.",
+      "add": [],
+      "loose_parts": {}
+    }
+  ],
+  "physical_item_count": 2,
+  "printed_keys": [
+    "rear",
+    "front"
+  ],
+  "parts": {
+    "rear": {
+      "key": "rear",
+      "id": "oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11/part_1",
+      "name": "Rear half",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "80ct2r_1",
+      "short_url": "https://oom.lt/a/80ct2r_1",
+      "short_label": "oom.lt/a/80ct2r_1",
+      "links": {
+        "a": "https://oom.lt/a/80ct2r_1",
+        "bip": "https://oom.lt/bip/snap_effort_mosquito_culture_1",
+        "md5": "https://oom.lt/md5/cd48d6_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11/part_1",
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11/part_1"
+    },
+    "front": {
+      "key": "front",
+      "id": "oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11/part_2",
+      "name": "Front half",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "80ct2r_2",
+      "short_url": "https://oom.lt/a/80ct2r_2",
+      "short_label": "oom.lt/a/80ct2r_2",
+      "links": {
+        "a": "https://oom.lt/a/80ct2r_2",
+        "bip": "https://oom.lt/bip/snap_effort_mosquito_culture_2",
+        "md5": "https://oom.lt/md5/cd48d6_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11/part_2",
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11/part_2"
+    }
+  },
+  "source_sha256": {
+    "holder_stl": "cbdd2851ee54d25427bdb03617e1e7ed88e6e74487e2649deacaf13d7176643a"
+  },
+  "fit_check": {
+    "physical_fit": "Unverified. Holder only."
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "rear",
+        "id": "oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11/part_1",
+        "name": "Rear half",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "80ct2r_1",
+        "short_url": "https://oom.lt/a/80ct2r_1",
+        "short_label": "oom.lt/a/80ct2r_1",
+        "links": {
+          "a": "https://oom.lt/a/80ct2r_1",
+          "bip": "https://oom.lt/bip/snap_effort_mosquito_culture_1",
+          "md5": "https://oom.lt/md5/cd48d6_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11/part_1",
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11/part_1"
+      },
+      {
+        "key": "front",
+        "id": "oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11/part_2",
+        "name": "Front half",
+        "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "80ct2r_2",
+        "short_url": "https://oom.lt/a/80ct2r_2",
+        "short_label": "oom.lt/a/80ct2r_2",
+        "links": {
+          "a": "https://oom.lt/a/80ct2r_2",
+          "bip": "https://oom.lt/bip/snap_effort_mosquito_culture_2",
+          "md5": "https://oom.lt/md5/cd48d6_2",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11/part_2",
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11/part_2"
+      }
+    ],
+    "hardware": []
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 2
+}

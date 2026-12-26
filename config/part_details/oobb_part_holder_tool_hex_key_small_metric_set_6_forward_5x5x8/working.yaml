@@ -1,0 +1,125 @@
+id: oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8
+option:
+  tool_type: hex_key
+  model: small_metric_set
+  title: Small metric hex keys, 1.5–5 mm
+  layout: 6_forward
+  width: 5
+  height: 5
+  depth: 8
+  profile: tool_screwdriver_hex_key_set_small
+  body_style: handed_pair
+  show_underside: false
+  source_id: tool_screwdriver_hex_key_set_small
+assembly_key: oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8
+assembly:
+  tool_id: tool_hex_key_1_5_mm
+  model_kind: hex_key
+  layout: 6_forward
+  label: Metric hex keys, forward
+  primary_label: 1.5 mm hex key
+  translation_mm:
+  - 22.5
+  - -1
+  - 3
+  rotation_deg:
+  - 0
+  - -90
+  - 0
+  alignment: Turn each key so its short arm points forward, then align the long arm over its sized bore.
+  check: Each key rests at its own bore floor and all six short arms remain accessible.
+  additional_tools:
+  - key: key_2
+    tool_id: tool_hex_key_2_mm
+    model_kind: hex_key
+    label: 2 mm hex key
+    translation_mm:
+    - 13.5
+    - -5
+    - 3
+    rotation_deg:
+    - 0
+    - -90
+    - 0
+  - key: key_2_5
+    tool_id: tool_hex_key_2_5_mm
+    model_kind: hex_key
+    label: 2.5 mm hex key
+    translation_mm:
+    - 4.5
+    - -7
+    - 3
+    rotation_deg:
+    - 0
+    - -90
+    - 0
+  - key: key_3
+    tool_id: tool_hex_key_3_mm
+    model_kind: hex_key
+    label: 3 mm hex key
+    translation_mm:
+    - -4.5
+    - -13
+    - 3
+    rotation_deg:
+    - 0
+    - -90
+    - 0
+  - key: key_4
+    tool_id: tool_hex_key_4_mm
+    model_kind: hex_key
+    label: 4 mm hex key
+    translation_mm:
+    - -13.5
+    - -19
+    - 3
+    rotation_deg:
+    - 0
+    - -90
+    - 0
+  - key: key_5
+    tool_id: tool_hex_key_5_mm
+    model_kind: hex_key
+    label: 5 mm hex key
+    translation_mm:
+    - -22.5
+    - -25
+    - 3
+    rotation_deg:
+    - 0
+    - -90
+    - 0
+  custom_steps:
+  - key: step_01
+    action: Orient the rear printed half on the wall with the pockets facing out.
+    add:
+    - holder
+    upper_lift_mm: 0
+    withdraw_mm: 0
+  - key: step_02
+    action: Align the front printed half with the rear half and their holes.
+    add:
+    - holder
+    upper_lift_mm: 36
+    withdraw_mm: 0
+  - key: step_03
+    action: Join the halves and lower the 1.5, 2 and 2.5 mm keys into their pockets.
+    add:
+    - tool
+    - key_2
+    - key_2_5
+    upper_lift_mm: 0
+    withdraw_mm: 70
+  - key: step_04
+    action: Lower the 3, 4 and 5 mm keys into the remaining pockets.
+    add:
+    - key_3
+    - key_4
+    - key_5
+    upper_lift_mm: 0
+    withdraw_mm: 70
+  - key: step_05
+    action: Seat every key at its pocket floor with each short arm pointing forward.
+    add: []
+    upper_lift_mm: 0
+    withdraw_mm: 0

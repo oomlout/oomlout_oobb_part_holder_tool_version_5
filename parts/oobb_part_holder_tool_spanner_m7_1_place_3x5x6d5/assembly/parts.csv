@@ -1,3 +1,4 @@
 item,id,quantity,source,short_url
-Holder half,oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5,2,,
+Rear half,oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5/part_1,1,https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5/part_1,https://oom.lt/a/8x4bkw_1
+Front half,oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5/part_2,1,https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5/part_2,https://oom.lt/a/8x4bkw_2
 7 mm open spanner,tool_wrench_m7,1,https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_wrench_m7,https://oom.lt/a/2dkj5

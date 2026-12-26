@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_hex_key_small_metric_set_6_reverse_5x5x8
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/22lg7w_1
+  bip: https://oom.lt/bip/crush_suffer_text_chest_1
+  md5: https://oom.lt/md5/351b17_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_hex_key_small_metric_set_6_reverse_5x5x8_1
+source_sha256: 8cb96cc9e7334b164dafcc912d40fba4cdbe6eb13aa23ba03ae5f148e6d9879c
+stl_sha256: 284af60fef27998d366170eaedb65d76d46b6519aa6c7a8472e7063707e53720
+construction: handed_pair

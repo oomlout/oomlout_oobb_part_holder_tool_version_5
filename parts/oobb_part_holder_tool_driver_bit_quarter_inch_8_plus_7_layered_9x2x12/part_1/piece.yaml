@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3f326s_1
+  bip: https://oom.lt/bip/fish_acid_orchard_clever_1
+  md5: https://oom.lt/md5/57a03e_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12_1
+source_sha256: fc816289873f4199d7934df8c4cc1b2e202231b205b361a0128b21994d09ae73
+stl_sha256: 6aaf58740e05b24c17c1c817897d333c0c633a60a29e9ed0601db7af7b784dbb
+construction: repeat_half

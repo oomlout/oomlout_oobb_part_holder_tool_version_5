@@ -1,0 +1,153 @@
+id: oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36
+option:
+  tool_type: driver_bit
+  model: quarter_inch
+  title: Quarter-inch drive bit block, 5 rows
+  layout: block_5_rows
+  width: 9
+  height: 3
+  depth: 36
+  profile: quarter_inch
+  count: 8
+  spacing_mm: 15
+  row_count: 5
+  row_pitch_mm: 6
+  bottom_m6_clearance_mm: 1.5
+  body_style: bit_block
+  cross_section_y_fraction: 0.5
+assembly_key: oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36
+assembly:
+  tool_id: tool_screwdriver_bit_quarter_inch_drive
+  model_kind: long_driver_bit
+  layout: block_5_rows
+  single_piece: true
+  label: 38 quarter-inch bits in 5 rows
+  translation_mm:
+  - 0
+  - 0
+  - 11.75
+  rotation_deg:
+  - 90
+  - 0
+  - 0
+  insertion_axis:
+  - 0
+  - 0
+  - 1
+  instance_offsets_mm:
+  - - -52.5
+    - 12
+    - 0
+  - - -37.5
+    - 12
+    - 0
+  - - -22.5
+    - 12
+    - 0
+  - - -7.5
+    - 12
+    - 0
+  - - 7.5
+    - 12
+    - 0
+  - - 22.5
+    - 12
+    - 0
+  - - 37.5
+    - 12
+    - 0
+  - - 52.5
+    - 12
+    - 0
+  - - -45
+    - 6
+    - 0
+  - - -30
+    - 6
+    - 0
+  - - -15
+    - 6
+    - 0
+  - - 0
+    - 6
+    - 0
+  - - 15
+    - 6
+    - 0
+  - - 30
+    - 6
+    - 0
+  - - 45
+    - 6
+    - 0
+  - - -52.5
+    - 0
+    - 0
+  - - -37.5
+    - 0
+    - 0
+  - - -22.5
+    - 0
+    - 0
+  - - -7.5
+    - 0
+    - 0
+  - - 7.5
+    - 0
+    - 0
+  - - 22.5
+    - 0
+    - 0
+  - - 37.5
+    - 0
+    - 0
+  - - 52.5
+    - 0
+    - 0
+  - - -45
+    - -6
+    - 0
+  - - -30
+    - -6
+    - 0
+  - - -15
+    - -6
+    - 0
+  - - 0
+    - -6
+    - 0
+  - - 15
+    - -6
+    - 0
+  - - 30
+    - -6
+    - 0
+  - - 45
+    - -6
+    - 0
+  - - -52.5
+    - -12
+    - 0
+  - - -37.5
+    - -12
+    - 0
+  - - -22.5
+    - -12
+    - 0
+  - - -7.5
+    - -12
+    - 0
+  - - 7.5
+    - -12
+    - 0
+  - - 22.5
+    - -12
+    - 0
+  - - 37.5
+    - -12
+    - 0
+  - - 52.5
+    - -12
+    - 0
+  alignment: Align the bits vertically above the staggered rows of openings.
+  check: Each shank rests on its pocket floor, with its tip above the block.

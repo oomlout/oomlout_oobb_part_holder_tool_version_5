@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_1_place_3x5x20
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3x1afp_1
+  bip: https://oom.lt/bip/good_dilemma_seek_knife_1
+  md5: https://oom.lt/md5/6467c7_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_1_place_3x5x20_1
+source_sha256: f0bd6fe33fc2c9a60f7a862842f087b001aa689717ea9c51e39b1f7c288145d4
+stl_sha256: cd6ec66cd8a21a11dab8b9291460ac60098c130685a41735bf707e4364ed5bf5
+construction: repeat_half

@@ -1,0 +1,44 @@
+id: oobb_part_holder_tool_glue_stick_prit_medium_with_knife_5x5x30
+option:
+  tool_type: glue_stick
+  model: prit_medium
+  title: Medium Prit glue stick and utility knife
+  layout: with_knife
+  width: 5
+  height: 5
+  depth: 30
+  profile: tool_tdpb_glue_stick_prit_medium_knife
+  body_style: paired_v4
+  show_underside: false
+  source_id: tool_tdpb_glue_stick_prit_medium_knife
+assembly_key: oobb_part_holder_tool_glue_stick_prit_medium_with_knife_5x5x30
+assembly:
+  tool_id: stationery_glue_stick_medium_prit_style
+  model_kind: pritt_stick
+  layout: with_knife
+  label: Glue stick and knife
+  primary_label: Medium Pritt glue stick
+  translation_mm:
+  - 11
+  - -25
+  - 14
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  alignment: Hold the glue stick closed over the round pocket and the closed utility knife edge-on over
+    its slot.
+  check: The twist base and closed knife sit in their separate pockets, with their upper ends accessible.
+  additional_tools:
+  - key: knife
+    tool_id: tool_knife_craft_17_mm_black_exacto_style
+    model_kind: photo_reference
+    label: Closed utility knife
+    translation_mm:
+    - -22.5
+    - -23.1
+    - 8.96
+    rotation_deg:
+    - 0
+    - 90
+    - 0

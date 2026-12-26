@@ -1,0 +1,29 @@
+id: oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44
+option:
+  tool_type: tape_measure
+  model: stanley_1_30_696
+  title: Stanley 1-30-696 tape measure, 5 m
+  layout: 1_place
+  width: 7
+  height: 3
+  depth: 44
+  profile: tool_measure_tape_measure_5000_mm_length_stanley_1_30_696
+  body_style: vertical_v4
+  show_underside: false
+  source_id: tool_measure_tape_measure_5000_mm_length_stanley_1_30_696
+assembly_key: stanley_1_30_696
+assembly:
+  tool_id: tool_measure_tape_measure_5000_mm_length_stanley_1_30_696
+  model_kind: tape_measure
+  layout: 1_place
+  label: Stanley 5 m tape measure
+  translation_mm:
+  - 0
+  - -9
+  - 1
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  alignment: Retract the tape and lower the case into the wide opening with the dark face forward.
+  check: The lower case rests on the pocket floor and the upper case remains accessible.

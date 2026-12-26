@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_marker_sharpie_5_place_8x5x15
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/1jka6g_2
+  bip: https://oom.lt/bip/chest_inflict_reflect_announce_2
+  md5: https://oom.lt/md5/278e6e_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_marker_sharpie_5_place_8x5x15_2
+source_sha256: 8b7965ea3c64367701a731513d989b1aff3bdda8a9af84f2c08d720b2dfe511e
+stl_sha256: 4baab1f7afbb1e06be32c677501e421ab7f2f86498401d0279b083f3df72c4f5
+construction: repeat_half

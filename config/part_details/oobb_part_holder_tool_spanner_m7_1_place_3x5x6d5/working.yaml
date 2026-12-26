@@ -1,0 +1,28 @@
+id: oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5
+option:
+  tool_type: spanner
+  model: m7
+  title: M7 spanner
+  layout: 1_place
+  width: 3
+  height: 5
+  depth: 6.5
+  profile: tool_spanner_m7
+  body_style: vertical_v4
+  show_underside: false
+assembly_key: m7
+assembly:
+  tool_id: tool_wrench_m7
+  model_kind: open_spanner
+  layout: 1_place
+  label: 7 mm open spanner
+  translation_mm:
+  - 0
+  - -27.75
+  - 2.25
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  alignment: Lower one open end of the spanner into the narrow pocket.
+  check: The lower jaws rest at the pocket floor and the upper jaws remain accessible.

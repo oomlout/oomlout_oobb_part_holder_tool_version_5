@@ -1,0 +1,36 @@
+id: oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31
+option:
+  tool_type: screwdriver
+  model: picquic_teeny_turner
+  title: Picquic Teeny Turner precision multi-driver
+  layout: 1_place
+  width: 3
+  height: 3
+  depth: 31
+  profile: picquic_teeny_turner
+  count: 1
+  spacing_mm: 15
+  offset_mm:
+  - 0
+  - 8
+  - 0
+  layered: false
+  body_style: vertical_project
+  show_underside: true
+  source_id: oobb_part_tool_holder_vertical_3_width_3_height_31_mm_depth_tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic_tool_extra
+assembly_key: picquic_teeny_turner
+assembly:
+  tool_id: tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic
+  model_kind: stepped_body
+  layout: 1_place
+  label: Picquic Teeny Turner
+  translation_mm:
+  - 0
+  - -5.98
+  - 0
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  alignment: Point the exposed bit down and centre it over the round opening.
+  check: The shoulder of the short handle rests at the top of the holder.

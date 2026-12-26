@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x2x12
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6vfvhe_1
+  bip: https://oom.lt/bip/rabbit_domain_garbage_network_1
+  md5: https://oom.lt/md5/b0281d_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x2x12_1
+source_sha256: 756ea776f42865755a1d6f52ab53676c2abe4be03db50af1a559e555bf56dc7b
+stl_sha256: 1a22db812747cd43914cfce6569e62ba4de09c7cdebdfdc2a8c20695eba63ec7
+construction: repeat_half

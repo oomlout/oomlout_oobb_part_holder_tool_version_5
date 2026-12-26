@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_glue_stick_prit_medium_1_place_4x5x30",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9rt49v_1",
+      "bip": "https://oom.lt/bip/whip_power_extra_cluster_1",
+      "md5": "https://oom.lt/md5/fa7529_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_glue_stick_prit_medium_1_place_4x5x30_1"
+    },
+    "source_sha256": "6fbf221512ee63662bccb02d12de451fdfd9a7dbc7ab0b1f14ba619349b9c6c1",
+    "stl_sha256": "dcbebec46f472c6e9790f0f5889b4cb97f147bde356f0e241d0368252c50a26a",
+    "construction": "repeat_half"
+  },
+  {
+    "parent": "oobb_part_holder_tool_glue_stick_prit_medium_1_place_4x5x30",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9rt49v_2",
+      "bip": "https://oom.lt/bip/whip_power_extra_cluster_2",
+      "md5": "https://oom.lt/md5/fa7529_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_glue_stick_prit_medium_1_place_4x5x30_2"
+    },
+    "source_sha256": "6fbf221512ee63662bccb02d12de451fdfd9a7dbc7ab0b1f14ba619349b9c6c1",
+    "stl_sha256": "dcbebec46f472c6e9790f0f5889b4cb97f147bde356f0e241d0368252c50a26a",
+    "construction": "repeat_half"
+  }
+]

@@ -1,0 +1,41 @@
+id: oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x4x12
+option:
+  tool_type: driver_bit
+  model: quarter_inch
+  title: Quarter-inch drive bit
+  layout: 7_place
+  width: 9
+  height: 4
+  depth: 12
+  profile: quarter_inch
+  count: 7
+  spacing_mm: 15
+  bottom_m6_clearance_mm: 1.5
+  layered: false
+  body_style: vertical_project
+  show_underside: true
+  source_id: oobb_part_tool_holder_vertical_9_width_4_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_7_multiple_extra
+assembly_key: oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x4x12
+assembly:
+  tool_id: tool_screwdriver_bit_quarter_inch_drive
+  model_kind: long_driver_bit
+  layout: 7_place
+  label: 7 quarter-inch driver bits
+  translation_mm:
+  - 0
+  - -17.75
+  - 0
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  instance_x_mm:
+  - -45
+  - -30
+  - -15
+  - 0
+  - 15
+  - 30
+  - 45
+  alignment: Hold the bits vertically above their round pockets.
+  check: Each shank rests at the pocket floor with the tip accessible above the holder.

@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_marker_patterned_thick_6_place_8x5x14
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/1p5l2z_2
+  bip: https://oom.lt/bip/clog_equip_neutral_display_2
+  md5: https://oom.lt/md5/2b8986_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_marker_patterned_thick_6_place_8x5x14_2
+source_sha256: d7f30c6507f6f4957545fee1a03fe148d1fdd44ee4d627564f95ec2cd80b88a9
+stl_sha256: 7162c492b81332ddd4bda4c4ab81499150a07a88352a493335ecb54a96fc5dc1
+construction: repeat_half

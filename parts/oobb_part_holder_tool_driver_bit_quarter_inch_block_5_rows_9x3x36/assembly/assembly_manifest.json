@@ -27,8 +27,8 @@
     "project_url": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screwdriver_bit_quarter_inch_drive",
     "details_title": "Tool and holder",
     "details": [
-      "9 \u00d7 3 OOBB grid. The holder prints as one block.",
-      "Print the holder once. Place the block upright and lower the bits into its pockets.",
+      "9 \u00d7 3 OOBB grid. The holder prints as one piece.",
+      "Print the holder once. Place the holder upright and lower the tools into their pockets.",
       "Align the bits vertically above the staggered rows of openings.",
       "Each shank rests on its pocket floor, with its tip above the block.",
       "Representative Wera 851/4 Z PH2 bit, 89 mm long with a quarter-inch drive. The tapered tip is simplified and its length and end diameter are estimated.",
@@ -43,6 +43,7 @@
     "viewer_start": "page-01",
     "logo_svg": "source_file/tool_models/oomlout-LOGO-unshaded-vector.svg",
     "logo_symbol_subpaths": 3,
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36",
     "viewer_layout": "a4-landscape-four-step"
   },
   "parts": {
@@ -50,18 +51,23 @@
       "key": "holder",
       "id": "oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36",
       "name": "Holder",
-      "quantity": 1
+      "quantity": 1,
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36",
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36",
+      "md5_6_alpha": "io4upz",
+      "short_label": "oom.lt/a/io4upz",
+      "short_url": "https://oom.lt/a/io4upz"
     },
     "tool": {
       "key": "tool",
       "id": "tool_screwdriver_bit_quarter_inch_drive",
       "name": "38 quarter-inch bits in 5 rows",
       "quantity": 38,
+      "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screwdriver_bit_quarter_inch_drive",
       "md5": "3355be01e5bd24da4fe1b1d70c8d8dc8",
       "md5_6_alpha": "203we",
       "short_label": "oom.lt/a/203we",
-      "short_url": "https://oom.lt/a/203we",
-      "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screwdriver_bit_quarter_inch_drive"
+      "short_url": "https://oom.lt/a/203we"
     }
   },
   "steps": [
@@ -177,7 +183,12 @@
         "key": "holder",
         "id": "oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36",
         "name": "Holder",
-        "quantity": 1
+        "quantity": 1,
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36",
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36",
+        "md5_6_alpha": "io4upz",
+        "short_label": "oom.lt/a/io4upz",
+        "short_url": "https://oom.lt/a/io4upz"
       }
     ],
     "hardware": [
@@ -186,11 +197,11 @@
         "id": "tool_screwdriver_bit_quarter_inch_drive",
         "name": "38 quarter-inch bits in 5 rows",
         "quantity": 38,
+        "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screwdriver_bit_quarter_inch_drive",
         "md5": "3355be01e5bd24da4fe1b1d70c8d8dc8",
         "md5_6_alpha": "203we",
         "short_label": "oom.lt/a/203we",
-        "short_url": "https://oom.lt/a/203we",
-        "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screwdriver_bit_quarter_inch_drive"
+        "short_url": "https://oom.lt/a/203we"
       }
     ]
   },

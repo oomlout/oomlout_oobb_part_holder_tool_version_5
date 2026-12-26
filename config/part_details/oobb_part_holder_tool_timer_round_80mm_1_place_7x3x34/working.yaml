@@ -1,0 +1,29 @@
+id: oobb_part_holder_tool_timer_round_80mm_1_place_7x3x34
+option:
+  tool_type: timer
+  model: round_80mm
+  title: Black round timer, 80 mm
+  layout: 1_place
+  width: 7
+  height: 3
+  depth: 34
+  profile: tool_timer_80_mm_diameter_30_mm_depth_black
+  body_style: vertical_v4
+  show_underside: false
+  source_id: tool_timer_80_mm_diameter_30_mm_depth_black
+assembly_key: round_80mm
+assembly:
+  tool_id: tool_timer_80_mm_diameter_30_mm_depth_black
+  model_kind: timer_disc
+  layout: 1_place
+  label: 80 mm round timer
+  translation_mm:
+  - 0
+  - 33
+  - 1
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  alignment: Hold the round timer with its face towards the room and align it above the curved pocket.
+  check: Lower the timer until its rim rests on the curved pocket floor.

@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2qbgsl_1",
+      "bip": "https://oom.lt/bip/echo_virtual_borrow_sense_1",
+      "md5": "https://oom.lt/md5/45fe8c_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10_1"
+    },
+    "source_sha256": "8e98befdaa9057b827ff2604f98ddc61eb97ff0e54d884f929f5acd424ca91d8",
+    "stl_sha256": "677dabf3f3f7a83c4d787f731a83c198c65567352c2276fb348216b9b7ee4144",
+    "construction": "handed_pair"
+  },
+  {
+    "parent": "oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2qbgsl_2",
+      "bip": "https://oom.lt/bip/echo_virtual_borrow_sense_2",
+      "md5": "https://oom.lt/md5/45fe8c_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10_2"
+    },
+    "source_sha256": "8e98befdaa9057b827ff2604f98ddc61eb97ff0e54d884f929f5acd424ca91d8",
+    "stl_sha256": "b4b0296dfd8c9d522671e13417d3d8bc7550bb8de99d92075c34c124ccdb9d63",
+    "construction": "handed_pair"
+  }
+]

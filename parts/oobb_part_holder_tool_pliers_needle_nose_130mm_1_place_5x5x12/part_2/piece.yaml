@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_pliers_needle_nose_130mm_1_place_5x5x12
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/30t6ne_2
+  bip: https://oom.lt/bip/estate_remove_turkey_moment_2
+  md5: https://oom.lt/md5/4d76bf_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_pliers_needle_nose_130mm_1_place_5x5x12_2
+source_sha256: 869aa4630de872604891cc3cebf528636ed4021e64c53f68789137d524538e33
+stl_sha256: 56820a90a2682965a8e1501fd23938b828fbea2911ac0754a18105e3ce4d7bbf
+construction: repeat_half

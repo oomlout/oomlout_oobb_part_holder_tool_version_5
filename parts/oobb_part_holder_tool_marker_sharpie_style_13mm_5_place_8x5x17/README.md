@@ -7,6 +7,8 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB marker holder · 5 place.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_marker_sharpie_style_13mm_5_place_8x5x17/assembly/assembly_instructions.html) · [Offline HTML](assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
+
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 [![CAD views of Sharpie-style felt-tip pen, 13 × 137 mm](3dpr_presentation.png)](./)
@@ -21,7 +23,7 @@ The grid pitch is 15 mm. The dashed line on the plan locates the cross section. 
 
 OOMP ID `oobb_part_holder_tool_marker_sharpie_style_13mm_5_place_8x5x17`
 
-[Part folder](./) · [OOBB navigation](../../navigation_oobb/oobb/part/holder_tool/marker/sharpie_style_13mm/5_place/) · [Source design](https://github.com/oomlout/oomlout_oobb_part_tool_holder_vertical/tree/93a962a09e0c275c3cfa62187182ac3203bde1b2/parts/oobb_part_tool_holder_vertical_8_width_5_height_17_mm_depth_stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style_tool_5_multiple_extra)
+[Part folder](./) · [OOBB navigation](../../navigation_oobb/oobb/part/holder_tool/marker/sharpie_style_13mm/5_place/) · [Source design](https://github.com/oomlout/oomlout_oobb_part_tool_holder_vertical/tree/93a962a09e0c275c3cfa62187182ac3203bde1b2/parts/oobb_part_tool_holder_vertical_8_width_5_height_17_mm_depth_stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style_tool_5_multiple_extra) · [Editable YAML](../../config/part_details/oobb_part_holder_tool_marker_sharpie_style_13mm_5_place_8x5x17/working.yaml)
 
 <details><summary>Complete part metadata</summary>
 
@@ -174,7 +176,7 @@ id: oobb_part_holder_tool_marker_sharpie_style_13mm_5_place_8x5x17
 directory: parts/oobb_part_holder_tool_marker_sharpie_style_13mm_5_place_8x5x17
 md5: e5b6aa4cf848b846b5078b1120dc4371
 md5_6: e5b6aa
-md5_6_alpha: 8yo4q
+md5_6_alpha: 8yo4qd
 ```
 
 </details>
@@ -182,6 +184,11 @@ md5_6_alpha: 8yo4q
 ## Parts
 
 Tool and mounting hardware are supplied separately.
+
+Two identical prints. The numbers show where they go.
+
+1. [Rear half](part_1/) · [STL](part_1/3dpr.stl) · Plate 1
+2. [Front half](part_2/) · [STL](part_2/3dpr.stl) · Plate 1
 
 ### Print plates
 

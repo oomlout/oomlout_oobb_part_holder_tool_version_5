@@ -7,6 +7,8 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB marker holder · 1 place.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_marker_bic_clear_lid_1_place_3x5x11/assembly/assembly_instructions.html) · [Offline HTML](assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
+
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 [![CAD views of BIC clear-lid marker](3dpr_presentation.png)](./)
@@ -21,7 +23,7 @@ The grid pitch is 15 mm. The dashed line on the plan locates the cross section. 
 
 OOMP ID `oobb_part_holder_tool_marker_bic_clear_lid_1_place_3x5x11`
 
-[Part folder](./) · [OOBB navigation](../../navigation_oobb/oobb/part/holder_tool/marker/bic_clear_lid/1_place/) · [Source design](https://github.com/oomlout/oomlout_oobb_version_4/blob/41f5386997faef4473c959dfb8c929864d7bf697/oobb_make_sets.py#L626)
+[Part folder](./) · [OOBB navigation](../../navigation_oobb/oobb/part/holder_tool/marker/bic_clear_lid/1_place/) · [Source design](https://github.com/oomlout/oomlout_oobb_version_4/blob/41f5386997faef4473c959dfb8c929864d7bf697/oobb_make_sets.py#L626) · [Editable YAML](../../config/part_details/oobb_part_holder_tool_marker_bic_clear_lid_1_place_3x5x11/working.yaml)
 
 <details><summary>Complete part metadata</summary>
 
@@ -107,7 +109,7 @@ id: oobb_part_holder_tool_marker_bic_clear_lid_1_place_3x5x11
 directory: parts/oobb_part_holder_tool_marker_bic_clear_lid_1_place_3x5x11
 md5: 2974ca181a3d118079ea9b3bc1069565
 md5_6: 2974ca
-md5_6_alpha: 1m8cq
+md5_6_alpha: 1m8cqt
 ```
 
 </details>
@@ -115,6 +117,11 @@ md5_6_alpha: 1m8cq
 ## Parts
 
 Tool and mounting hardware are supplied separately.
+
+Two identical prints. The numbers show where they go.
+
+1. [Rear half](part_1/) · [STL](part_1/3dpr.stl) · Plate 1
+2. [Front half](part_2/) · [STL](part_2/3dpr.stl) · Plate 1
 
 ### Print plates
 
@@ -130,5 +137,10 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 ## Assembly
 
-Print two copies of the holder half. Turn one over, face the pockets inward and line up the mounting holes and open ends. [Illustrated tool-loading guides](../../README.md#assembly)
+This guide illustrates the holder only. Tool fit and retention have not been tested.
+
+1. Set the rear half down with its pocket facing you and the open end up.
+2. Turn the second copy over about its long axis. Face the pockets inward, keeping both open ends at the top.
+3. Bring the flat faces together. Check the outer edges and mounting holes align without forcing them.
+4. Look through the opening and check for obstructions. Try the real tool before choosing mounting hardware.
 <!-- oobb-presentation:end -->

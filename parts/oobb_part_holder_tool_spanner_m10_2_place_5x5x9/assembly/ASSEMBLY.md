@@ -19,4 +19,8 @@ Print two copies of the holder STL. The dark teal half sits against the wall. Th
 
 Generic 10 mm combination spanner using the Bahco 111M-10 as a dimensional reference. Length and head widths and thicknesses follow the catalogue. The straight shank, jaw outline and six-point ring are simplified. The workshop specimen has not been measured. The illustrated pose was checked against the production STL at the original model scale. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_wrench_m10)
 
+
+
+
+
 The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.

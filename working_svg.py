@@ -105,6 +105,8 @@ def main(**kwargs):
         }
         build_mesh(folder, **options)
         draw_sections(folder, part=part)
+    from working_pieces import main as publish_pieces
+    publish_pieces(filter=selected)
     if render:
         from holder_render import render_parts
         from holder_assembly import build_assemblies

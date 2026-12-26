@@ -7,6 +7,8 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB screwdriver holder · 1 place.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/assembly/assembly_instructions.html) · [Offline HTML](../../../../../../../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/assembly/assembly_instructions.html) · [PDF](../../../../../../../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/assembly/parts.csv)
+
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 [![CAD views of Picquic Teeny Turner precision multi-driver](../../../../../../../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/3dpr_presentation.png)](../../../../../../../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/)
@@ -21,7 +23,7 @@ The grid pitch is 15 mm. The dashed line on the plan locates the cross section. 
 
 OOMP ID `oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31`
 
-[Part folder](../../../../../../../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/) · [OOBB navigation](../) · [Source design](https://github.com/oomlout/oomlout_oobb_part_tool_holder_vertical/tree/93a962a09e0c275c3cfa62187182ac3203bde1b2/parts/oobb_part_tool_holder_vertical_3_width_3_height_31_mm_depth_tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic_tool_extra)
+[Part folder](../../../../../../../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/) · [OOBB navigation](../) · [Source design](https://github.com/oomlout/oomlout_oobb_part_tool_holder_vertical/tree/93a962a09e0c275c3cfa62187182ac3203bde1b2/parts/oobb_part_tool_holder_vertical_3_width_3_height_31_mm_depth_tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic_tool_extra) · [Editable YAML](../../../../../../../../config/part_details/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/working.yaml)
 
 <details><summary>Complete part metadata</summary>
 
@@ -164,7 +166,7 @@ id: oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31
 directory: parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31
 md5: 865fb3c3892c505e5dbe2a060dda094b
 md5_6: 865fb3
-md5_6_alpha: 58r03
+md5_6_alpha: 58r03b
 ```
 
 </details>
@@ -172,6 +174,11 @@ md5_6_alpha: 58r03
 ## Parts
 
 Tool and mounting hardware are supplied separately.
+
+Two identical prints. The numbers show where they go.
+
+1. [Rear half](../../../../../../../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/part_1/) · [STL](../../../../../../../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/part_1/3dpr.stl) · Plate 1
+2. [Front half](../../../../../../../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/part_2/) · [STL](../../../../../../../../parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/part_2/3dpr.stl) · Plate 1
 
 ### Print plates
 

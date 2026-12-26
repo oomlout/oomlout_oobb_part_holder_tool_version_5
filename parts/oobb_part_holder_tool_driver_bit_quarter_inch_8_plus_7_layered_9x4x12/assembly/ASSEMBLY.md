@@ -19,6 +19,8 @@ Print two copies of the holder STL. The dark teal half sits against the wall. Th
 
 Representative Wera 851/4 Z PH2 bit, 89 mm long with a quarter-inch drive. The tapered tip is simplified and its length and end diameter are estimated. The illustrated pose was checked against the production STL at the original model scale. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screwdriver_bit_quarter_inch_drive)
 
+
+
 The seven staggered front positions are open-face grooves. Bit retention has not been physically tested.
 
 The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.

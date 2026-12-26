@@ -1,0 +1,29 @@
+id: oobb_part_holder_tool_glue_stick_prit_medium_1_place_4x5x30
+option:
+  tool_type: glue_stick
+  model: prit_medium
+  title: Medium Prit glue stick
+  layout: 1_place
+  width: 4
+  height: 5
+  depth: 30
+  profile: tool_tdpb_glue_stick_prit_medium
+  body_style: vertical_v4
+  show_underside: false
+  source_id: tool_tdpb_glue_stick_prit_medium
+assembly_key: prit_medium
+assembly:
+  tool_id: stationery_glue_stick_medium_prit_style
+  model_kind: pritt_stick
+  layout: 1_place
+  label: Medium Pritt glue stick
+  translation_mm:
+  - 0
+  - -25
+  - 14
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  alignment: Hold the glue stick closed and lower the twist base into the round opening.
+  check: The twist base rests at the pocket floor and the closed cap remains accessible.

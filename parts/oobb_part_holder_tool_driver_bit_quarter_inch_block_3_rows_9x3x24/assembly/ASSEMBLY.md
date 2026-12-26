@@ -8,7 +8,7 @@ AI-generated CAD images and instructions. Errors possible.
 
 ## Assembly and loading
 
-Print the holder once. Place the block upright with the openings facing up.
+Print the holder once. Place the holder upright with the openings facing up.
 
 1. Place the printed block upright with all pocket openings facing up.
 2. Align the bits vertically above the staggered rows of openings.
@@ -17,6 +17,8 @@ Print the holder once. Place the block upright with the openings facing up.
 ## Model and fit
 
 Representative Wera 851/4 Z PH2 bit, 89 mm long with a quarter-inch drive. The tapered tip is simplified and its length and end diameter are estimated. The illustrated pose was checked against the production STL at the original model scale. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screwdriver_bit_quarter_inch_drive)
+
+
 
 
 

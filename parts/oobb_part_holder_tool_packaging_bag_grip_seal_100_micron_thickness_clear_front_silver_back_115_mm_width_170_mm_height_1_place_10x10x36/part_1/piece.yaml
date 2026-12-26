@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2x1x3n_1
+  bip: https://oom.lt/bip/enlist_exile_snap_smile_1
+  md5: https://oom.lt/md5/4ac9f7_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36_1
+source_sha256: f7a92bef867d77d49415fa9a7eaa5a67c42d10d80cb3d4f90def44d10832f903
+stl_sha256: 0eb0fd599a6d1b7546d8928189a6961c129d7a95590044728e0048ba1140414e
+construction: repeat_half

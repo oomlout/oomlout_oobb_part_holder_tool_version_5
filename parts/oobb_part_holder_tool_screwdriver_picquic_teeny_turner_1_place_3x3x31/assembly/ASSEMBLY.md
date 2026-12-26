@@ -19,4 +19,8 @@ Print two copies of the holder STL. The dark teal half sits against the wall. Th
 
 Four coaxial sections follow the archived OOMP drawing, read at its document scale. The handle and exposed bit use simplified round sections. The illustrated pose was checked against the production STL at the original model scale. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screw_driver_multi_driver_precision_size_teeny_turner_model_picquic)
 
+
+
+
+
 The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.

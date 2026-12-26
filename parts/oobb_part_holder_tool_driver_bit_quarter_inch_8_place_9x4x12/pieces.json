@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5qr41d_1",
+      "bip": "https://oom.lt/bip/nasty_maid_holiday_soap_1",
+      "md5": "https://oom.lt/md5/9330c1_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12_1"
+    },
+    "source_sha256": "a1e731708496c50a2bf396856caa40013879cde64de69f180b9d2f663ad42e8b",
+    "stl_sha256": "f0621b752c2ab033fef25cc0859af985ddff04991fd52592b5f0860e3ac0c668",
+    "construction": "repeat_half"
+  },
+  {
+    "parent": "oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5qr41d_2",
+      "bip": "https://oom.lt/bip/nasty_maid_holiday_soap_2",
+      "md5": "https://oom.lt/md5/9330c1_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12_2"
+    },
+    "source_sha256": "a1e731708496c50a2bf396856caa40013879cde64de69f180b9d2f663ad42e8b",
+    "stl_sha256": "f0621b752c2ab033fef25cc0859af985ddff04991fd52592b5f0860e3ac0c668",
+    "construction": "repeat_half"
+  }
+]

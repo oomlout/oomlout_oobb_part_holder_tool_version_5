@@ -1,0 +1,28 @@
+id: oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5
+option:
+  tool_type: knife
+  model: utility_17mm
+  title: Utility knife, 17 mm blade
+  layout: 1_place
+  width: 3
+  height: 5
+  depth: 29.5
+  profile: tool_knife_utility_17_mm_blade
+  body_style: paired_face_up
+  show_underside: false
+  source_id: tool_knife_utility_17_mm_blade
+assembly_key: utility_17mm
+assembly:
+  tool_id: tool_knife_craft_17_mm_black_exacto_style
+  label: Closed utility knife
+  translation_mm:
+  - -7.5
+  - -15.6
+  - 8.96
+  rotation_deg:
+  - 0
+  - 90
+  - 0
+  alignment: Keep the knife closed. Turn the housing edge-on and align the nose with the closed end of
+    the slot.
+  check: The housing sits edge-on in the slot. The heel projects above the holder.

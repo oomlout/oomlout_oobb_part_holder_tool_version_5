@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x3x12
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/130xpk_2
+  bip: https://oom.lt/bip/bridge_dumb_inherit_bulb_2
+  md5: https://oom.lt/md5/1bc87d_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x3x12_2
+source_sha256: 3f5aec03d06c56d08cf2974c96002889bdc4908a82ea81268492cab08fc14681
+stl_sha256: ceb3b802d7f8a8673e4b6930f52c3ccde408248e2db4317e9e0fc9e2a5bdb536
+construction: repeat_half

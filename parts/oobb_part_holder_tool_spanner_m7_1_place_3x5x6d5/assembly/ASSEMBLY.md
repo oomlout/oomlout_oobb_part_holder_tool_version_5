@@ -21,4 +21,6 @@ Generic 7 mm open-end spanner using the FACOM 34.7 as a dimensional reference. L
 
 
 
+
+
 The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.

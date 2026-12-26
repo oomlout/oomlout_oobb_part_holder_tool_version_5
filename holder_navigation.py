@@ -11,7 +11,7 @@ from holder_catalogue import ROOT, natural_key, viewer_url, write_file
 from holder_assembly import print_instruction
 
 sys.path.insert(0, str(ROOT / "components/print_profiles"))
-from print_project_readmes import render_part_print_summary
+from print_project_readmes import render_part_print_summary, plate_tables
 
 NAV = ROOT / "navigation_oobb"
 DISCOVERY = NAV / "oobb" / "part" / "holder_tool"
@@ -152,6 +152,25 @@ def part_page(**kwargs):
         instruction += "\n\nThese tools also have illustrated single-place holder guides. " + " · ".join(references)
     else:
         instruction += f" [Illustrated tool-loading guides]({guide_index})"
+    definition=ROOT/"config"/part["id"]/"working.yaml" if "box_config" in part else ROOT/"config/part_details"/part["id"]/"working.yaml"
+    definition_link=f" · [Editable YAML]({relative(folder,definition)})" if definition.is_file() else ""
+    assembly=canonical/"assembly"
+    downloads=""
+    pieces=""
+    if (assembly/"assembly_instructions.html").is_file():
+        downloads=(f'[Open guide]({viewer_url(part["id"])}) · [Offline HTML]({relative(folder,assembly/"assembly_instructions.html")}) · '
+                   f'[PDF]({relative(folder,assembly/"assembly_instructions.pdf")}) · [Parts CSV]({relative(folder,assembly/"parts.csv")})')
+        if not part.get("assembly_details"):
+            data=json.loads((assembly/"assembly_manifest.json").read_bytes())
+            instruction="This guide illustrates the holder only. Tool fit and retention have not been tested.\n\n"
+            instruction+="\n".join(f'{s["number"]}. {s["action"]}' for s in data["steps"])
+    if (canonical/"pieces.json").is_file():
+        entries=[]
+        for row in json.loads((canonical/"pieces.json").read_bytes()):
+            path=canonical/row["folder"]
+            entries.append(f'{row["index"]}. [{row["name"]}]({relative(folder,path)}) · [STL]({relative(folder,path/"3dpr.stl")}) · Plate {row["plate"]}')
+        note="Two identical prints. The numbers show where they go." if part["construction"]["mode"]=="repeat_half" else "Print one of each half. The numbers follow their positions on the plate."
+        pieces=note+"\n\n"+"\n".join(entries)
     print_summary = render_part_print_summary(canonical, folder, ROOT)
     return f"""# {title}
 
@@ -160,6 +179,8 @@ def part_page(**kwargs):
 ## Summary
 
 OOBB {part['tool_type'].replace('_', ' ')} holder · {layout}.{fit_note}
+
+{downloads}
 
 {PROJECT_ORIGIN}
 
@@ -175,7 +196,7 @@ The grid pitch is 15 mm. The dashed line on the plan locates the cross section. 
 
 OOMP ID `{part['id']}`
 
-[Part folder]({relative(folder, canonical)}) · [OOBB navigation]({relative(folder, leaf.parent)}) · [Source design]({source})
+[Part folder]({relative(folder, canonical)}) · [OOBB navigation]({relative(folder, leaf.parent)}) · [Source design]({source}){definition_link}
 
 <details><summary>Complete part metadata</summary>
 
@@ -188,6 +209,8 @@ OOMP ID `{part['id']}`
 ## Parts
 
 Tool and mounting hardware are supplied separately.
+
+{pieces}
 
 {print_summary}
 
@@ -214,6 +237,8 @@ def publish_catalogue(**kwargs):
         path = root/"parts"/single
         if (path/"assembly/assembly_manifest.json").is_file():
             single_part = yaml.safe_load((path / "working.yaml").read_text(encoding="utf-8"))
+            if not single_part.get("assembly_details"):
+                continue
             label = single_part["assembly_details"]["label"]
             for holder in tool["holders"]:
                 related[holder["id"]].append((label, path))
@@ -295,7 +320,7 @@ def publish_catalogue(**kwargs):
         inventory.append(f"| [{category.replace('_', ' ').capitalize()}]({link}) | {'<br>'.join(titles)} | {len(groups[category])} |")
     inventory.extend(["", "[Illustrated loading guides and print booklets](README.md#assembly)"])
     write_block(root / "TOOLS.md", "\n".join(inventory))
-    guides = [p for p in parts.values() if p.get("assembly_details")]
+    guides = [p for p in parts.values() if (root/"parts"/p["id"]/"assembly/assembly_instructions.html").is_file()]
     guide_table = [
         "| Holder folder | Assembly viewer | Print booklet |",
         "| --- | --- | --- |",
@@ -303,13 +328,15 @@ def publish_catalogue(**kwargs):
     for guide in guides:
         part_path = f"parts/{guide['id']}"
         path = f"{part_path}/assembly"
-        label = guide["assembly_details"]["label"]
+        label = guide["assembly_details"]["label"] if guide.get("assembly_details") else guide["title"]+" · holder only"
         guide_table.append(f"| [{label} · {guide['width']} × {guide['height']} grid]({part_path}/) | [Open viewer]({viewer_url(guide['id'])}) | [PDF]({path}/assembly_instructions.pdf) |")
     guide_links = "\n".join(guide_table) if guides else ""
     example_folder = f"parts/{EXAMPLE_PART}/"
     profiles = print_project_links(root, root / "output" / "main")
     print_section = ""
     if profiles:
+        project=root/"output/main"
+        listing=plate_tables(yaml.safe_load((project/"plates.yaml").read_bytes()),project=project,folder=root,root=root,catalogue=True)
         print_section = f"""## 3D Print
 
 The combined editable Bambu Studio projects and [print summary](output/main/README.md)
@@ -319,12 +346,20 @@ Each file holds up to nine plates.
 
 {profiles}
 
+<details><summary>Plate numbers, holder designs and piece counts</summary>
+
+{listing}
+
+</details>
+
 Each design has its own `working.3mf` and `plates.yaml` alongside its
 production STL and README in `parts/<id>/`. Open the Parts section of the
 part README for its downloads, settings and print notes.
 
 """
     landing = f"""# OOBB tool holders
+
+[Assembly guides](#assembly) · [Browse layouts](TOOLS.md) · [Printer projects](output/main/)
 
 [![Yellow and turquoise tool holders mounted on a black captive nut plate, with round covers on the mounting bolts](source_file/image_main/working_1024.jpg)](source_file/image_main/working.jpg)
 
@@ -354,9 +389,25 @@ Width and height use 15 mm grid units. A 3 × 5 holder has a nominal footprint o
 
 {print_section}## Assembly
 
-Choose a holder to view or print its assembly guide.
+Choose a holder to view or print its assembly guide. Entries marked **holder only** show the mating halves without an independently verified tool model.
 
 {guide_links}
 """
     write_block(root / "README.md", landing)
+    write_file(root/"README_AI.md",
+        "# Tool holders\n\nEdit built-in holders in config/part_details and their shared tool envelopes in config/profiles. "
+        "The box explorer owns config/<full-id>/working.yaml. Keep its dimensions and fit references together. "
+        "Run `python working.py` for populate, materialisation, drawings, per-piece exports, books, printer files and navigation. "
+        "Use `python action_generate_readmes.py` for unchanged production geometry and view poses. "
+        "Check `python action_check_documentation.py` and `python -m pytest -q tests`. See [build notes](presentation/README.md).\n")
+    for key,part in parts.items():
+        source="config/"+key if "box_config" in part else "config/part_details/"+key
+        note=f'# {key}\n\n[Build and downloads](README.md) · [Materialised record](working.yaml) · [Print inventory](plates.yaml)\n\n'
+        if (root/source/"working.yaml").exists():
+            note+=f'[Editable design](../../{source}/working.yaml)\n\n'
+        if "box_config" not in part:
+            note+=f'[Tool envelope](../../config/profiles/{part["profile"]}.yaml)\n\n'
+        note+=f'Construction uses {part["construction"]["mode"]}. {print_instruction(part=part)} '
+        note+="Treat the illustrated fit as a CAD check only." if part.get("assembly_details") else "This guide covers assembly only. Check fit against the actual tool."
+        write_file(root/"parts"/key/"README_AI.md",note+"\n")
 

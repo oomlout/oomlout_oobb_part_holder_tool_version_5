@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_timer_round_80mm_1_place_7x3x34",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2p2zzc_1",
+      "bip": "https://oom.lt/bip/eagle_twin_slam_frame_1",
+      "md5": "https://oom.lt/md5/451d6f_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_timer_round_80mm_1_place_7x3x34_1"
+    },
+    "source_sha256": "9f7063266d463b847b860768d8ac0d504fdf9747d1f4b799a4c1b9196dc048de",
+    "stl_sha256": "637686d4cc0b6a24020ce13ec1bc77eef29f0710912df056f58ce6c6353dc749",
+    "construction": "repeat_half"
+  },
+  {
+    "parent": "oobb_part_holder_tool_timer_round_80mm_1_place_7x3x34",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2p2zzc_2",
+      "bip": "https://oom.lt/bip/eagle_twin_slam_frame_2",
+      "md5": "https://oom.lt/md5/451d6f_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_timer_round_80mm_1_place_7x3x34_2"
+    },
+    "source_sha256": "9f7063266d463b847b860768d8ac0d504fdf9747d1f4b799a4c1b9196dc048de",
+    "stl_sha256": "637686d4cc0b6a24020ce13ec1bc77eef29f0710912df056f58ce6c6353dc749",
+    "construction": "repeat_half"
+  }
+]

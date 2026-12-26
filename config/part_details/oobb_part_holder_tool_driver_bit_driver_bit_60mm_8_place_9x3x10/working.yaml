@@ -1,0 +1,40 @@
+id: oobb_part_holder_tool_driver_bit_driver_bit_60mm_8_place_9x3x10
+option:
+  tool_type: driver_bit
+  model: driver_bit_60mm
+  title: Driver bit, 60 mm profile
+  layout: 8_place
+  width: 9
+  height: 3
+  depth: 10
+  profile: tool_screwdriver_driver_bit
+  body_style: vertical_v4
+  count: 8
+  spacing_mm: 15
+  show_underside: false
+  source_id: tool_screwdriver_driver_bit_x8
+assembly_key: oobb_part_holder_tool_driver_bit_driver_bit_60mm_8_place_9x3x10
+assembly:
+  tool_id: tool_screwdriver_bit_60_mm_profile
+  model_kind: double_ended_bit
+  layout: 8_place
+  label: 8 60 mm driver bits
+  translation_mm:
+  - 0
+  - -10
+  - 4
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  instance_x_mm:
+  - -52.5
+  - -37.5
+  - -22.5
+  - -7.5
+  - 7.5
+  - 22.5
+  - 37.5
+  - 52.5
+  alignment: Hold the bits vertically above their round pockets.
+  check: Each lower tip rests at the bottom and each upper tip remains accessible.

@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_hex_key_small_metric_set_6_reverse_5x5x8
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/22lg7w_2
+  bip: https://oom.lt/bip/crush_suffer_text_chest_2
+  md5: https://oom.lt/md5/351b17_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_hex_key_small_metric_set_6_reverse_5x5x8_2
+source_sha256: 8cb96cc9e7334b164dafcc912d40fba4cdbe6eb13aa23ba03ae5f148e6d9879c
+stl_sha256: 309bcd3816678456dad9174cca8fe4016442289cfaeef084a8c93d10371d66d7
+construction: handed_pair

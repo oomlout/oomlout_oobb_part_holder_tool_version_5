@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_marker_sharpie_2_place_5x5x15",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1kpj6r_1",
+      "bip": "https://oom.lt/bip/choose_wheel_now_diagram_1",
+      "md5": "https://oom.lt/md5/285f42_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_marker_sharpie_2_place_5x5x15_1"
+    },
+    "source_sha256": "02134597b7a1f6549e7476d5efc8d4c4e02933cc0712e3bef42164a8991be6fd",
+    "stl_sha256": "df9cf1c8ac124b54fe6339aa0086a9e3908de83a02c30edbb4c259371cbddfcd",
+    "construction": "repeat_half"
+  },
+  {
+    "parent": "oobb_part_holder_tool_marker_sharpie_2_place_5x5x15",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1kpj6r_2",
+      "bip": "https://oom.lt/bip/choose_wheel_now_diagram_2",
+      "md5": "https://oom.lt/md5/285f42_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_marker_sharpie_2_place_5x5x15_2"
+    },
+    "source_sha256": "02134597b7a1f6549e7476d5efc8d4c4e02933cc0712e3bef42164a8991be6fd",
+    "stl_sha256": "df9cf1c8ac124b54fe6339aa0086a9e3908de83a02c30edbb4c259371cbddfcd",
+    "construction": "repeat_half"
+  }
+]

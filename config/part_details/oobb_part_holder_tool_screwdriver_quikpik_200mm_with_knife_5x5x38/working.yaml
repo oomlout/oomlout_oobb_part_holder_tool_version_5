@@ -1,0 +1,44 @@
+id: oobb_part_holder_tool_screwdriver_quikpik_200mm_with_knife_5x5x38
+option:
+  tool_type: screwdriver
+  model: quikpik_200mm
+  title: Quikpik 200 mm multi-driver and utility knife
+  layout: with_knife
+  width: 5
+  height: 5
+  depth: 38
+  profile: tool_screwdriver_multi_quikpik_200_mm_knife
+  body_style: paired_face_up
+  show_underside: false
+  source_id: tool_screwdriver_multi_quikpik_200_mm_knife
+assembly_key: oobb_part_holder_tool_screwdriver_quikpik_200mm_with_knife_5x5x38
+assembly:
+  tool_id: tool_screw_driver_multi_driver_200_mm_quikpik
+  model_kind: picquic_sixpac
+  layout: with_knife
+  label: Multi-driver and knife
+  primary_label: Picquic multi-driver
+  translation_mm:
+  - 15
+  - -25
+  - 18
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  alignment: Keep the utility knife closed and align it edge-on with its slot. Point the multi-driver
+    bit down into the round pocket.
+  check: The closed knife and multi-driver sit in their separate pockets with their handles accessible.
+  additional_tools:
+  - key: knife
+    tool_id: tool_knife_craft_17_mm_black_exacto_style
+    model_kind: photo_reference
+    label: Closed utility knife
+    translation_mm:
+    - -22.5
+    - -23.1
+    - 8.96
+    rotation_deg:
+    - 0
+    - 90
+    - 0

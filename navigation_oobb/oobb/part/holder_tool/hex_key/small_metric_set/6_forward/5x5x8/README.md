@@ -7,6 +7,8 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB hex key holder · 6 forward.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8/assembly/assembly_instructions.html) · [Offline HTML](../../../../../../../../parts/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8/assembly/assembly_instructions.html) · [PDF](../../../../../../../../parts/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../parts/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8/assembly/parts.csv)
+
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 [![CAD views of Small metric hex keys, 1.5–5 mm](../../../../../../../../parts/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8/3dpr_presentation.png)](../../../../../../../../parts/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8/)
@@ -21,7 +23,7 @@ The grid pitch is 15 mm. The dashed line on the plan locates the cross section. 
 
 OOMP ID `oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8`
 
-[Part folder](../../../../../../../../parts/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8/) · [OOBB navigation](../) · [Source design](https://github.com/oomlout/oomlout_oobb_version_4/blob/41f5386997faef4473c959dfb8c929864d7bf697/oobb_make_sets.py#L626)
+[Part folder](../../../../../../../../parts/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8/) · [OOBB navigation](../) · [Source design](https://github.com/oomlout/oomlout_oobb_version_4/blob/41f5386997faef4473c959dfb8c929864d7bf697/oobb_make_sets.py#L626) · [Editable YAML](../../../../../../../../config/part_details/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8/working.yaml)
 
 <details><summary>Complete part metadata</summary>
 
@@ -315,7 +317,7 @@ id: oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8
 directory: parts/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8
 md5: 87f67957fd2ed691dfbc25771dbd2f61
 md5_6: 87f679
-md5_6_alpha: 5azcp
+md5_6_alpha: 5azcpt
 ```
 
 </details>
@@ -323,6 +325,11 @@ md5_6_alpha: 5azcp
 ## Parts
 
 Tool and mounting hardware are supplied separately.
+
+Print one of each half. The numbers follow their positions on the plate.
+
+1. [Rear half](../../../../../../../../parts/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8/part_1/) · [STL](../../../../../../../../parts/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8/part_1/3dpr.stl) · Plate 1
+2. [Front half](../../../../../../../../parts/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8/part_2/) · [STL](../../../../../../../../parts/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8/part_2/3dpr.stl) · Plate 1
 
 ### Print plates
 

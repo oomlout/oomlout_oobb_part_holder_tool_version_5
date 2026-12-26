@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_spanner_m13_1_place_3x5x10
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/86kfiu_1
+  bip: https://oom.lt/bip/spider_polar_pole_scout_1
+  md5: https://oom.lt/md5/d1b4ee_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_spanner_m13_1_place_3x5x10_1
+source_sha256: ad7781ac60c907da1679a3d370f60d0f6638bc8e9b92f705765046d42bc515ce
+stl_sha256: 69de5c1d5308de399104a8bd785e93215c47692207ffe63c4e0831505ffafbd1
+construction: repeat_half

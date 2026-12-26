@@ -7,6 +7,8 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB driver bit holder · block 3 rows.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24/assembly/assembly_instructions.html) · [Offline HTML](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24/assembly/assembly_instructions.html) · [PDF](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24/assembly/parts.csv)
+
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 [![CAD views of Quarter-inch drive bit block, 3 rows](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24/3dpr_presentation.png)](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24/)
@@ -21,7 +23,7 @@ The grid pitch is 15 mm. The dashed line on the plan locates the cross section. 
 
 OOMP ID `oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24`
 
-[Part folder](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24/) · [OOBB navigation](../) · [Source design](../../../../../../../../working_oomp_populate.py)
+[Part folder](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24/) · [OOBB navigation](../) · [Source design](../../../../../../../../working_oomp_populate.py) · [Editable YAML](../../../../../../../../config/part_details/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24/working.yaml)
 
 <details><summary>Complete part metadata</summary>
 
@@ -252,7 +254,7 @@ id: oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24
 directory: parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x2x24
 md5: bc22839f29a5b5b7122abd0e5490f0ac
 md5_6: bc2283
-md5_6_alpha: 7c9kz
+md5_6_alpha: 7c9kzc
 ```
 
 </details>
@@ -260,6 +262,8 @@ md5_6_alpha: 7c9kz
 ## Parts
 
 Tool and mounting hardware are supplied separately.
+
+
 
 ### Print plates
 

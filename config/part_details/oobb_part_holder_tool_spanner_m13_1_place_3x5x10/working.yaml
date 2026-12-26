@@ -1,0 +1,29 @@
+id: oobb_part_holder_tool_spanner_m13_1_place_3x5x10
+option:
+  tool_type: spanner
+  model: m13
+  title: M13 spanner
+  layout: 1_place
+  width: 3
+  height: 5
+  depth: 10
+  profile: tool_spanner_m13
+  body_style: vertical_v4
+  show_underside: false
+assembly_key: m13
+assembly:
+  tool_id: tool_wrench_m13
+  model_kind: combination_spanner
+  layout: 1_place
+  label: 13 mm spanner
+  translation_mm:
+  - 0
+  - -26
+  - 4
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  alignment: Hold the spanner flat against the wall plane with the ring end down. Centre it over the top
+    opening.
+  check: Rest the ring on the pocket floor. The open jaw remains above the holder.

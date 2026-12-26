@@ -1,0 +1,28 @@
+id: oobb_part_holder_tool_side_cutters_generic_110mm_1_place_5x5x13
+option:
+  tool_type: side_cutters
+  model: generic_110mm
+  title: Red side cutters, 110 mm
+  layout: 1_place
+  width: 5
+  height: 5
+  depth: 13
+  profile: tool_side_cutters_generic_110_mm_red
+  body_style: vertical_v4
+  show_underside: false
+  source_id: tool_side_cutters_generic_110_mm_red
+assembly_key: generic_110mm
+assembly:
+  tool_id: tool_side_cutters_110_mm_length_red
+  label: Red side cutters
+  translation_mm:
+  - -1.84
+  - -16.5
+  - 0
+  rotation_deg:
+  - 0
+  - 0
+  - 0.24
+  alignment: Point the cutting head toward the closed end. Align the steel arms with the widening pocket.
+  check: Leave both red grips clear of the open end. The jaw tips sit short of the end wall in the photographed
+    pose.

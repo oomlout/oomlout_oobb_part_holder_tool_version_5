@@ -1,0 +1,41 @@
+id: oobb_part_holder_tool_marker_sharpie_style_13mm_4_place_7x5x17
+option:
+  tool_type: marker
+  model: sharpie_style_13mm
+  title: Sharpie-style felt-tip pen, 13 × 137 mm
+  layout: 4_place
+  width: 7
+  height: 5
+  depth: 17
+  profile: sharpie_style_13mm
+  count: 4
+  spacing_mm: 20
+  offset_mm:
+  - 0
+  - 45.5
+  - 0
+  layered: false
+  body_style: vertical_project
+  show_underside: true
+  source_id: oobb_part_tool_holder_vertical_7_width_5_height_17_mm_depth_stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style_tool_4_multiple_extra
+assembly_key: oobb_part_holder_tool_marker_sharpie_style_13mm_4_place_7x5x17
+assembly:
+  tool_id: stationery_felt_tip_pen_13_mm_diameter_137_mm_length_sharpie_style
+  model_kind: marker
+  layout: 4_place
+  label: 13 mm marker, 4-place
+  translation_mm:
+  - 0
+  - -23
+  - 0
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  instance_x_mm:
+  - -30
+  - -10
+  - 10
+  - 30
+  alignment: Hold the capped markers vertically above their openings.
+  check: Each marker rests at its pocket floor with the cap accessible.

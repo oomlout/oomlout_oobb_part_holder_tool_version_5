@@ -1,0 +1,33 @@
+id: oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30
+option:
+  tool_type: stapler
+  model: draper_8692
+  title: Draper 8692 stapler
+  fit_note: The 102 × 26 mm opening leaves 1 mm on each side of the upright 100 × 24 mm tool. The pocket
+    holds 77.25 mm of its 155 mm length, leaving about half above the rim.
+  layout: 1_place
+  width: 9
+  height: 6
+  depth: 30
+  profile: tool_stapler_draper_8692
+  body_style: vertical_v4
+  bottom_m6_clearance_mm: 1.5
+  source_id: tool_stapler_draper_8692
+assembly_key: draper_8692
+assembly:
+  tool_id: tool_stapler_draper_8692
+  model_kind: box
+  layout: 1_place
+  label: Draper 8692 stapler
+  translation_mm:
+  - 50
+  - -32.75
+  - 2
+  rotation_deg:
+  - 0
+  - 0
+  - 90
+  withdraw_mm: 90
+  alignment: Hold the stapler upright with its 155 mm length vertical and its broad side parallel to the
+    wall.
+  check: Seat the stapler on the pocket floor. About half its length should project above the holder.

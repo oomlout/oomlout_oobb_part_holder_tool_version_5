@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_spanner_m8_1_place_3x5x7d5",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6k3kys_1",
+      "bip": "https://oom.lt/bip/pool_poverty_patch_mom_1",
+      "md5": "https://oom.lt/md5/a81522_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_spanner_m8_1_place_3x5x7d5_1"
+    },
+    "source_sha256": "4235d4bbd8b6de70504638099c9ba5dbd143bb6b52b1d24dceb7a8d9fb27db9a",
+    "stl_sha256": "09c91458612886a454a32dbbe0610422239a05e3f8d35ab37c836a00e9143b12",
+    "construction": "repeat_half"
+  },
+  {
+    "parent": "oobb_part_holder_tool_spanner_m8_1_place_3x5x7d5",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6k3kys_2",
+      "bip": "https://oom.lt/bip/pool_poverty_patch_mom_2",
+      "md5": "https://oom.lt/md5/a81522_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_spanner_m8_1_place_3x5x7d5_2"
+    },
+    "source_sha256": "4235d4bbd8b6de70504638099c9ba5dbd143bb6b52b1d24dceb7a8d9fb27db9a",
+    "stl_sha256": "09c91458612886a454a32dbbe0610422239a05e3f8d35ab37c836a00e9143b12",
+    "construction": "repeat_half"
+  }
+]

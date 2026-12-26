@@ -1,0 +1,32 @@
+id: oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28
+option:
+  tool_type: pliers
+  model: locking_stanley_fmht0_75467
+  title: Stanley FATMAX straight-jaw locking pliers, 180 mm
+  fit_note: The 77 × 24 mm opening gives 1 mm clearance on each side of the 75 × 180 × 22 mm box. The
+    pocket supports 92.25 mm of the length, leaving about 88 mm above the rim.
+  layout: 1_place
+  width: 7
+  height: 7
+  depth: 28
+  profile: tool_pliers_locking_stanley_fmht0_75467
+  body_style: vertical_v4
+  bottom_m6_clearance_mm: 1.5
+  source_id: tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467
+assembly_key: locking_stanley_fmht0_75467
+assembly:
+  tool_id: tool_pliers_locking_180_mm_length_straight_jaw_stanley_fmht0_75467
+  model_kind: box
+  layout: 1_place
+  label: Stanley locking pliers
+  translation_mm:
+  - -37.5
+  - -40.25
+  - 2
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  withdraw_mm: 105
+  alignment: Hold the closed pliers upright with the jaws down and the broad side parallel to the wall.
+  check: Rest the jaws on the pocket floor. Leave the handles above the rim.

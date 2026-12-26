@@ -1,0 +1,28 @@
+id: oobb_part_holder_tool_pliers_needle_nose_130mm_1_place_5x5x12
+option:
+  tool_type: pliers
+  model: needle_nose_130mm
+  title: Blue needle-nose pliers, 130 mm
+  layout: 1_place
+  width: 5
+  height: 5
+  depth: 12
+  profile: tool_pliers_needlenose_generic_130_mm_blue
+  body_style: vertical_v4
+  show_underside: false
+  source_id: tool_pliers_needlenose_generic_130_mm_blue
+assembly_key: needle_nose_130mm
+assembly:
+  tool_id: tool_pliers_needle_nose_130_mm_length_blue
+  label: Blue needle-nose pliers
+  translation_mm:
+  - -9.55
+  - -24.21
+  - 0.25
+  rotation_deg:
+  - 0
+  - 0
+  - 2.16
+  alignment: Point the long jaws toward the closed end of the recess. Centre the steel nose between the
+    rails.
+  check: The blue grips extend beyond the open end, with the pivot inside the holder.

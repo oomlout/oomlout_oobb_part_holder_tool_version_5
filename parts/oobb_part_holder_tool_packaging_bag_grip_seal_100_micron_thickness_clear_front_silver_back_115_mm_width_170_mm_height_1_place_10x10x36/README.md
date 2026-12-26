@@ -7,6 +7,8 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB packaging bag grip seal holder · 1 place. The 122 × 32 mm opening leaves 1 mm clearance on each side. The pocket supports 127.5 mm (75%) of the upright tool. The assembled holder measures 149 × 149 × 36 mm.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36/assembly/assembly_instructions.html) · [Offline HTML](assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
+
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 [![CAD views of Packaging bag grip seal 100 micron thickness clear front silver back 115 mm width 170 mm height](3dpr_presentation.png)](./)
@@ -21,7 +23,7 @@ The grid pitch is 15 mm. The dashed line on the plan locates the cross section. 
 
 OOMP ID `oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36`
 
-[Part folder](./) · [OOBB navigation](../../navigation_oobb/oobb/part/holder_tool/packaging_bag_grip_seal/100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height/1_place/) · [Source design](../../config/oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36/working.yaml)
+[Part folder](./) · [OOBB navigation](../../navigation_oobb/oobb/part/holder_tool/packaging_bag_grip_seal/100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height/1_place/) · [Source design](../../config/oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36/working.yaml) · [Editable YAML](../../config/oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36/working.yaml)
 
 <details><summary>Complete part metadata</summary>
 
@@ -180,7 +182,7 @@ id: oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_fro
 directory: parts/oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36
 md5: 4ac9f735665b68779e21d97b94b3dea1
 md5_6: 4ac9f7
-md5_6_alpha: 2x1x3
+md5_6_alpha: 2x1x3n
 ```
 
 </details>
@@ -188,6 +190,11 @@ md5_6_alpha: 2x1x3
 ## Parts
 
 Tool and mounting hardware are supplied separately.
+
+Two identical prints. The numbers show where they go.
+
+1. [Rear half](part_1/) · [STL](part_1/3dpr.stl) · Plate 1
+2. [Front half](part_2/) · [STL](part_2/3dpr.stl) · Plate 2
 
 ### Print plates
 

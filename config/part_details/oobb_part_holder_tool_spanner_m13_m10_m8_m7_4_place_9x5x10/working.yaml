@@ -1,0 +1,66 @@
+id: oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10
+option:
+  tool_type: spanner
+  model: m13_m10_m8_m7
+  title: M13, M10, M8 and M7 spanners
+  layout: 4_place
+  width: 9
+  height: 5
+  depth: 10
+  profile: four_spanners
+  body_style: paired_face_up
+assembly_key: oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10
+assembly:
+  tool_id: tool_wrench_m13
+  model_kind: combination_spanner
+  layout: 4_place
+  label: Four metric spanners
+  primary_label: 13 mm spanner
+  translation_mm:
+  - -41
+  - -25
+  - 4
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  alignment: Align the four spanners with their matching pockets. The 13 and 10 mm ring ends point down;
+    the 8 and 7 mm open ends point down.
+  check: Each spanner rests at its pocket floor. From left to right the sizes are 13, 10, 8 and 7 mm.
+  additional_tools:
+  - key: spanner_m10
+    tool_id: tool_wrench_m10
+    model_kind: combination_spanner
+    label: 10 mm spanner
+    translation_mm:
+    - -11
+    - -25
+    - 4
+    rotation_deg:
+    - 0
+    - 0
+    - 0
+  - key: spanner_m8
+    tool_id: tool_wrench_m8
+    model_kind: combination_spanner
+    label: 8 mm spanner
+    translation_mm:
+    - 15
+    - 120
+    - 4
+    rotation_deg:
+    - 0
+    - 0
+    - 180
+  - key: spanner_m7
+    tool_id: tool_wrench_m7
+    model_kind: open_spanner
+    label: 7 mm spanner
+    translation_mm:
+    - 39
+    - -25
+    - 4
+    rotation_deg:
+    - 0
+    - 0
+    - 0

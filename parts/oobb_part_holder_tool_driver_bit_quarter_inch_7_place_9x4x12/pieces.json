@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x4x12",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7eiyav_1",
+      "bip": "https://oom.lt/bip/sad_vicious_salad_mosquito_1",
+      "md5": "https://oom.lt/md5/bdbe72_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x4x12_1"
+    },
+    "source_sha256": "a4a5d984ea30c9651530a58f97c8c97d74e9efd9d77b6b6885a29957be43e529",
+    "stl_sha256": "22038e6dd2e3ab18a2ed7519fecf08152a563ff2cefac7a38dc482d3782246cc",
+    "construction": "repeat_half"
+  },
+  {
+    "parent": "oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x4x12",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7eiyav_2",
+      "bip": "https://oom.lt/bip/sad_vicious_salad_mosquito_2",
+      "md5": "https://oom.lt/md5/bdbe72_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x4x12_2"
+    },
+    "source_sha256": "a4a5d984ea30c9651530a58f97c8c97d74e9efd9d77b6b6885a29957be43e529",
+    "stl_sha256": "22038e6dd2e3ab18a2ed7519fecf08152a563ff2cefac7a38dc482d3782246cc",
+    "construction": "repeat_half"
+  }
+]

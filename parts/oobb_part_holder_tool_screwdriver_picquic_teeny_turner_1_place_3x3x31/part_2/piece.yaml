@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/58r03b_2
+  bip: https://oom.lt/bip/main_work_valley_banner_2
+  md5: https://oom.lt/md5/865fb3_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31_2
+source_sha256: aef1e292fbf2bd6ca5988d928de8eef21a737c78fdf5b616317d56307230f89b
+stl_sha256: 4852dd50e47f0b4bcf55d11f90129305770ac3aa6cc09356558443332715572c
+construction: repeat_half

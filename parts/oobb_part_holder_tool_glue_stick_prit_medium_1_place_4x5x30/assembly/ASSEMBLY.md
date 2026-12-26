@@ -21,4 +21,6 @@ Representative PLUS Pritt medium NS-702, approximately 20 g and 26 × 95 mm. The
 
 
 
+
+
 The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.

@@ -1,0 +1,13 @@
+id: oobb_part_holder_tool_drill_cleaner_tdpb_m3_1_place_3x5x17
+option:
+  tool_type: drill_cleaner
+  model: tdpb_m3
+  title: TDPB M3 drill cleaner
+  layout: 1_place
+  width: 3
+  height: 5
+  depth: 17
+  profile: tool_tdpb_drill_cleaner_m3
+  body_style: vertical_v4
+  show_underside: true
+  source_id: tool_tdpb_drill_cleaner_m3

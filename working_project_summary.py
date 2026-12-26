@@ -91,6 +91,9 @@ def build_plates(**kwargs):
                 source_stls=[f"parts/{identifier}/3dpr.stl"],
                 notes=f"Half {number} of 2. Print both plates once." if split else notes[mode],
             ))
+    # Keep the built-in plate numbers stable as explorer boxes are added.
+    boxes={key for key,_,part in records(filter=kwargs["filter"]) if "box_config" in part}
+    plates.sort(key=lambda plate:plate.part_id in boxes)
     return plates
 
 

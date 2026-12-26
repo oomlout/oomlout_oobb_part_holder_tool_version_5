@@ -119,5 +119,12 @@ Open a 3MF in Bambu Studio and select the listed plate.
 | 8 | [timer round 80mm 1 place 7x3x34](../../parts/oobb_part_holder_tool_timer_round_80mm_1_place_7x3x34) | 2 | Two prints of the holder half. |
 | 9 | [wire strippers generic 120mm 1 place 5x5x13](../../parts/oobb_part_holder_tool_wire_strippers_generic_120mm_1_place_5x5x13) | 2 | Two prints of the holder half. |
 
+**[working_9.3mf](working_9.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | [packaging bag grip seal 100 micron thickness clear front silver back 115 mm width 170 mm height 1 place 10x10x36 - half 1 of 2](../../parts/oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36) | 1 | Half 1 of 2. Print both plates once. |
+| 2 | [packaging bag grip seal 100 micron thickness clear front silver back 115 mm width 170 mm height 1 place 10x10x36 - half 2 of 2](../../parts/oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36) | 1 | Half 2 of 2. Print both plates once. |
+
 [Plate details (YAML)](plates.yaml) · [Project README](../../README.md)
 <!-- oobb-print-projects:end -->

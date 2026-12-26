@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/6objso_2
+  bip: https://oom.lt/bip/prison_record_antenna_play_2
+  md5: https://oom.lt/md5/ab1678_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5_2
+source_sha256: 6f0b2144ce571bd36082590ec7f3c7f94c12d0eb2f4b520556c29da328b03e8f
+stl_sha256: 6f10beb03534d01f2c0442730ffdc98e4843a60a714da0250f3cf863e4c786ba
+construction: handed_pair

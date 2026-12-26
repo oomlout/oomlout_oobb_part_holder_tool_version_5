@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_glue_stick_prit_medium_with_knife_5x5x30
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3htspg_1
+  bip: https://oom.lt/bip/flower_patch_frequent_cliff_1
+  md5: https://oom.lt/md5/599419_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_glue_stick_prit_medium_with_knife_5x5x30_1
+source_sha256: 0629120d5d6daad8e4e9e591656dc52044d0e1e1d2d617ac263a398696d3aa73
+stl_sha256: 612ddb51e59b9f617d9189f1cebf8cdeb15392b6e9d9f634233aaf486d52962c
+construction: paired_layout

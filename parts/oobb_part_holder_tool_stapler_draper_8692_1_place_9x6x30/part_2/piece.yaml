@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/74j2nf_2
+  bip: https://oom.lt/bip/repeat_afford_square_fog_2
+  md5: https://oom.lt/md5/b6a08f_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_stapler_draper_8692_1_place_9x6x30_2
+source_sha256: 5384b300b2253e576555dd27969e9acee5dfaf2bef8927709913a971fc8a7da7
+stl_sha256: 3a536851e9ad2399a4857194882418dbd5387de7056eef29bbbaeb48c5296018
+construction: repeat_half

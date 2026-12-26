@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_marker_german_big_4_place_8x5x22
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2pho1e_1
+  bip: https://oom.lt/bip/earth_diesel_earth_leader_1
+  md5: https://oom.lt/md5/4567b1_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_marker_german_big_4_place_8x5x22_1
+source_sha256: b0e62212a0575740dfdccda072096d2b4c4bf5edaeae6aecef910038dfa9a59c
+stl_sha256: a3fa77c5e636c7353ea1e68536c349d3973b80ca51a98aac8dfd0c0e0aeb174a
+construction: repeat_half

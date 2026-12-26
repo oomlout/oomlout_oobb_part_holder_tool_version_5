@@ -1,0 +1,28 @@
+id: oobb_part_holder_tool_spanner_m8_1_place_3x5x7d5
+option:
+  tool_type: spanner
+  model: m8
+  title: M8 spanner
+  layout: 1_place
+  width: 3
+  height: 5
+  depth: 7.5
+  profile: tool_spanner_m8
+  body_style: vertical_v4
+  show_underside: false
+assembly_key: m8
+assembly:
+  tool_id: tool_wrench_m8
+  model_kind: combination_spanner
+  layout: 1_place
+  label: 8 mm spanner
+  translation_mm:
+  - 0
+  - 117.75
+  - 2.75
+  rotation_deg:
+  - 0
+  - 0
+  - 180
+  alignment: Point the open jaws down and centre them over the pocket.
+  check: The open head rests at the pocket floor and the ring end remains accessible above the holder.

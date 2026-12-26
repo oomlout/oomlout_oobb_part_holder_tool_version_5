@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/7b97ow_2
+  bip: https://oom.lt/bip/rocket_farm_candy_rack_2
+  md5: https://oom.lt/md5/bb6a64_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5_2
+source_sha256: 19fe37aa1aa0962dfcaa8a892901f9f9476715095165ea35dd01bb07e140d1b6
+stl_sha256: 1c6fc6ff5ea5990efd17fca83555affa1d04e4ed1dbebbda1a1b2bb0e2c1e7f6
+construction: repeat_half

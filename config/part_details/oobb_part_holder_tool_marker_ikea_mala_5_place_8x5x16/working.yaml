@@ -1,0 +1,15 @@
+id: oobb_part_holder_tool_marker_ikea_mala_5_place_8x5x16
+option:
+  tool_type: marker
+  model: ikea_mala
+  title: IKEA MÅLA marker
+  layout: 5_place
+  width: 8
+  height: 5
+  depth: 16
+  profile: tool_marker_ikea_mala
+  body_style: vertical_v4
+  count: 5
+  spacing_mm: 18.75
+  show_underside: true
+  source_id: tool_marker_ikea_mala_x5

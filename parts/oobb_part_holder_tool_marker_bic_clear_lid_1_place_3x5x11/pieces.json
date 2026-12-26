@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_marker_bic_clear_lid_1_place_3x5x11",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1m8cqt_1",
+      "bip": "https://oom.lt/bip/city_play_maid_crucial_1",
+      "md5": "https://oom.lt/md5/2974ca_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_marker_bic_clear_lid_1_place_3x5x11_1"
+    },
+    "source_sha256": "3e3a3eca779a39f57c641d962450db14afd99c5fcec01d849f58c287eb5b8b6e",
+    "stl_sha256": "807889f0612007d0c221067b4f82b0227a3c11fa40b65d85256520f149fb8aa2",
+    "construction": "repeat_half"
+  },
+  {
+    "parent": "oobb_part_holder_tool_marker_bic_clear_lid_1_place_3x5x11",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1m8cqt_2",
+      "bip": "https://oom.lt/bip/city_play_maid_crucial_2",
+      "md5": "https://oom.lt/md5/2974ca_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_marker_bic_clear_lid_1_place_3x5x11_2"
+    },
+    "source_sha256": "3e3a3eca779a39f57c641d962450db14afd99c5fcec01d849f58c287eb5b8b6e",
+    "stl_sha256": "807889f0612007d0c221067b4f82b0227a3c11fa40b65d85256520f149fb8aa2",
+    "construction": "repeat_half"
+  }
+]

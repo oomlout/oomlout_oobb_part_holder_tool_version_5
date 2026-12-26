@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/2ezlye_2
+  bip: https://oom.lt/bip/digital_hotel_ostrich_vehicle_2
+  md5: https://oom.lt/md5/3dedc6_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10_2
+source_sha256: 1d2e4a72c5d127dc889ac3674cfcb288413e000014fddbd37e72af8d36e7d82e
+stl_sha256: a5171d676a90e3c99ace23a4aa8ab1c0e75c121eb35e8498ecc4dd929298bdb7
+construction: repeat_half

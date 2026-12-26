@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_glue_stick_prit_medium_with_knife_5x5x30
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/3htspg_2
+  bip: https://oom.lt/bip/flower_patch_frequent_cliff_2
+  md5: https://oom.lt/md5/599419_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_glue_stick_prit_medium_with_knife_5x5x30_2
+source_sha256: 0629120d5d6daad8e4e9e591656dc52044d0e1e1d2d617ac263a398696d3aa73
+stl_sha256: b82cc457facd3c82b4aaa68b8af3cde7b56462439e2ef5106a8e1eef00dd21c5
+construction: paired_layout

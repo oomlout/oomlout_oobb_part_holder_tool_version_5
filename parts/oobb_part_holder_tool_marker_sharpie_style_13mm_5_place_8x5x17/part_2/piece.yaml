@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_marker_sharpie_style_13mm_5_place_8x5x17
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/8yo4qd_2
+  bip: https://oom.lt/bip/toss_relief_nasty_vacuum_2
+  md5: https://oom.lt/md5/e5b6aa_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_marker_sharpie_style_13mm_5_place_8x5x17_2
+source_sha256: 15f3a855706f621047e5f735743ef84e8b17ace506002fa21fb81018fad2a96d
+stl_sha256: 587e7698f8afdef5cd3cd16b84c2649b71adfbd2cde841acbd3d800d48074b96
+construction: repeat_half

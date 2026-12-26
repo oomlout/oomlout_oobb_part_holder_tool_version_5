@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_wire_strippers_generic_120mm_1_place_5x5x13
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/97yrex_2
+  bip: https://oom.lt/bip/unable_place_ride_job_2
+  md5: https://oom.lt/md5/ec54ba_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_wire_strippers_generic_120mm_1_place_5x5x13_2
+source_sha256: bee0e94b1d65ea848bb2893e221b31d73918dc1dd290fd81ad24ee677946a654
+stl_sha256: 9eeca27c06e49dd3c4f62002e767204ee0ec60388cb67ae79625ea1fb2f8345d
+construction: repeat_half

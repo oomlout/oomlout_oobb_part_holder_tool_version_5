@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_2_place_5x5x20
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/4m1gfx_2
+  bip: https://oom.lt/bip/involve_plunge_split_laundry_2
+  md5: https://oom.lt/md5/7634df_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_2_place_5x5x20_2
+source_sha256: 13ee01286305a98349ffd7884de3ef089832bd69ddb84a85313d1959a52b86cb
+stl_sha256: bbc45667a82990d2c87b7421c04987d9ab0413da61cde4a9e0fdf16d1cf7c5e9
+construction: repeat_half

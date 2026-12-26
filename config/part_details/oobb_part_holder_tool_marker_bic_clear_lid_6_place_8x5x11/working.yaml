@@ -1,0 +1,15 @@
+id: oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11
+option:
+  tool_type: marker
+  model: bic_clear_lid
+  title: BIC clear-lid marker
+  layout: 6_place
+  width: 8
+  height: 5
+  depth: 11
+  profile: tool_marker_bic_clear_lid
+  body_style: vertical_v4
+  count: 6
+  spacing_mm: 15
+  show_underside: true
+  source_id: tool_marker_bic_clear_lid_x6

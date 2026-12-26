@@ -7,6 +7,8 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB spanner holder · 4 place.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10/assembly/assembly_instructions.html) · [Offline HTML](assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
+
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 [![CAD views of M13, M10, M8 and M7 spanners](3dpr_presentation.png)](./)
@@ -21,7 +23,7 @@ The grid pitch is 15 mm. The dashed line on the plan locates the cross section. 
 
 OOMP ID `oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10`
 
-[Part folder](./) · [OOBB navigation](../../navigation_oobb/oobb/part/holder_tool/spanner/m13_m10_m8_m7/4_place/) · [Source design](../../working_oomp_populate.py)
+[Part folder](./) · [OOBB navigation](../../navigation_oobb/oobb/part/holder_tool/spanner/m13_m10_m8_m7/4_place/) · [Source design](../../working_oomp_populate.py) · [Editable YAML](../../config/part_details/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10/working.yaml)
 
 <details><summary>Complete part metadata</summary>
 
@@ -264,7 +266,7 @@ id: oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10
 directory: parts/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10
 md5: 45fe8c6861efb989d47d2b6e535f2259
 md5_6: 45fe8c
-md5_6_alpha: 2qbgs
+md5_6_alpha: 2qbgsl
 ```
 
 </details>
@@ -272,6 +274,11 @@ md5_6_alpha: 2qbgs
 ## Parts
 
 Tool and mounting hardware are supplied separately.
+
+Print one of each half. The numbers follow their positions on the plate.
+
+1. [Rear half](part_1/) · [STL](part_1/3dpr.stl) · Plate 1
+2. [Front half](part_2/) · [STL](part_2/3dpr.stl) · Plate 1
 
 ### Print plates
 

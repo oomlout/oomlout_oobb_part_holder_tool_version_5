@@ -7,6 +7,8 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB mixed tools holder · bench.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66/assembly/assembly_instructions.html) · [Offline HTML](../../../../../../../../parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66/assembly/assembly_instructions.html) · [PDF](../../../../../../../../parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66/assembly/parts.csv)
+
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 [![CAD views of Basic mixed-tool bench stand](../../../../../../../../parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66/3dpr_presentation.png)](../../../../../../../../parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66/)
@@ -21,7 +23,7 @@ The grid pitch is 15 mm. The dashed line on the plan locates the cross section. 
 
 OOMP ID `oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66`
 
-[Part folder](../../../../../../../../parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66/) · [OOBB navigation](../) · [Source design](https://github.com/oomlout/oomlout_oobb_version_4/blob/41f5386997faef4473c959dfb8c929864d7bf697/oobb_make_sets.py#L626)
+[Part folder](../../../../../../../../parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66/) · [OOBB navigation](../) · [Source design](https://github.com/oomlout/oomlout_oobb_version_4/blob/41f5386997faef4473c959dfb8c929864d7bf697/oobb_make_sets.py#L626) · [Editable YAML](../../../../../../../../config/part_details/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66/working.yaml)
 
 <details><summary>Complete part metadata</summary>
 
@@ -800,7 +802,7 @@ id: oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66
 directory: parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66
 md5: 204636b0c2a0478cbdde1c138b72ea71
 md5_6: '204636'
-md5_6_alpha: 19c1i
+md5_6_alpha: 19c1ib
 ```
 
 </details>
@@ -808,6 +810,8 @@ md5_6_alpha: 19c1i
 ## Parts
 
 Tool and mounting hardware are supplied separately.
+
+
 
 ### Print plates
 

@@ -21,4 +21,6 @@ Wera specifies the shaft diameter, shaft length and handle length. The archived 
 
 
 
+
+
 The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.

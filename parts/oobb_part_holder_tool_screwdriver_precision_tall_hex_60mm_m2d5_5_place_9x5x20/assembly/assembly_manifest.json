@@ -43,32 +43,63 @@
     "viewer_start": "page-01",
     "logo_svg": "source_file/tool_models/oomlout-LOGO-unshaded-vector.svg",
     "logo_symbol_subpaths": 3,
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20",
     "viewer_layout": "a4-landscape-four-step"
   },
   "parts": {
-    "holder": {
-      "key": "holder",
-      "id": "oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20",
-      "name": "Holder half",
-      "quantity": 2
+    "rear": {
+      "key": "rear",
+      "id": "oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20/part_1",
+      "name": "Rear half",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "fup6cw_1",
+      "short_url": "https://oom.lt/a/fup6cw_1",
+      "short_label": "oom.lt/a/fup6cw_1",
+      "links": {
+        "a": "https://oom.lt/a/fup6cw_1",
+        "bip": "https://oom.lt/bip/area_enable_patch_coral_1",
+        "md5": "https://oom.lt/md5/0b492a_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20/part_1",
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20/part_1"
+    },
+    "front": {
+      "key": "front",
+      "id": "oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20/part_2",
+      "name": "Front half",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "fup6cw_2",
+      "short_url": "https://oom.lt/a/fup6cw_2",
+      "short_label": "oom.lt/a/fup6cw_2",
+      "links": {
+        "a": "https://oom.lt/a/fup6cw_2",
+        "bip": "https://oom.lt/bip/area_enable_patch_coral_2",
+        "md5": "https://oom.lt/md5/0b492a_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20/part_2",
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20/part_2"
     },
     "tool": {
       "key": "tool",
       "id": "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_5_mm_wera_2054_series_05118070001",
       "name": "2.5 mm drivers, 5-place",
       "quantity": 5,
+      "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_5_mm_wera_2054_series_05118070001",
       "md5": "d5402727708f7aff96ec7193176071bd",
       "md5_6_alpha": "8bjmv",
       "short_label": "oom.lt/a/8bjmv",
-      "short_url": "https://oom.lt/a/8bjmv",
-      "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_5_mm_wera_2054_series_05118070001"
+      "short_url": "https://oom.lt/a/8bjmv"
     }
   },
   "steps": [
     {
       "action": "Orient the rear half as it sits on the wall, with the pocket facing you and the opening at the top.",
       "add": [
-        "holder"
+        "rear"
       ],
       "key": "step_01",
       "upper_lift_mm": 0,
@@ -76,13 +107,13 @@
       "title": "Loading operation 1",
       "number": 1,
       "loose_parts": {
-        "holder": 1
+        "rear": 1
       }
     },
     {
       "action": "Face the front half toward the rear pocket. Align the mounting holes and both top openings.",
       "add": [
-        "holder"
+        "front"
       ],
       "key": "step_02",
       "upper_lift_mm": 36,
@@ -90,7 +121,7 @@
       "title": "Loading operation 2",
       "number": 2,
       "loose_parts": {
-        "holder": 1
+        "front": 1
       }
     },
     {
@@ -124,7 +155,8 @@
   ],
   "physical_item_count": 7,
   "printed_keys": [
-    "holder"
+    "rear",
+    "front"
   ],
   "pose": {
     "rotation_deg": [
@@ -155,10 +187,40 @@
   "summary_inventory": {
     "printed": [
       {
-        "key": "holder",
-        "id": "oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20",
-        "name": "Holder half",
-        "quantity": 2
+        "key": "rear",
+        "id": "oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20/part_1",
+        "name": "Rear half",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "fup6cw_1",
+        "short_url": "https://oom.lt/a/fup6cw_1",
+        "short_label": "oom.lt/a/fup6cw_1",
+        "links": {
+          "a": "https://oom.lt/a/fup6cw_1",
+          "bip": "https://oom.lt/bip/area_enable_patch_coral_1",
+          "md5": "https://oom.lt/md5/0b492a_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20/part_1",
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20/part_1"
+      },
+      {
+        "key": "front",
+        "id": "oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20/part_2",
+        "name": "Front half",
+        "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "fup6cw_2",
+        "short_url": "https://oom.lt/a/fup6cw_2",
+        "short_label": "oom.lt/a/fup6cw_2",
+        "links": {
+          "a": "https://oom.lt/a/fup6cw_2",
+          "bip": "https://oom.lt/bip/area_enable_patch_coral_2",
+          "md5": "https://oom.lt/md5/0b492a_2",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20/part_2",
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20/part_2"
       }
     ],
     "hardware": [
@@ -167,11 +229,11 @@
         "id": "tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_5_mm_wera_2054_series_05118070001",
         "name": "2.5 mm drivers, 5-place",
         "quantity": 5,
+        "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_5_mm_wera_2054_series_05118070001",
         "md5": "d5402727708f7aff96ec7193176071bd",
         "md5_6_alpha": "8bjmv",
         "short_label": "oom.lt/a/8bjmv",
-        "short_url": "https://oom.lt/a/8bjmv",
-        "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screw_driver_precision_kraftform_micro_style_18_mm_diameter_157_mm_depth_hex_head_2_5_mm_wera_2054_series_05118070001"
+        "short_url": "https://oom.lt/a/8bjmv"
       }
     ]
   },

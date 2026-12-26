@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_spanner_m21_1_place_5x5x12
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/6d04ez_2
+  bip: https://oom.lt/bip/perfect_discover_lion_danger_2
+  md5: https://oom.lt/md5/a307de_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_spanner_m21_1_place_5x5x12_2
+source_sha256: b3257d88515f40718f4d77bfe16f934e435cca3780fa483ce464054d5c2ef992
+stl_sha256: a5f931bf0ab3c08e9d21bc289ec49d7f5bb9c36fb0614c341847552806f3d8a0
+construction: repeat_half

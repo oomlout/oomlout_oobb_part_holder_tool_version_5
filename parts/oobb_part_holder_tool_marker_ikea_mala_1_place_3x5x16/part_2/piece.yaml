@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_marker_ikea_mala_1_place_3x5x16
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/2hiv8m_2
+  bip: https://oom.lt/bip/distance_taste_artefact_affair_2
+  md5: https://oom.lt/md5/3fbbc4_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_marker_ikea_mala_1_place_3x5x16_2
+source_sha256: 71b4111fb5feabed547eb33b7abf7087cbb27579b3d7352f5b164380da869402
+stl_sha256: 4e30b36b7896faf14f70e57d9dcd4a4b21f5caff2c90f5cd70c6e5e5e1ce2a18
+construction: repeat_half

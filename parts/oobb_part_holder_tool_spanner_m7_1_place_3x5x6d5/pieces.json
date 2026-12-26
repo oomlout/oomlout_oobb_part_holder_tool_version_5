@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8x4bkw_1",
+      "bip": "https://oom.lt/bip/tonight_three_blur_boss_1",
+      "md5": "https://oom.lt/md5/e49c20_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5_1"
+    },
+    "source_sha256": "98207b8308a74d7bf6931829fe5cbaa5d916bfb479a3c29654c5071c240d4bf2",
+    "stl_sha256": "c65115ff5cdd0b254e79832193e942700b979058ff129aa8235323ae45414372",
+    "construction": "repeat_half"
+  },
+  {
+    "parent": "oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8x4bkw_2",
+      "bip": "https://oom.lt/bip/tonight_three_blur_boss_2",
+      "md5": "https://oom.lt/md5/e49c20_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5_2"
+    },
+    "source_sha256": "98207b8308a74d7bf6931829fe5cbaa5d916bfb479a3c29654c5071c240d4bf2",
+    "stl_sha256": "c65115ff5cdd0b254e79832193e942700b979058ff129aa8235323ae45414372",
+    "construction": "repeat_half"
+  }
+]

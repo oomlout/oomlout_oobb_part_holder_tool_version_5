@@ -1,0 +1,35 @@
+id: oobb_part_holder_tool_spanner_m10_4_place_9x5x9
+option:
+  tool_type: spanner
+  model: m10
+  title: M10 spanner
+  layout: 4_place
+  width: 9
+  height: 5
+  depth: 9
+  profile: tool_spanner_m10
+  body_style: vertical_v4
+  count: 4
+  spacing_mm: 30
+  show_underside: false
+assembly_key: oobb_part_holder_tool_spanner_m10_4_place_9x5x9
+assembly:
+  tool_id: tool_wrench_m10
+  model_kind: combination_spanner
+  layout: 4_place
+  label: Four 10 mm spanners
+  translation_mm:
+  - 0
+  - -26.5
+  - 3.5
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  instance_x_mm:
+  - -45
+  - -15
+  - 15
+  - 45
+  alignment: Hold the four spanners with their ring ends down over the openings.
+  check: Each ring rests on its own pocket floor, with the open jaws above the holder.

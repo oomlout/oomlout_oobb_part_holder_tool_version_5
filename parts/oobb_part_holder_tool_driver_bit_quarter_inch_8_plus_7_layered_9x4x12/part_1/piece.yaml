@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x4x12
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/14ra3d_1
+  bip: https://oom.lt/bip/brown_camp_weather_rapid_1
+  md5: https://oom.lt/md5/1d041b_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x4x12_1
+source_sha256: ef7d29e50a31b368a1ffc01aa35cba925e0fc22db4f65fb1fb8806fb363b8de5
+stl_sha256: ebf5cb288caafd1e4ea3c646532716b587ceadbde058ed0d1e461c46d9c84473
+construction: repeat_half

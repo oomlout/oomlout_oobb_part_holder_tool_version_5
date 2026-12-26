@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_side_cutters_generic_110mm_1_place_5x5x13
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1gqpby_1
+  bip: https://oom.lt/bip/cereal_gesture_swim_work_1
+  md5: https://oom.lt/md5/258c2f_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_side_cutters_generic_110mm_1_place_5x5x13_1
+source_sha256: 4736eb80a8441a76e5519673d543c0cf4582bebf4ea8e9e08ab886b175310813
+stl_sha256: 00f0ccf0bf6108bc3e50d441f187a1c6d144be65b847706a77099c7338467527
+construction: repeat_half

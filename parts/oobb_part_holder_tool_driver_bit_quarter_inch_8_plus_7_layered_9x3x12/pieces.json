@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2xj03n_1",
+      "bip": "https://oom.lt/bip/enroll_adjust_vehicle_volcano_1",
+      "md5": "https://oom.lt/md5/4b2073_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12_1"
+    },
+    "source_sha256": "190c5587dbbd5cec34dee028ad64685e63614c243b33afe4fc7a48077f94c600",
+    "stl_sha256": "bd0286dc67915fa5486f7399a6f92668509352708f77fa6a084657680392eeaa",
+    "construction": "repeat_half"
+  },
+  {
+    "parent": "oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2xj03n_2",
+      "bip": "https://oom.lt/bip/enroll_adjust_vehicle_volcano_2",
+      "md5": "https://oom.lt/md5/4b2073_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12_2"
+    },
+    "source_sha256": "190c5587dbbd5cec34dee028ad64685e63614c243b33afe4fc7a48077f94c600",
+    "stl_sha256": "bd0286dc67915fa5486f7399a6f92668509352708f77fa6a084657680392eeaa",
+    "construction": "repeat_half"
+  }
+]

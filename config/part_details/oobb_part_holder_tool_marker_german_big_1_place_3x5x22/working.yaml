@@ -1,0 +1,13 @@
+id: oobb_part_holder_tool_marker_german_big_1_place_3x5x22
+option:
+  tool_type: marker
+  model: german_big
+  title: Large German marker
+  layout: 1_place
+  width: 3
+  height: 5
+  depth: 22
+  profile: tool_marker_german_big
+  body_style: vertical_v4
+  show_underside: true
+  source_id: tool_marker_german_big

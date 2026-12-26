@@ -1,0 +1,29 @@
+id: oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5
+option:
+  tool_type: blade_disposal
+  model: olfa_dc3
+  title: OLFA DC-3 blade disposal can
+  layout: 1_place
+  width: 5
+  height: 3
+  depth: 29.5
+  profile: tool_knife_utility_blade_disposal_can_olfa_dc_3
+  body_style: vertical_v4
+  show_underside: false
+  source_id: tool_knife_utility_blade_disposal_can_olfa_dc_3
+assembly_key: olfa_dc3
+assembly:
+  tool_id: tool_knife_utility_blade_disposal_can_olfa_dc_3
+  model_kind: olfa_can
+  layout: 1_place
+  label: OLFA DC-3 disposal can
+  translation_mm:
+  - 0
+  - 27.5
+  - 1.75
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  alignment: Keep the disposal can closed and lower its round body into the pocket.
+  check: The can rests against the bottom of the curved pocket with the red face towards the room.

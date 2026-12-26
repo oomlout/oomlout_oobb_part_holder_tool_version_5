@@ -1,0 +1,13 @@
+id: oobb_part_holder_tool_nozzle_changer_tdpb_1_place_3x5x14
+option:
+  tool_type: nozzle_changer
+  model: tdpb
+  title: TDPB nozzle changer
+  layout: 1_place
+  width: 3
+  height: 5
+  depth: 14
+  profile: tool_tdpb_nozzle_changer
+  body_style: vertical_v4
+  show_underside: true
+  source_id: tool_tdpb_nozzle_changer

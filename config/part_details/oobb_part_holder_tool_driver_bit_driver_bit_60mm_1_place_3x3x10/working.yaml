@@ -1,0 +1,29 @@
+id: oobb_part_holder_tool_driver_bit_driver_bit_60mm_1_place_3x3x10
+option:
+  tool_type: driver_bit
+  model: driver_bit_60mm
+  title: Driver bit, 60 mm profile
+  layout: 1_place
+  width: 3
+  height: 3
+  depth: 10
+  profile: tool_screwdriver_driver_bit
+  body_style: vertical_v4
+  show_underside: false
+  source_id: tool_screwdriver_driver_bit
+assembly_key: driver_bit_60mm
+assembly:
+  tool_id: tool_screwdriver_bit_60_mm_profile
+  model_kind: double_ended_bit
+  layout: 1_place
+  label: 60 mm driver bit
+  translation_mm:
+  - 0
+  - -10
+  - 4
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  alignment: Hold the bit vertically above the round pocket.
+  check: The lower tip rests at the bottom and the upper tip remains accessible.

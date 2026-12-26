@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_spanner_m10_4_place_9x5x9",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9bbhcj_1",
+      "bip": "https://oom.lt/bip/upgrade_sample_ball_bunker_1",
+      "md5": "https://oom.lt/md5/eeb7e0_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_spanner_m10_4_place_9x5x9_1"
+    },
+    "source_sha256": "ead05dad6217c5972989a80f401b68248508c27f7cf0760e6a2ea8101de2f84f",
+    "stl_sha256": "d29aab9b353922e18480a94a879e1b371500d03df02628c3ca1201f001c20e20",
+    "construction": "repeat_half"
+  },
+  {
+    "parent": "oobb_part_holder_tool_spanner_m10_4_place_9x5x9",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9bbhcj_2",
+      "bip": "https://oom.lt/bip/upgrade_sample_ball_bunker_2",
+      "md5": "https://oom.lt/md5/eeb7e0_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_spanner_m10_4_place_9x5x9_2"
+    },
+    "source_sha256": "ead05dad6217c5972989a80f401b68248508c27f7cf0760e6a2ea8101de2f84f",
+    "stl_sha256": "d29aab9b353922e18480a94a879e1b371500d03df02628c3ca1201f001c20e20",
+    "construction": "repeat_half"
+  }
+]

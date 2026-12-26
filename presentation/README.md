@@ -32,10 +32,16 @@ runs the same full print build.
 These projects reuse the P1S 0.4 mm process and teal PLA settings from the
 original main set, preserved in `source_file/print_profiles/default.3mf`.
 
+## Rebuilding the guide files
+
+Install VTK 9 for the indexed half previews and holder-only CAD views. The populated catalogue uses one definition per built-in ID and shares the named tool profiles. The box explorer continues to use `config/<full-id>/working.yaml`. The editable printer layout supplies the piece order, plate numbers and print orientation. Both copies are published even when they share one mesh.
+
+Run `python action_generate_readmes.py` to refresh books from unchanged CAD and saved assembly views. Run `python working.py` after geometry or pose edits. Use `python action_check_documentation.py` after slicing and `python action_check_viewers.py` with Playwright Chromium. Add `--live` after Pages deployment. The HTML contains exact copies of the PDF and parts CSV. The indexed links in the PDF open the individual GitHub folders. Printed short codes depend on the separate redirect index.
+
 ## Editing a holder
 
-1. Edit the tool envelope in `get_profiles()` in [working_oomp_populate.py](../working_oomp_populate.py). Each dictionary describes a negative cylinder or extruded polygon. Positions, radii, lengths and points are in millimetres. Rotation is in degrees. A cylinder starts at its position and extends along its rotated local Z axis.
-2. Edit a variant in `get_options()` in the same file. The record names its tool type, model, layout, grid dimensions, source design depth and profile. Multi-tool rows use a centre-to-centre spacing. Layered bit holders add a second row with one fewer bit, offset by half a pitch. The basic stand uses upright profiles and corner mounting holes.
+1. Edit the tool envelope in [config/profiles](../config/profiles/). Each dictionary describes a negative cylinder or extruded polygon. Positions, radii, lengths and points are in millimetres. Rotation is in degrees. A cylinder starts at its position and extends along its rotated local Z axis.
+2. Edit a variant in [config/part_details](../config/part_details/). The record names its tool type, model, layout, grid dimensions, source design depth and profile. Multi-tool rows use a centre-to-centre spacing. Layered bit holders add a second row with one fewer bit, offset by half a pitch. The basic stand uses upright profiles and corner mounting holes.
 3. Regenerate. Populate writes an active ID manifest and source YAML. OOMP resolves the IDs and writes canonical part metadata. The SVG stage builds the OpenSCAD print layout and STL, sections that mesh, renders the studio views and publishes navigation. A full build updates the catalogue after changing a taxonomy name. Historical part directories can be retained independently of the active navigation.
 
 Each part page gives its assembled depth and the thickness of each printed piece. The combined medium Prit glue-stick and craft-knife layout includes two complementary faces, side by side. The bench stand uses its full 66 mm depth. Studio sheets show the full assembled holder and an exploded view of its two halves. The SVG shows a horizontal section near that face and a cross section through the dashed line. Section positions can be set with `near_face_fraction` and `cross_section_y_fraction` in the populate record.
@@ -61,7 +67,7 @@ GitHub Pages. The viewer opens on page 1, the front cover. The
 [deployment workflow](../.github/workflows/assembly-viewer.yml) publishes
 the standalone HTML from `main` at the same path on GitHub Pages.
 
-The [loading guides](../README.md#assembly) use coloured GLB models from the OOMP tool catalogue. Each single-place guide pairs one model with its production STL. The poses, loading instructions and page style are editable in `get_tool_assemblies()`, `get_loading_steps()` and `get_book_style()` in [the populate file](../working_oomp_populate.py). Translations use millimetres and rotations use degrees. The [tool modelling queue](tool-model-handoff/README.md) includes the staged evidence and remaining layouts for every tool.
+The [loading guides](../README.md#assembly) use coloured GLB models from the OOMP tool catalogue. A tool-loading guide pairs the reference model with its production STL. Holder-only guides show the printed geometry without a tool. The poses, loading instructions and page style are editable in the assembly field of the design and the common loading steps in the [populate module](../working_oomp_populate.py). Translations use millimetres and rotations use degrees. The [tool modelling queue](tool-model-handoff/README.md) includes the staged evidence and remaining layouts for every tool.
 
 Run `python working.py --filter needle_nose_130mm` to rebuild the pliers guide, or `python working.py` to rebuild the catalogue. The assembly stage also uses manifold3d for mesh intersections, ReportLab and svglib for booklet artwork, and PyMuPDF for page review. Each modelled part has an `assembly/` directory with the offline HTML viewer, printable PDF, illustrated sequence, inventory and source hashes. The presentation sheet shows the tool in the closed holder alongside an exploded view.
 

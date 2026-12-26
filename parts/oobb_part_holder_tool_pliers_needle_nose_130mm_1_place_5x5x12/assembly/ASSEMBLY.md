@@ -19,4 +19,8 @@ Print two copies of the holder STL. The dark teal half sits against the wall. Th
 
 Open-pose photo trace with a provisional 130 mm closed-length reference (Rapid PC-022). Jaw and grip depths are estimated. The illustrated pose was checked against the production STL at the original model scale. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_pliers_needle_nose_130_mm_length_blue)
 
+
+
+
+
 The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.

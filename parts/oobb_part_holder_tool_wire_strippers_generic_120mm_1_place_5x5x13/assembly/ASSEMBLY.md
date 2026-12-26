@@ -19,4 +19,8 @@ Print two copies of the holder STL. The dark teal half sits against the wall. Th
 
 Open-pose photo trace scaled to the candidate Anvil AV-LDWS catalogue length of 130 mm. The 120 mm OOMP label is retained. Thickness is estimated. The illustrated pose was checked against the production STL at the original model scale. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_wire_strippers_120_mm_length_red)
 
+
+
+
+
 The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.

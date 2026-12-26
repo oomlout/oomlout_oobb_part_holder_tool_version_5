@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2_1_place_3x5x20",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3vnozl_1",
+      "bip": "https://oom.lt/bip/gloom_grain_swarm_album_1",
+      "md5": "https://oom.lt/md5/636cb3_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2_1_place_3x5x20_1"
+    },
+    "source_sha256": "60fb6500d23bc94884fca2e34957787b95a4ccd438bba9bd9ecd45e22ad481a6",
+    "stl_sha256": "07652cf397cf857871ebd97b026ad71d93d4b7b48f3755c32444abd508abba91",
+    "construction": "repeat_half"
+  },
+  {
+    "parent": "oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2_1_place_3x5x20",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3vnozl_2",
+      "bip": "https://oom.lt/bip/gloom_grain_swarm_album_2",
+      "md5": "https://oom.lt/md5/636cb3_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2_1_place_3x5x20_2"
+    },
+    "source_sha256": "60fb6500d23bc94884fca2e34957787b95a4ccd438bba9bd9ecd45e22ad481a6",
+    "stl_sha256": "07652cf397cf857871ebd97b026ad71d93d4b7b48f3755c32444abd508abba91",
+    "construction": "repeat_half"
+  }
+]

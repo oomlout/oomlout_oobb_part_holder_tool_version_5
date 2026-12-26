@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_nozzle_changer_tdpb_1_place_3x5x14
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/8evrrk_2
+  bip: https://oom.lt/bip/album_turkey_shoulder_domain_2
+  md5: https://oom.lt/md5/05fd57_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_nozzle_changer_tdpb_1_place_3x5x14_2
+source_sha256: 63536f5ed37efdcea71222c346f4c1a08cf905eb3f2086da41616e7145a078c5
+stl_sha256: 72c41f669db6bdb9623142e54acacd59ea8350477f6f1f6d96ff4d74c553d0fc
+construction: repeat_half

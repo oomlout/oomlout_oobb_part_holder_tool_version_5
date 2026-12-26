@@ -1,0 +1,30 @@
+id: oobb_part_holder_tool_caliper_mitutoyo_500_196_30_1_place_7x6x18
+option:
+  tool_type: caliper
+  model: mitutoyo_500_196_30
+  title: Mitutoyo 500-196-30 digital caliper, 150 mm
+  layout: 1_place
+  width: 7
+  height: 6
+  depth: 18
+  profile: tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30
+  body_style: vertical_v4
+  show_underside: false
+  source_id: tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30
+assembly_key: mitutoyo_500_196_30
+assembly:
+  tool_id: tool_measure_caliper_digital_150_mm_length_mitutoyo_mit500_196_30
+  model_kind: caliper
+  layout: 1_place
+  label: 150 mm digital caliper
+  translation_mm:
+  - 9.5
+  - -32
+  - 1
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  alignment: Close the caliper jaws and lower the wide jaw end into the opening, with the display facing
+    forward.
+  check: The wide jaw end rests at the pocket floor and the beam projects above the holder.

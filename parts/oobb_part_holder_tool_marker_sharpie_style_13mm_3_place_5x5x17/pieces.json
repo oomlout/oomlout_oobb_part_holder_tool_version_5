@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_marker_sharpie_style_13mm_3_place_5x5x17",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2wedpm_1",
+      "bip": "https://oom.lt/bip/engage_nose_huge_steak_1",
+      "md5": "https://oom.lt/md5/4a52cd_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_marker_sharpie_style_13mm_3_place_5x5x17_1"
+    },
+    "source_sha256": "f7dd3400bde1a08054477a2f9655723750880f7315a573764541cbec69dd2ac9",
+    "stl_sha256": "1abb84eb2c1cdeaa88a2ab3e9bd845cd399b87c33531f193315b89bf27d2e34b",
+    "construction": "repeat_half"
+  },
+  {
+    "parent": "oobb_part_holder_tool_marker_sharpie_style_13mm_3_place_5x5x17",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2wedpm_2",
+      "bip": "https://oom.lt/bip/engage_nose_huge_steak_2",
+      "md5": "https://oom.lt/md5/4a52cd_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_marker_sharpie_style_13mm_3_place_5x5x17_2"
+    },
+    "source_sha256": "f7dd3400bde1a08054477a2f9655723750880f7315a573764541cbec69dd2ac9",
+    "stl_sha256": "1abb84eb2c1cdeaa88a2ab3e9bd845cd399b87c33531f193315b89bf27d2e34b",
+    "construction": "repeat_half"
+  }
+]

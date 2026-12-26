@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_marker_sharpie_6_place_9x5x15
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3h7zgm_1
+  bip: https://oom.lt/bip/float_coin_atom_ankle_1
+  md5: https://oom.lt/md5/5925ac_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_marker_sharpie_6_place_9x5x15_1
+source_sha256: e7b3e8fd94ea568066c2c3e8632e8fcd271dcc75c64ed59ace7fdfef8af98aa5
+stl_sha256: 3b06332c23604e60f36f39ef1d5f20a7775e15a2de660efa67f77b56b1bdd0d2
+construction: repeat_half

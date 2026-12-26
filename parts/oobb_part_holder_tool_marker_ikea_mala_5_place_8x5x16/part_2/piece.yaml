@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_marker_ikea_mala_5_place_8x5x16
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/j2jdnt_2
+  bip: https://oom.lt/bip/assault_orphan_drop_slab_2
+  md5: https://oom.lt/md5/0d9399_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_marker_ikea_mala_5_place_8x5x16_2
+source_sha256: 64076e54b83f712b400e8e9b0a6cc61820e4456f938573e92126eb17c5b07bf5
+stl_sha256: eb8c6847f86e60059ffe2a9187efd5bb46457875835ace88bcbbcd6142041c56
+construction: repeat_half

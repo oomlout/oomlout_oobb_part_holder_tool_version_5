@@ -7,6 +7,8 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB knife holder · 1 place.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/assembly/assembly_instructions.html) · [Offline HTML](../../../../../../../../parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/assembly/assembly_instructions.html) · [PDF](../../../../../../../../parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/assembly/parts.csv)
+
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 [![CAD views of Utility knife, 17 mm blade](../../../../../../../../parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/3dpr_presentation.png)](../../../../../../../../parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/)
@@ -21,7 +23,7 @@ The grid pitch is 15 mm. The dashed line on the plan locates the cross section. 
 
 OOMP ID `oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5`
 
-[Part folder](../../../../../../../../parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/) · [OOBB navigation](../) · [Source design](https://github.com/oomlout/oomlout_oobb_version_4/blob/41f5386997faef4473c959dfb8c929864d7bf697/oobb_make_sets.py#L626)
+[Part folder](../../../../../../../../parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/) · [OOBB navigation](../) · [Source design](https://github.com/oomlout/oomlout_oobb_version_4/blob/41f5386997faef4473c959dfb8c929864d7bf697/oobb_make_sets.py#L626) · [Editable YAML](../../../../../../../../config/part_details/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/working.yaml)
 
 <details><summary>Complete part metadata</summary>
 
@@ -164,7 +166,7 @@ id: oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5
 directory: parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5
 md5: ab16782753258d5244498a1a7aa13ad4
 md5_6: ab1678
-md5_6_alpha: 6objs
+md5_6_alpha: 6objso
 ```
 
 </details>
@@ -172,6 +174,11 @@ md5_6_alpha: 6objs
 ## Parts
 
 Tool and mounting hardware are supplied separately.
+
+Print one of each half. The numbers follow their positions on the plate.
+
+1. [Rear half](../../../../../../../../parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/part_1/) · [STL](../../../../../../../../parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/part_1/3dpr.stl) · Plate 1
+2. [Front half](../../../../../../../../parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/part_2/) · [STL](../../../../../../../../parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/part_2/3dpr.stl) · Plate 1
 
 ### Print plates
 

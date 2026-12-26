@@ -1,0 +1,79 @@
+id: oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x4x12
+option:
+  tool_type: driver_bit
+  model: quarter_inch
+  title: Quarter-inch drive bit
+  layout: 8_plus_7_layered
+  width: 9
+  height: 4
+  depth: 12
+  profile: quarter_inch
+  count: 8
+  spacing_mm: 15
+  bottom_m6_clearance_mm: 1.5
+  layered: true
+  body_style: vertical_project
+  show_underside: false
+  source_id: oobb_part_tool_holder_vertical_9_width_4_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_8_multiple_layered_extra
+assembly_key: oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x4x12
+assembly:
+  tool_id: tool_screwdriver_bit_quarter_inch_drive
+  model_kind: long_driver_bit
+  layout: 8_plus_7_layered
+  label: 15 quarter-inch driver bits
+  translation_mm:
+  - 0
+  - -17.75
+  - 0
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  instance_offsets_mm:
+  - - -52.5
+    - 0
+    - 0
+  - - -37.5
+    - 0
+    - 0
+  - - -22.5
+    - 0
+    - 0
+  - - -7.5
+    - 0
+    - 0
+  - - 7.5
+    - 0
+    - 0
+  - - 22.5
+    - 0
+    - 0
+  - - 37.5
+    - 0
+    - 0
+  - - 52.5
+    - 0
+    - 0
+  - - -45
+    - 0
+    - 6
+  - - -30
+    - 0
+    - 6
+  - - -15
+    - 0
+    - 6
+  - - 0
+    - 0
+    - 6
+  - - 15
+    - 0
+    - 6
+  - - 30
+    - 0
+    - 6
+  - - 45
+    - 0
+    - 6
+  alignment: Place eight bits in the centre row and seven in the staggered front row.
+  check: Seat the shanks at the pocket floors. The staggered row lies in the front-face grooves.

@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_drill_cleaner_tdpb_m3_1_place_3x5x17
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/65yo1u_1
+  bip: https://oom.lt/bip/own_champion_february_turkey_1
+  md5: https://oom.lt/md5/9e04c1_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_drill_cleaner_tdpb_m3_1_place_3x5x17_1
+source_sha256: f70a49f0f2382c90e7248dc68bfd76e1746cef6a6cba70e1343e4d21fa310636
+stl_sha256: 8b62a0f86af432db94f6fbc9827d0abc06f9a62b5300f402b527e0e43a6e2c28
+construction: repeat_half

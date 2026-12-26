@@ -21,4 +21,6 @@ Nominal capped body from the vertical holder's tool identity. The 14 mm pocket i
 
 
 
+
+
 The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.

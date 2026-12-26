@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_marker_patterned_thick_1_place_3x5x14
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/5wkn3w_2
+  bip: https://oom.lt/bip/nuclear_program_ten_write_2
+  md5: https://oom.lt/md5/97557f_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_marker_patterned_thick_1_place_3x5x14_2
+source_sha256: 430fabc3ae3e4a2efa385785812bc3638f45462e136f23c117b24511d1d5bdbe
+stl_sha256: f7e2bd85c4e0f90d5c5a32802ad9f810311858d33d8b7982f8fad19f284a2b20
+construction: repeat_half

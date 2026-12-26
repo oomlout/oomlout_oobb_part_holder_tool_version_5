@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_spanner_m10_2_place_5x5x9
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/f21jbk_1
+  bip: https://oom.lt/bip/apple_scheme_talent_roof_1
+  md5: https://oom.lt/md5/0ab817_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_spanner_m10_2_place_5x5x9_1
+source_sha256: e554c896d35471ba4a27f5b82961cf1d106bc3c099698ecde99621a7790b3626
+stl_sha256: fc271a54e8004240178a4b3738f894a81d328a7e357c3155f74c9bd8f8e6a248
+construction: repeat_half

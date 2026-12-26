@@ -44,32 +44,63 @@
     "viewer_start": "page-01",
     "logo_svg": "source_file/tool_models/oomlout-LOGO-unshaded-vector.svg",
     "logo_symbol_subpaths": 3,
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12",
     "viewer_layout": "a4-landscape-four-step"
   },
   "parts": {
-    "holder": {
-      "key": "holder",
-      "id": "oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12",
-      "name": "Holder half",
-      "quantity": 2
+    "rear": {
+      "key": "rear",
+      "id": "oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/part_1",
+      "name": "Rear half",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "3f326s_1",
+      "short_url": "https://oom.lt/a/3f326s_1",
+      "short_label": "oom.lt/a/3f326s_1",
+      "links": {
+        "a": "https://oom.lt/a/3f326s_1",
+        "bip": "https://oom.lt/bip/fish_acid_orchard_clever_1",
+        "md5": "https://oom.lt/md5/57a03e_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/part_1",
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/part_1"
+    },
+    "front": {
+      "key": "front",
+      "id": "oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/part_2",
+      "name": "Front half",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "3f326s_2",
+      "short_url": "https://oom.lt/a/3f326s_2",
+      "short_label": "oom.lt/a/3f326s_2",
+      "links": {
+        "a": "https://oom.lt/a/3f326s_2",
+        "bip": "https://oom.lt/bip/fish_acid_orchard_clever_2",
+        "md5": "https://oom.lt/md5/57a03e_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/part_2",
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/part_2"
     },
     "tool": {
       "key": "tool",
       "id": "tool_screwdriver_bit_quarter_inch_drive",
       "name": "15 quarter-inch driver bits",
       "quantity": 15,
+      "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screwdriver_bit_quarter_inch_drive",
       "md5": "3355be01e5bd24da4fe1b1d70c8d8dc8",
       "md5_6_alpha": "203we",
       "short_label": "oom.lt/a/203we",
-      "short_url": "https://oom.lt/a/203we",
-      "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screwdriver_bit_quarter_inch_drive"
+      "short_url": "https://oom.lt/a/203we"
     }
   },
   "steps": [
     {
       "action": "Orient the rear half as it sits on the wall, with the pocket facing you and the opening at the top.",
       "add": [
-        "holder"
+        "rear"
       ],
       "key": "step_01",
       "upper_lift_mm": 0,
@@ -77,13 +108,13 @@
       "title": "Loading operation 1",
       "number": 1,
       "loose_parts": {
-        "holder": 1
+        "rear": 1
       }
     },
     {
       "action": "Face the front half toward the rear pocket. Align the mounting holes and both top openings.",
       "add": [
-        "holder"
+        "front"
       ],
       "key": "step_02",
       "upper_lift_mm": 36,
@@ -91,7 +122,7 @@
       "title": "Loading operation 2",
       "number": 2,
       "loose_parts": {
-        "holder": 1
+        "front": 1
       }
     },
     {
@@ -135,7 +166,8 @@
   ],
   "physical_item_count": 17,
   "printed_keys": [
-    "holder"
+    "rear",
+    "front"
   ],
   "pose": {
     "rotation_deg": [
@@ -166,10 +198,40 @@
   "summary_inventory": {
     "printed": [
       {
-        "key": "holder",
-        "id": "oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12",
-        "name": "Holder half",
-        "quantity": 2
+        "key": "rear",
+        "id": "oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/part_1",
+        "name": "Rear half",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "3f326s_1",
+        "short_url": "https://oom.lt/a/3f326s_1",
+        "short_label": "oom.lt/a/3f326s_1",
+        "links": {
+          "a": "https://oom.lt/a/3f326s_1",
+          "bip": "https://oom.lt/bip/fish_acid_orchard_clever_1",
+          "md5": "https://oom.lt/md5/57a03e_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/part_1",
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/part_1"
+      },
+      {
+        "key": "front",
+        "id": "oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/part_2",
+        "name": "Front half",
+        "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "3f326s_2",
+        "short_url": "https://oom.lt/a/3f326s_2",
+        "short_label": "oom.lt/a/3f326s_2",
+        "links": {
+          "a": "https://oom.lt/a/3f326s_2",
+          "bip": "https://oom.lt/bip/fish_acid_orchard_clever_2",
+          "md5": "https://oom.lt/md5/57a03e_2",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/part_2",
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x2x12/part_2"
       }
     ],
     "hardware": [
@@ -178,11 +240,11 @@
         "id": "tool_screwdriver_bit_quarter_inch_drive",
         "name": "15 quarter-inch driver bits",
         "quantity": 15,
+        "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screwdriver_bit_quarter_inch_drive",
         "md5": "3355be01e5bd24da4fe1b1d70c8d8dc8",
         "md5_6_alpha": "203we",
         "short_label": "oom.lt/a/203we",
-        "short_url": "https://oom.lt/a/203we",
-        "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screwdriver_bit_quarter_inch_drive"
+        "short_url": "https://oom.lt/a/203we"
       }
     ]
   },

@@ -19,4 +19,8 @@ Print the supplied two-half layout once. The dark teal half sits against the wal
 
 Closed exterior based on the photo and a provisional 165 mm STANLEY 0-10-151 reference. The 17 mm OOMP label is retained. Size variant awaits measurement. The illustrated pose was checked against the production STL at the original model scale. Physical fit remains unverified. [OOMP tool record](https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_knife_craft_17_mm_black_exacto_style)
 
+
+
+
+
 The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.

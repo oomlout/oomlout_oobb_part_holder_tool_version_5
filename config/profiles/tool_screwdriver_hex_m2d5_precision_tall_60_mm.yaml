@@ -1,0 +1,22 @@
+- shape: cylinder
+  pos:
+  - 0
+  - -25
+  - -1
+  rot:
+  - -90
+  - 0
+  - 0
+  r: 2.5
+  h: 60
+- shape: cylinder
+  pos:
+  - 0
+  - 35
+  - -1
+  rot:
+  - -90
+  - 0
+  - 0
+  r: 9
+  h: 98

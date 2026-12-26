@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_screwdriver_quikpik_200mm_with_knife_5x5x38
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9h3cds_1
+  bip: https://oom.lt/bip/version_pause_estate_deer_1
+  md5: https://oom.lt/md5/f2d42d_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_quikpik_200mm_with_knife_5x5x38_1
+source_sha256: 40e621ca029f2e9eb8696f735468a070fd025a5aa7d8507c0f7799adec09b699
+stl_sha256: 93a109205e0c94bfef9ba4b2c71f5ca6b176377b7ea37c98a50190a145a30096
+construction: handed_pair

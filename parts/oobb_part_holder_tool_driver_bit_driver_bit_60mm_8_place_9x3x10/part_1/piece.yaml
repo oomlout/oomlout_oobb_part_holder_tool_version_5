@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_driver_bit_driver_bit_60mm_8_place_9x3x10
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6o8l1a_1
+  bip: https://oom.lt/bip/prison_desert_exit_wagon_1
+  md5: https://oom.lt/md5/ab0775_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_driver_bit_60mm_8_place_9x3x10_1
+source_sha256: 42ad918143f7128cb28f347952a64908aef8387e9e1b005e93a8742fee618112
+stl_sha256: 01ddeefded6d90633ee32ad1d1465cb46f2b4c5d1080b098e29c3966651968e9
+construction: repeat_half

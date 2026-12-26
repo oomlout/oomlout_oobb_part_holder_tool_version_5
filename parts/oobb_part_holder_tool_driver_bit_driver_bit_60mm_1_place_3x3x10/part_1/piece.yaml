@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_driver_bit_driver_bit_60mm_1_place_3x3x10
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5o15wm_1
+  bip: https://oom.lt/bip/mule_already_clean_uncle_1
+  md5: https://oom.lt/md5/9140e4_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_driver_bit_60mm_1_place_3x3x10_1
+source_sha256: d6a61f47fff72e1a4104e16ea6d7acf02ebe9e29d4611579f5a958b4d0e6cfe2
+stl_sha256: 6837ec78b4deb73657b5700300b5442694e3dfc686ce872c40b65db695fd3f02
+construction: repeat_half

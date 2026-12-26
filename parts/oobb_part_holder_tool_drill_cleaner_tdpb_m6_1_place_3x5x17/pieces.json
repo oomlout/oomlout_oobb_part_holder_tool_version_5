@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_drill_cleaner_tdpb_m6_1_place_3x5x17",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/13cdbr_1",
+      "bip": "https://oom.lt/bip/absorb_defense_increase_hurdle_1",
+      "md5": "https://oom.lt/md5/00c72d_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_drill_cleaner_tdpb_m6_1_place_3x5x17_1"
+    },
+    "source_sha256": "db361ecd8edb92e3955440f0997b81bce410f8a64d4b5216a8633cc77b716313",
+    "stl_sha256": "03c14057f441f07200d9e1912c5d4f57b5af83667e5b4f303dc44593802a2e69",
+    "construction": "repeat_half"
+  },
+  {
+    "parent": "oobb_part_holder_tool_drill_cleaner_tdpb_m6_1_place_3x5x17",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/13cdbr_2",
+      "bip": "https://oom.lt/bip/absorb_defense_increase_hurdle_2",
+      "md5": "https://oom.lt/md5/00c72d_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_drill_cleaner_tdpb_m6_1_place_3x5x17_2"
+    },
+    "source_sha256": "db361ecd8edb92e3955440f0997b81bce410f8a64d4b5216a8633cc77b716313",
+    "stl_sha256": "03c14057f441f07200d9e1912c5d4f57b5af83667e5b4f303dc44593802a2e69",
+    "construction": "repeat_half"
+  }
+]

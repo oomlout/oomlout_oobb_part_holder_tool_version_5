@@ -1,6 +1,5 @@
 """Build tool-loaded CAD sheets and OOBB loading booklets."""
 from collections import Counter
-import csv
 import hashlib
 import io
 import json
@@ -16,7 +15,7 @@ import trimesh
 
 import holder_layers
 from holder_catalogue import ROOT, records, viewer_url, write_file
-from presentation import assembly_booklet, assembly_viewer
+import working_guide
 
 STUDIO = ROOT / "presentation"
 REFERENCES = ROOT / "source_file" / "tool_models"
@@ -251,9 +250,15 @@ def publish_book(**kwargs):
             },
         },
     }
-    assembly_booklet.publish(output=output, data=data)
-    assembly_booklet.review_outputs(output=output, data=data)
-    assembly_viewer.publish(output=output, data=data)
+    if kwargs.get("previous"):
+        before=kwargs["previous"]
+        if (before["source_sha256"]!=data["source_sha256"] or before["pose"]!=data["pose"]
+                or len(before["steps"])!=len(steps) or any(
+                    {k:v for k,v in a.items() if k not in ("add","loose_parts","action")}!=
+                    {k:v for k,v in b.items() if k not in ("add","loose_parts","action")}
+                    for a,b in zip(before["steps"],steps))):
+            raise ValueError(f"Refresh the changed assembly scene for {folder.name}")
+    working_guide.finish(output=output,folder=folder,data=data)
     sequence = "\n".join(f"{s['number']}. {s['action']}" for s in steps)
     extra_notes = "\n\n".join(
         json.loads((REFERENCES / extra["tool_id"] / "source.json").read_text(encoding="utf-8"))["model_note"]
@@ -286,12 +291,8 @@ AI-generated CAD images and instructions. Errors possible.
 The PDF uses landscape A4 pages in reader order. Choose booklet printing for folded copies.
 """
     write_file(output / "ASSEMBLY.md", notes)
-    inventory = io.StringIO(newline="")
-    writer = csv.writer(inventory)
-    writer.writerow(["item", "id", "quantity", "source", "short_url"])
-    for item in parts.values():
-        writer.writerow([item["name"], item["id"], item["quantity"], item.get("identity_source", ""), item.get("short_url", "")])
-    write_file(output / "parts.csv", inventory.getvalue())
+    if kwargs.get("previous"):
+        return
     return make_sheet(raw=output/"render/raw", title=title, single_piece=single_piece)
 
 
@@ -302,10 +303,13 @@ def build_assemblies(**kwargs):
     scripts = [Path(__file__), Path(holder_layers.__file__), STUDIO/"assembly_booklet.py", STUDIO/"assembly_viewer.py",
                STUDIO/"assembly_book_pages.py", STUDIO/"assembly_book_sheets.py",
                STUDIO/"assembly_viewer.html", STUDIO/"render_loaded.py", STUDIO/"render_holder.py"]
+    scripts.extend([ROOT/"working_guide.py",ROOT/"working_pieces.py",ROOT/"working_piece_views.py",
+                    STUDIO/"scripts/lib/assembly_offline.py",STUDIO/"templates/assembly_page_viewer.html"])
     inputs = [digest(p) for p in scripts]
     for _, folder, part in records(filter=selected):
         recipe = part.get("assembly_details")
         if not recipe:
+            working_guide.dry_fit(folder=folder,part=part)
             continue
         reference = folder / "tool_box" if "box_config" in part else REFERENCES / recipe["tool_id"]
         assets = [folder/"3dpr.stl", reference/"working.glb", reference/"working.stl", reference/"source.json",

@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x3x12
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/4w34oq_2
+  bip: https://oom.lt/bip/later_tell_coyote_family_2
+  md5: https://oom.lt/md5/7d5bd8_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x3x12_2
+source_sha256: 1b63e7c1674d1d770d91852cacfad6de5b0741321080092a148a7c51e4f99d8b
+stl_sha256: a64ac54ad740c71e13a3fd25c6b0a4d3ae355cbf0a705a242765e551ccdbd98d
+construction: repeat_half

@@ -7,6 +7,8 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB driver bit holder · 8 place.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/assembly/assembly_instructions.html) · [Offline HTML](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/assembly/assembly_instructions.html) · [PDF](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/assembly/parts.csv)
+
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 [![CAD views of Quarter-inch drive bit](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/3dpr_presentation.png)](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/)
@@ -21,7 +23,7 @@ The grid pitch is 15 mm. The dashed line on the plan locates the cross section. 
 
 OOMP ID `oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12`
 
-[Part folder](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/) · [OOBB navigation](../) · [Source design](https://github.com/oomlout/oomlout_oobb_part_tool_holder_vertical/tree/93a962a09e0c275c3cfa62187182ac3203bde1b2/parts/oobb_part_tool_holder_vertical_9_width_4_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_8_multiple_extra)
+[Part folder](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/) · [OOBB navigation](../) · [Source design](https://github.com/oomlout/oomlout_oobb_part_tool_holder_vertical/tree/93a962a09e0c275c3cfa62187182ac3203bde1b2/parts/oobb_part_tool_holder_vertical_9_width_4_height_12_mm_depth_tool_screwdriver_bit_quarter_inch_drive_tool_8_multiple_extra) · [Editable YAML](../../../../../../../../config/part_details/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/working.yaml)
 
 <details><summary>Complete part metadata</summary>
 
@@ -178,7 +180,7 @@ id: oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12
 directory: parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12
 md5: 9330c1b366dca85afd3badfc9e05bb1b
 md5_6: 9330c1
-md5_6_alpha: 5qr41
+md5_6_alpha: 5qr41d
 ```
 
 </details>
@@ -186,6 +188,11 @@ md5_6_alpha: 5qr41
 ## Parts
 
 Tool and mounting hardware are supplied separately.
+
+Two identical prints. The numbers show where they go.
+
+1. [Rear half](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/part_1/) · [STL](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/part_1/3dpr.stl) · Plate 1
+2. [Front half](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/part_2/) · [STL](../../../../../../../../parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/part_2/3dpr.stl) · Plate 1
 
 ### Print plates
 

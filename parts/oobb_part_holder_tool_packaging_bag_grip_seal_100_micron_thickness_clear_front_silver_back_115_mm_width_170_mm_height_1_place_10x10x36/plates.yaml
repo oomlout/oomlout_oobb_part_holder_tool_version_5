@@ -57,3 +57,22 @@ format: oobb-print-projects-v1
 scope: part
 template: source_file/print_profiles/default.3mf
 template_sha256: 4f5a98ccc73ffe484d7ae64fcaf74afc25e3aa2cce30a7c93b0283bd32b30550
+slice_validation:
+- file: working.3mf
+  sha256: 0fdbab416efcef1297d743cff0a98a8f2d2772281ca816a18f2651dcba03ab08
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6803045
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6803042
+    warnings: ''

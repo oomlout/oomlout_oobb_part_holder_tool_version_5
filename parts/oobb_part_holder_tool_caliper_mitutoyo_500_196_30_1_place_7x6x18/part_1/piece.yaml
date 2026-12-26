@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_caliper_mitutoyo_500_196_30_1_place_7x6x18
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8ag5ug_1
+  bip: https://oom.lt/bip/stamp_secret_motor_object_1
+  md5: https://oom.lt/md5/d47852_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_caliper_mitutoyo_500_196_30_1_place_7x6x18_1
+source_sha256: 4fa12686fef6d1632eca54c67a5c4979297b729dc0ae3a34b9ef80d7344b51e4
+stl_sha256: 1878a39aed92dad4dfbef22c64cba0c31db926427a991994ba4e673790e304bc
+construction: repeat_half

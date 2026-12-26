@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_marker_sharpie_style_13mm_1_place_3x1x17
+index: 2
+role: front
+name: Front half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/6agtmd_2
+  bip: https://oom.lt/bip/patrol_snap_lunar_stove_2
+  md5: https://oom.lt/md5/a139aa_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_marker_sharpie_style_13mm_1_place_3x1x17_2
+source_sha256: 244b00d4b2afa8f3d437db23bbde61a11f882f53b86ff5c41c1ced9aa17b291d
+stl_sha256: bd27bc8ec187636bacc44b606660040bec7f65c3f8ccfe129a83eae13c07fe32
+construction: repeat_half

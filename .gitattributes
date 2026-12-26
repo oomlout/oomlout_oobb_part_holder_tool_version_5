@@ -3,3 +3,6 @@
 parts/**/assembly/assembly_instructions.html text eol=lf
 *.3mf binary
 *.pdf binary
+
+parts/**/assembly/parts.csv text eol=lf
+*.stl binary

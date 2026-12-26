@@ -7,6 +7,8 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB driver bit holder · block 7 rows.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48/assembly/assembly_instructions.html) · [Offline HTML](assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
+
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 [![CAD views of Quarter-inch drive bit block, 7 rows](3dpr_presentation.png)](./)
@@ -21,7 +23,7 @@ The grid pitch is 15 mm. The dashed line on the plan locates the cross section. 
 
 OOMP ID `oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48`
 
-[Part folder](./) · [OOBB navigation](../../navigation_oobb/oobb/part/holder_tool/driver_bit/quarter_inch/block_7_rows/) · [Source design](../../working_oomp_populate.py)
+[Part folder](./) · [OOBB navigation](../../navigation_oobb/oobb/part/holder_tool/driver_bit/quarter_inch/block_7_rows/) · [Source design](../../working_oomp_populate.py) · [Editable YAML](../../config/part_details/oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48/working.yaml)
 
 <details><summary>Complete part metadata</summary>
 
@@ -372,7 +374,7 @@ id: oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48
 directory: parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x2x48
 md5: 531cb9bf0df3f8f9fc7234dbd2bb0257
 md5_6: 531cb9
-md5_6_alpha: 38qt5
+md5_6_alpha: 38qt5j
 ```
 
 </details>
@@ -380,6 +382,8 @@ md5_6_alpha: 38qt5
 ## Parts
 
 Tool and mounting hardware are supplied separately.
+
+
 
 ### Print plates
 

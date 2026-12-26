@@ -1,0 +1,31 @@
+id: oobb_part_holder_tool_marker_sharpie_1_place_3x5x15
+option:
+  tool_type: marker
+  model: sharpie
+  title: Sharpie marker, 13 mm v4 profile
+  layout: 1_place
+  width: 3
+  height: 5
+  depth: 15
+  profile: tool_marker_sharpie
+  body_style: vertical_v4
+  show_underside: true
+  source_id: tool_marker_sharpie
+assembly_key: oobb_part_holder_tool_marker_sharpie_1_place_3x5x15
+assembly:
+  tool_id: stationery_felt_tip_pen_sharpie_standard_tip_style_13_mm_diameter_137_mm_length_sharpie
+  model_kind: marker
+  layout: 1_place
+  label: Sharpie, 1-place
+  translation_mm:
+  - 0
+  - -25
+  - 1
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  instance_x_mm:
+  - 0
+  alignment: Hold the capped markers vertically above their openings.
+  check: Each marker rests at its pocket floor with the cap accessible.

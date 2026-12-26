@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m1d5_1_place_3x5x20
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3zh7vm_1
+  bip: https://oom.lt/bip/great_chef_whip_reopen_1
+  md5: https://oom.lt/md5/6624eb_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m1d5_1_place_3x5x20_1
+source_sha256: 60fb6500d23bc94884fca2e34957787b95a4ccd438bba9bd9ecd45e22ad481a6
+stl_sha256: 07652cf397cf857871ebd97b026ad71d93d4b7b48f3755c32444abd508abba91
+construction: repeat_half
