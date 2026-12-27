@@ -2,7 +2,7 @@
 # Packaging bag grip seal 100 micron thickness clear front silver back 115 mm width 170 mm height
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
@@ -13,7 +13,7 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB packaging bag grip seal holder · 1 place. The 122 × 32 mm opening leaves 1 mm clearance on each side. The pocket supports 127.5 mm (75%) of the upright tool. The assembled holder measures 149 × 149 × 36 mm.
 
-[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36/assembly/assembly_instructions.html) · [Offline HTML](assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36/assembly/assembly_instructions.html) · [Offline HTML](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36/assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 

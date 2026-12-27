@@ -2,7 +2,7 @@
 # Driver bit, 60 mm profile
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_1_place_3x3x10/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
@@ -13,7 +13,7 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB driver bit holder · 1 place.
 
-[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_1_place_3x3x10/assembly/assembly_instructions.html) · [Offline HTML](assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_1_place_3x3x10/assembly/assembly_instructions.html) · [Offline HTML](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_1_place_3x3x10/assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 

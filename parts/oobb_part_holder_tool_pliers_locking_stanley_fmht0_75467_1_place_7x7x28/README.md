@@ -2,7 +2,7 @@
 # Stanley FATMAX straight-jaw locking pliers, 180 mm
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
@@ -13,7 +13,7 @@ AI-generated CAD images and instructions. Errors possible.
 
 OOBB pliers holder · 1 place. The 77 × 24 mm opening gives 1 mm clearance on each side of the 75 × 180 × 22 mm box. The pocket supports 92.25 mm of the length, leaving about 88 mm above the rim.
 
-[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28/assembly/assembly_instructions.html) · [Offline HTML](assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28/assembly/assembly_instructions.html) · [Offline HTML](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_pliers_locking_stanley_fmht0_75467_1_place_7x7x28/assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 

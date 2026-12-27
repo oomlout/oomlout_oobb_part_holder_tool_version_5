@@ -1,6 +1,7 @@
 # Edit descriptions and links here. Dimensions belong in the design records.
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
+  guide_site: https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/
   title: OOBB tool holders
   featured: oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10
   purpose: Choose a holder by tool profile and number of places. Check the opening at the top and the lift needed
@@ -14,8 +15,8 @@ project:
     alt: a wall-mounted bit rack
     image: showcase/in-use.jpg
     file: showcase/workshop.blend
-    caption: Below the workshop photo, two four-place racks show 60 mm driver bits at 15 mm intervals. The empty
-      positions expose the pocket openings.
+    caption: Two four-place racks hold 60 mm driver bits at 15 mm intervals. The yellow caps cover wood screws seated
+      in cosmetic adapters through the racks and an 11 × 5 backing plate.
   check: The featured 5 × 3 holder closes two 5 mm halves around the tool profile. Trial-fit one bit before printing
     a row.
   links:
@@ -34,6 +35,8 @@ project:
   credits:
     - label: OOBB system
       url: https://github.com/oomlout/oomlout_oobb_version_5
+    - label: Scene models and hardware
+      path: showcase/SOURCES.md
   notice: AI-generated CAD illustration. Check physical fit before use.
 
 part:
