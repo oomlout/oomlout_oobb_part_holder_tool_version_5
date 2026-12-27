@@ -52,7 +52,7 @@ from action_make_all import main
 main(filter='oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10')
 ~~~
 
-**Check the result** — Check the pocket count and centre spacing against the tool definition. Verify insertion direction and grip clearance with the actual tool.
+**Check the result** — Check the pocket count and centre spacing against the tool definition. Verify insertion direction and grip clearance with the actual tool. The featured 5 × 3 holder closes two 5 mm halves around the tool profile. Trial-fit one bit before printing a row.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 2 indexed pieces](part_1/)
 <!-- workshop:end -->

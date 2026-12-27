@@ -2,6 +2,10 @@
 # Driver bit, 60 mm profile
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+
+**Before you print** — The featured 5 × 3 holder closes two 5 mm halves around the tool profile. Trial-fit one bit before printing a row.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 
