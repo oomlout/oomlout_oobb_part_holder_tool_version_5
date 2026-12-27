@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # M13, M10, M8 and M7 spanners
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary

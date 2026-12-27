@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Packaging bag grip seal 100 micron thickness clear front silver back 115 mm width 170 mm height
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary

@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Stanley 1-30-696 tape measure, 5 m
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary

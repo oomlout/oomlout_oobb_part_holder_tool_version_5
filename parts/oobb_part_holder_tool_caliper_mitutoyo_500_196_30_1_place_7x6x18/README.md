@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Mitutoyo 500-196-30 digital caliper, 150 mm
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary

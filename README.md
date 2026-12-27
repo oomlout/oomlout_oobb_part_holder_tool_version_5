@@ -1,9 +1,24 @@
 <!-- oobb-presentation:start -->
 # OOBB tool holders
 
-[Assembly guides](#assembly) · [Browse layouts](TOOLS.md) · [Printer projects](output/main/)
+<!-- workshop:start -->
+Choose a holder by tool profile and number of places. Check the opening at the top and the lift needed to take a tool out.
+
+[Example design](parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/) · [Print project](parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/working.3mf) · [Print layout](parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/3dpr.stl) · [Offline guide](parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
 
 [![Yellow and turquoise tool holders mounted on a black captive nut plate, with round covers on the mounting bolts](source_file/image_main/working_1024.jpg)](source_file/image_main/working.jpg)
+
+[![a wall-mounted bit rack](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*Below the workshop photo, two four-place racks show 60 mm driver bits at 15 mm intervals. The empty positions expose the pocket openings.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — The featured 5 × 3 holder closes two 5 mm halves around the tool profile. Trial-fit one bit before printing a row.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
+[Assembly guides](#assembly) · [Browse layouts](TOOLS.md) · [Printer projects](output/main/)
+
 
 Print files for the [bolt covers](https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5) and the [black captive nut plate behind the holders](https://github.com/oomlout/oomlout_oobb_part_plate_captive_nut_version_5) are available in their respective repositories.
 

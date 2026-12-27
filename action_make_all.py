@@ -27,3 +27,5 @@ def main(**kwargs):
 if __name__ == '__main__':
     from holder_catalogue import cli_options
     main(**cli_options())
+    import working_showcase
+    working_showcase.main(render=True)

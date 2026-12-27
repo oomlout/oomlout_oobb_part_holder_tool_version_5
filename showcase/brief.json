@@ -1,0 +1,59 @@
+{
+  "home": "README.md",
+  "id": "oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10",
+  "example": "a wall-mounted bit rack",
+  "purpose": "Choose a holder by tool profile and number of places. Check the opening at the top and the lift needed to take a tool out.",
+  "caption": "Below the workshop photo, two four-place racks show 60 mm driver bits at 15 mm intervals. The empty positions expose the pocket openings.",
+  "check": "The featured 5 × 3 holder closes two 5 mm halves around the tool profile. Trial-fit one bit before printing a row.",
+  "verify": "Check the pocket count and centre spacing against the tool definition. Verify insertion direction and grip clearance with the actual tool.",
+  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
+  "source": "After editing the definition, run this in the project Python environment. A selected build can also refresh shared outputs.\n\n~~~python\nfrom action_make_all import main\nmain(filter='{id}')\n~~~",
+  "photo": "[![Yellow and turquoise tool holders mounted on a black captive nut plate, with round covers on the mounting bolts](source_file/image_main/working_1024.jpg)](source_file/image_main/working.jpg)",
+  "photo_path": "source_file/image_main/working_1024.jpg",
+  "links": [
+    [
+      "parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/",
+      "Example design"
+    ],
+    [
+      "parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/working.3mf",
+      "Print project"
+    ],
+    [
+      "parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/3dpr.stl",
+      "Print layout"
+    ],
+    [
+      "parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/assembly/assembly_instructions.html",
+      "Offline guide"
+    ],
+    [
+      "parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/assembly/assembly_instructions.pdf",
+      "Assembly PDF"
+    ],
+    [
+      "navigation_oobb/",
+      "Browse sizes"
+    ]
+  ],
+  "mode": "design",
+  "image": "showcase/in-use.jpg",
+  "scene": "showcase/workshop.blend",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/studio.py"
+  ],
+  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · AI-generated CAD illustration. Check physical fit before use.",
+  "extra": [
+    "oobb_part_holder_tool_packaging_bag_grip_seal_100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height_1_place_10x10x36"
+  ],
+  "exclude": []
+}
