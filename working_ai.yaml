@@ -32,6 +32,8 @@ project:
       path: parts/{id}/assembly/assembly_instructions.pdf
     - label: Browse sizes
       path: navigation_oobb/
+    - label: Cordless tool and battery holders
+      url: https://github.com/oomlout/oomlout_oobb_part_holder_tool_cordless_version_5
   credits:
     - label: OOBB system
       url: https://github.com/oomlout/oomlout_oobb_version_5

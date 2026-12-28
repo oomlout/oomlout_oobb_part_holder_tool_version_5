@@ -4,7 +4,7 @@
 <!-- workshop:start -->
 Choose a holder by tool profile and number of places. Check the opening at the top and the lift needed to take a tool out.
 
-[Example design](parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/) · [Print project](parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/working.3mf) · [Print layout](parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/3dpr.stl) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+[Example design](parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/) · [Print project](parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/working.3mf) · [Print layout](parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/3dpr.stl) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_tool_version_5/parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/) · [Cordless tool and battery holders](https://github.com/oomlout/oomlout_oobb_part_holder_tool_cordless_version_5)
 
 [![Yellow and turquoise tool holders mounted on a black captive nut plate, with round covers on the mounting bolts](source_file/image_main/working_1024.jpg)](source_file/image_main/working.jpg)
 
