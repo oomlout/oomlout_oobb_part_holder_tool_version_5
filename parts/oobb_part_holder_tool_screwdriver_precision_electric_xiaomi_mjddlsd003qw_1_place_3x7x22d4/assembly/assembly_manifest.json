@@ -1,0 +1,269 @@
+{
+  "configuration_title": "Xiaomi precision driver holder",
+  "style": {
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "columns": 2,
+    "component_border_width_pt": 1.1,
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "gutter_mm": 4,
+    "margin_mm": 6,
+    "page_mm": [
+      297,
+      210
+    ],
+    "quantity_pt": 5.8,
+    "quantity_shift_mm": 1,
+    "rows": 2,
+    "thumbnail_height_mm": 8.5
+  },
+  "book": {
+    "cover_title": "Xiaomi precision driver holder",
+    "cover_subtitle": "Assembling the two halves and loading the tool",
+    "project_name": "oomlout_oobb_part_holder_tool_version_5 / OOMP tool reference",
+    "project_url": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screw_driver_precision_electric_xiaomi_mjddlsd003qw",
+    "details_title": "Tool and holder",
+    "details": [
+      "3 \u00d7 7 OOBB grid. Each half is 11.2 mm thick. The assembled holder is 22.4 mm thick.",
+      "Print two copies of the holder STL. Face the pockets inward and align the mounting holes. With the opening at the top, lower the tool into the assembled holder.",
+      "Remove the bit and unplug the cable. Lower the charging end first with the controls facing out.",
+      "Check that the rocker remains above the rim and the driver lifts out without catching.",
+      "Bare exterior without a bit. Xiaomi specifies 159 mm length and 16.4 mm diameter. The selector, grip, rocker and nose positions and contours are approximate.",
+      "Digital check: the seated tool occupies the pocket with no measurable solid overlap.",
+      "AI-generated CAD images and instructions. Physical fit has yet to be tested."
+    ],
+    "summary_title": "Printed halves",
+    "hardware_title": "Workshop tool",
+    "summary_view": "loaded_top",
+    "signature_pages": 4,
+    "summary_step": true,
+    "viewer_start": "page-01",
+    "logo_svg": "source_file/tool_models/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4",
+    "viewer_layout": "a4-landscape-four-step"
+  },
+  "parts": {
+    "rear": {
+      "key": "rear",
+      "id": "oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4/part_1",
+      "name": "Rear half",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "556t5n_1",
+      "short_url": "https://oom.lt/a/556t5n_1",
+      "short_label": "oom.lt/a/556t5n_1",
+      "links": {
+        "a": "https://oom.lt/a/556t5n_1",
+        "bip": "https://oom.lt/bip/long_remind_hip_century_1",
+        "md5": "https://oom.lt/md5/83d6b9_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4/part_1",
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4/part_1"
+    },
+    "front": {
+      "key": "front",
+      "id": "oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4/part_2",
+      "name": "Front half",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "556t5n_2",
+      "short_url": "https://oom.lt/a/556t5n_2",
+      "short_label": "oom.lt/a/556t5n_2",
+      "links": {
+        "a": "https://oom.lt/a/556t5n_2",
+        "bip": "https://oom.lt/bip/long_remind_hip_century_2",
+        "md5": "https://oom.lt/md5/83d6b9_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4/part_2",
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4/part_2"
+    },
+    "tool": {
+      "key": "tool",
+      "id": "tool_screw_driver_precision_electric_xiaomi_mjddlsd003qw",
+      "name": "Xiaomi precision driver",
+      "quantity": 1,
+      "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screw_driver_precision_electric_xiaomi_mjddlsd003qw",
+      "md5": "2051711be7cd5e2cc828bcf06d0bdda3",
+      "md5_6_alpha": "19e9dj",
+      "short_label": "oom.lt/a/19e9dj",
+      "short_url": "https://oom.lt/a/19e9dj"
+    }
+  },
+  "steps": [
+    {
+      "action": "Orient the rear half as it sits on the wall, with the pocket facing you and the opening at the top.",
+      "add": [
+        "rear"
+      ],
+      "key": "step_01",
+      "upper_lift_mm": 0,
+      "withdraw_mm": 0,
+      "title": "Loading operation 1",
+      "number": 1,
+      "loose_parts": {
+        "rear": 1
+      }
+    },
+    {
+      "action": "Face the front half toward the rear pocket. Align the mounting holes and both top openings.",
+      "add": [
+        "front"
+      ],
+      "key": "step_02",
+      "upper_lift_mm": 36,
+      "withdraw_mm": 0,
+      "title": "Loading operation 2",
+      "number": 2,
+      "loose_parts": {
+        "front": 1
+      }
+    },
+    {
+      "action": "Bring the halves together until their rims meet. Remove the bit and unplug the cable. Lower the charging end first with the controls facing out.",
+      "add": [
+        "tool"
+      ],
+      "key": "step_03",
+      "upper_lift_mm": 0,
+      "withdraw_mm": 95,
+      "title": "Loading operation 3",
+      "number": 3,
+      "loose_parts": {
+        "tool": 1
+      }
+    },
+    {
+      "action": "Lower the tool through the top opening. Check that the rocker remains above the rim and the driver lifts out without catching.",
+      "add": [],
+      "key": "step_04",
+      "upper_lift_mm": 0,
+      "withdraw_mm": 0,
+      "title": "Loading operation 4",
+      "number": 4,
+      "loose_parts": {}
+    }
+  ],
+  "physical_item_count": 3,
+  "printed_keys": [
+    "rear",
+    "front"
+  ],
+  "pose": {
+    "rotation_deg": [
+      0,
+      0,
+      0
+    ],
+    "translation_mm": [
+      0,
+      -27.5,
+      10.2
+    ]
+  },
+  "fit_check": {
+    "holder_intersection_mm3": 0.0,
+    "insertion_positions_checked": 15,
+    "printed_halves_checked": 2,
+    "tool_volume_inside_pocket_mm3": 16737.152,
+    "tool_count": 1,
+    "physical_fit": "Unverified. See the OOMP tool record for dimensional evidence."
+  },
+  "source_sha256": {
+    "holder_stl": "2c85e480a5bc123a9c5d83a0979602cc891480b692b463b6edbcd748e453e24b",
+    "tool_glb": "25d64399a8cbfa71e13b7fa09dd5f9d21f62c23b161433ce86295589b5e808c1",
+    "tool_stl": "1be688c7a8e94f3dcab20d493d15bcd6f96cab8bb0db36a976c019f385ec3acc",
+    "logo": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "rear",
+        "id": "oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4/part_1",
+        "name": "Rear half",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "556t5n_1",
+        "short_url": "https://oom.lt/a/556t5n_1",
+        "short_label": "oom.lt/a/556t5n_1",
+        "links": {
+          "a": "https://oom.lt/a/556t5n_1",
+          "bip": "https://oom.lt/bip/long_remind_hip_century_1",
+          "md5": "https://oom.lt/md5/83d6b9_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4/part_1",
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4/part_1"
+      },
+      {
+        "key": "front",
+        "id": "oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4/part_2",
+        "name": "Front half",
+        "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "556t5n_2",
+        "short_url": "https://oom.lt/a/556t5n_2",
+        "short_label": "oom.lt/a/556t5n_2",
+        "links": {
+          "a": "https://oom.lt/a/556t5n_2",
+          "bip": "https://oom.lt/bip/long_remind_hip_century_2",
+          "md5": "https://oom.lt/md5/83d6b9_2",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4/part_2",
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5/tree/main/parts/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4/part_2"
+      }
+    ],
+    "hardware": [
+      {
+        "key": "tool",
+        "id": "tool_screw_driver_precision_electric_xiaomi_mjddlsd003qw",
+        "name": "Xiaomi precision driver",
+        "quantity": 1,
+        "identity_source": "https://github.com/oomlout/oomp_tool_version_5/tree/main/parts/tool_screw_driver_precision_electric_xiaomi_mjddlsd003qw",
+        "md5": "2051711be7cd5e2cc828bcf06d0bdda3",
+        "md5_6_alpha": "19e9dj",
+        "short_label": "oom.lt/a/19e9dj",
+        "short_url": "https://oom.lt/a/19e9dj"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 2
+}

@@ -82,6 +82,7 @@ def test_all_vertical_holder_layers_meet_with_matching_pockets():
 
 @pytest.mark.parametrize("model,width,depth,length,engagement_mm", [
     ("stapler_draper_8692", 100, 24, 155, 77.25),
+    ("precision_electric_case_xiaomi", 74.2, 25.2, 201.8, 100.9),
     ("pliers_locking_stanley_fmht0_75467", 75, 22, 180, 92.25),
 ])
 def test_box_pocket_in_printed_halves(model, width, depth, length, engagement_mm):
@@ -152,3 +153,25 @@ def test_handed_print_layouts_include_both_pieces():
             found.add(part["model"])
     assert found == expected
 
+
+
+def test_xiaomi_bare_driver_pocket():
+    _, folder, part = next(records(filter="precision_electric_xiaomi"))
+    mesh = trimesh.load_mesh(folder / "3dpr.stl")
+    halves = assembled_layers(mesh=mesh, construction=part["construction"])
+    assert mesh.is_volume and len(halves) == 2
+    seam = halves[0].bounds[1, 2]
+    assert np.isclose(seam, part["assembly_details"]["translation_mm"][2])
+    for half, sign in zip(halves, (-1, 1)):
+        directions = [[-1, 0, 0], [1, 0, 0], [0, 0, sign], [0, -1, 0], [0, 1, 0]]
+        hits, rays, _ = half.ray.intersects_location(
+            [[0, 0, seam + sign]] * len(directions), directions, multiple_hits=False
+        )
+        assert sorted(rays) == [0, 1, 2, 3]
+        left, right, back, floor = hits[np.argsort(rays)]
+        # A chord 1 mm from the centre must fit a 16.4 mm barrel plus radial play.
+        half_chord = np.sqrt(9.2 ** 2 - 1)
+        assert np.allclose([left[0], right[0]], [-half_chord, half_chord], atol=0.05)
+        assert np.isclose(abs(back[2] - seam), 9.2, atol=0.05)
+        assert np.isclose(half.bounds[1, 1] - floor[1], 79.5, atol=0.02)
+        assert np.isclose(floor[1], part["assembly_details"]["translation_mm"][1])

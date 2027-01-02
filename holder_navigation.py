@@ -136,6 +136,8 @@ def part_page(**kwargs):
         instruction += f" The pocket floors stop {part['bottom_m6_clearance_mm']:g} mm above the rim of the bottom M6 mounting holes."
     if block or part["profile"] == "four_spanners" or part.get("assembly_details", {}).get("model_kind") == "box":
         source = relative(folder, ROOT / "working_oomp_populate.py")
+    if part.get("assembly_details", {}).get("model_kind") == "axial_exterior":
+        source = relative(folder, ROOT / "config" / "profiles" / (part["profile"] + ".yaml"))
     if "box_config" in part:
         source = relative(folder, ROOT / "config" / part["id"] / "working.yaml")
     guide_index = relative(folder, ROOT / "README.md") + "#assembly"

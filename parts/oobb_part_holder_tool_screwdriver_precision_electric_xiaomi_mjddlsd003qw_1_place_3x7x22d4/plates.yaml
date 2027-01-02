@@ -1,0 +1,58 @@
+project: screwdriver precision electric xiaomi mjddlsd003qw 1 place 3x7x22d4
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 53ed016bcaf8c789eea5ce21d28d55195444224763c15f39624876e322108546
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4
+    name: screwdriver precision electric xiaomi mjddlsd003qw 1 place 3x7x22d4
+    source_stls:
+    - parts/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4/3dpr.stl
+    source_sha256:
+    - 2c85e480a5bc123a9c5d83a0979602cc891480b692b463b6edbcd748e453e24b
+    objects:
+    - name: screwdriver precision electric xiaomi mjddlsd003qw 1 place 3x7x22d4 -
+        half 1
+      filament: 1
+    - name: screwdriver precision electric xiaomi mjddlsd003qw 1 place 3x7x22d4 -
+        half 2
+      filament: 1
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: 0.20mm Standard @BBL X1C
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 15%
+    infill_pattern: grid
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 4f5a98ccc73ffe484d7ae64fcaf74afc25e3aa2cce30a7c93b0283bd32b30550
+slice_validation:
+- file: working.3mf
+  sha256: 53ed016bcaf8c789eea5ce21d28d55195444224763c15f39624876e322108546
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5022357
+    warnings: ''

@@ -1,0 +1,33 @@
+id: oobb_part_holder_tool_screwdriver_precision_electric_case_xiaomi_mjddlsd003qw_1_place_7x8x31d2
+option:
+  tool_type: screwdriver
+  model: precision_electric_case_xiaomi_mjddlsd003qw
+  title: Xiaomi precision case MJDDLSD003QW
+  fit_note: >-
+    Allow 1 mm per side around the closed 74.2 × 25.2 mm case. The rectangular 76.2 × 27.2 mm opening covers 100.9 mm of its 201.8 mm length.
+  layout: 1_place
+  width: 7
+  height: 8
+  depth: 31.2
+  profile: tool_screw_driver_precision_electric_case_xiaomi_mjddlsd003qw
+  body_style: vertical_v4
+  bottom_m6_clearance_mm: 7.85
+  source_id: tool_screw_driver_precision_electric_case_xiaomi_mjddlsd003qw
+  reference:
+    model: MJDDLSD003QW
+    url: https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/
+    upright_width_height_depth_mm: [74.2, 201.8, 25.2]
+    side_clearance_mm: 1
+    engagement_mm: 100.9
+    physical_fit: Check the complete product dimensions against the closed case and push end.
+assembly_key: precision_electric_case_xiaomi_mjddlsd003qw
+assembly:
+  tool_id: tool_screw_driver_precision_electric_case_xiaomi_mjddlsd003qw
+  model_kind: axial_exterior
+  layout: 1_place
+  label: Xiaomi precision case
+  translation_mm: [0, -41.4, 14.6]
+  rotation_deg: [0, 0, 0]
+  withdraw_mm: 116
+  alignment: Close the case. Hold its wide face parallel to the wall and keep the push end up.
+  check: Rest the closed end on the floor. Check the push end stays clear and the case lifts out freely.

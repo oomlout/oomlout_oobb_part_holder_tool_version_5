@@ -1,0 +1,36 @@
+[
+  {
+    "parent": "oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/556t5n_1",
+      "bip": "https://oom.lt/bip/long_remind_hip_century_1",
+      "md5": "https://oom.lt/md5/83d6b9_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4_1"
+    },
+    "source_sha256": "2c85e480a5bc123a9c5d83a0979602cc891480b692b463b6edbcd748e453e24b",
+    "stl_sha256": "fb9e6c99312e9f12b70a95cccd3d5005345223f2ee116d67663c17a55449ed41",
+    "construction": "repeat_half"
+  },
+  {
+    "parent": "oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4",
+    "index": 2,
+    "role": "front",
+    "name": "Front half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/556t5n_2",
+      "bip": "https://oom.lt/bip/long_remind_hip_century_2",
+      "md5": "https://oom.lt/md5/83d6b9_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4_2"
+    },
+    "source_sha256": "2c85e480a5bc123a9c5d83a0979602cc891480b692b463b6edbcd748e453e24b",
+    "stl_sha256": "fb9e6c99312e9f12b70a95cccd3d5005345223f2ee116d67663c17a55449ed41",
+    "construction": "repeat_half"
+  }
+]

@@ -1,0 +1,144 @@
+assembly_details:
+  alignment: Remove the bit and unplug the cable. Lower the charging end first with
+    the controls facing out.
+  check: Check that the rocker remains above the rim and the driver lifts out without
+    catching.
+  label: Xiaomi precision driver
+  layout: 1_place
+  model_kind: axial_exterior
+  rotation_deg:
+  - 0
+  - 0
+  - 0
+  steps:
+  - action: Orient the rear half as it sits on the wall, with the pocket facing you
+      and the opening at the top.
+    add:
+    - holder
+    key: step_01
+    upper_lift_mm: 0
+    withdraw_mm: 0
+  - action: Face the front half toward the rear pocket. Align the mounting holes and
+      both top openings.
+    add:
+    - holder
+    key: step_02
+    upper_lift_mm: 36
+    withdraw_mm: 0
+  - action: Bring the halves together until their rims meet. Remove the bit and unplug
+      the cable. Lower the charging end first with the controls facing out.
+    add:
+    - tool
+    key: step_03
+    upper_lift_mm: 0
+    withdraw_mm: 95
+  - action: Lower the tool through the top opening. Check that the rocker remains
+      above the rim and the driver lifts out without catching.
+    add: []
+    key: step_04
+    upper_lift_mm: 0
+    withdraw_mm: 0
+  style:
+    border: '000000'
+    border_radius_mm: 3
+    border_width_pt: 3
+    columns: 2
+    component_border_width_pt: 1.1
+    font_body_pt: 7
+    font_code_pt: 6.4
+    font_url_prefix_pt: 4.8
+    gutter_mm: 4
+    margin_mm: 6
+    page_mm:
+    - 297
+    - 210
+    quantity_pt: 5.8
+    quantity_shift_mm: 1
+    rows: 2
+    thumbnail_height_mm: 8.5
+  tool_id: tool_screw_driver_precision_electric_xiaomi_mjddlsd003qw
+  translation_mm:
+  - 0
+  - -27.5
+  - 10.2
+  withdraw_mm: 95
+body_style: vertical_v4
+bottom_m6_clearance_mm: 14.25
+construction:
+  mirror_second_print_x: false
+  mode: repeat_half
+  pocket_on_underside: false
+depth: 22.4
+fit_note: The 18.4 mm round opening leaves 1 mm radial clearance around the 16.4 mm
+  bare driver. The 79.5 mm pocket leaves half the driver exposed.
+height: 7
+layout: 1_place
+model: precision_electric_xiaomi_mjddlsd003qw
+oobb_details:
+  body_style: vertical_v4
+  bottom_m6_clearance_mm: 14.25
+  corner_radius_mm: 5
+  count: 1
+  depth: 22.4
+  edge_reduction_mm: 1
+  height: 7
+  layered: false
+  offset_mm:
+  - 0
+  - 0
+  - 0
+  oobb_type: holder_tool
+  pitch_mm: 15
+  profile:
+  - h: 82
+    pos:
+    - 0
+    - -27.5
+    - 10.2
+    r: 9.2
+    rot:
+    - -90
+    - 0
+    - 0
+    shape: cylinder
+  run_scad: true
+  run_solidcraft: false
+  spacing_mm: 15
+  width: 3
+oobb_type: holder_tool
+profile: tool_screw_driver_precision_electric_xiaomi_mjddlsd003qw
+reference:
+  engagement_mm: 79.5
+  model: MJDDLSD003QW
+  physical_fit: Check the widest collar, controls and charging end. Store without
+    a bit.
+  side_clearance_mm: 1
+  upright_width_height_depth_mm:
+  - 16.4
+  - 159
+  - 16.4
+  url: https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/
+source_id: tool_screw_driver_precision_electric_xiaomi_mjddlsd003qw
+svg_details:
+  cross_section_y_fraction: 0.82
+  near_face_fraction: 0.08
+  show_underside: false
+  svg_name: holder_sections
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: holder_tool
+taxonomy_4: screwdriver
+taxonomy_5: precision_electric_xiaomi_mjddlsd003qw
+taxonomy_6: 1_place
+taxonomy_7: 3x7x22d4
+taxonomy_8: ''
+taxonomy_9: ''
+title: Xiaomi precision driver MJDDLSD003QW
+tool_type: screwdriver
+width: 3

@@ -1,0 +1,16 @@
+{
+  "id": "tool_screw_driver_precision_electric_xiaomi_mjddlsd003qw",
+  "title": "Xiaomi electric precision screwdriver MJDDLSD003QW",
+  "model_kind": "axial_exterior",
+  "model_note": "Bare exterior without a bit. Xiaomi specifies 159 mm length and 16.4 mm diameter. The selector, grip, rocker and nose positions and contours are approximate.",
+  "md5": "2051711be7cd5e2cc828bcf06d0bdda3",
+  "md5_6_alpha": "19e9dj",
+  "holders": [
+    {
+      "id": "oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4",
+      "layout": "1_place",
+      "quantity": 1,
+      "source_id": "tool_screw_driver_precision_electric_xiaomi_mjddlsd003qw"
+    }
+  ]
+}

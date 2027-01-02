@@ -1,0 +1,14 @@
+parent: oobb_part_holder_tool_screwdriver_precision_electric_case_xiaomi_mjddlsd003qw_1_place_7x8x31d2
+index: 1
+role: rear
+name: Rear half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2got8x_1
+  bip: https://oom.lt/bip/dish_brother_car_citizen_1
+  md5: https://oom.lt/md5/3f239c_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_tool_screwdriver_precision_electric_case_xiaomi_mjddlsd003qw_1_place_7x8x31d2_1
+source_sha256: 32ac1e7409823541a2cac8c5967500538f45e14ad7ee9e1fc850ab671813addf
+stl_sha256: a7886d49985bf9617d26b7f1fb1659ed1d7dea82c92866afad41c7542a66ae5c
+construction: repeat_half

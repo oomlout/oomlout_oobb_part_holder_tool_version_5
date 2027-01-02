@@ -1,0 +1,33 @@
+id: oobb_part_holder_tool_screwdriver_precision_electric_xiaomi_mjddlsd003qw_1_place_3x7x22d4
+option:
+  tool_type: screwdriver
+  model: precision_electric_xiaomi_mjddlsd003qw
+  title: Xiaomi precision driver MJDDLSD003QW
+  fit_note: >-
+    The 18.4 mm round opening leaves 1 mm radial clearance around the 16.4 mm bare driver. The 79.5 mm pocket leaves half the driver exposed.
+  layout: 1_place
+  width: 3
+  height: 7
+  depth: 22.4
+  profile: tool_screw_driver_precision_electric_xiaomi_mjddlsd003qw
+  body_style: vertical_v4
+  bottom_m6_clearance_mm: 14.25
+  source_id: tool_screw_driver_precision_electric_xiaomi_mjddlsd003qw
+  reference:
+    model: MJDDLSD003QW
+    url: https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/
+    upright_width_height_depth_mm: [16.4, 159, 16.4]
+    side_clearance_mm: 1
+    engagement_mm: 79.5
+    physical_fit: Check the widest collar, controls and charging end. Store without a bit.
+assembly_key: precision_electric_xiaomi_mjddlsd003qw
+assembly:
+  tool_id: tool_screw_driver_precision_electric_xiaomi_mjddlsd003qw
+  model_kind: axial_exterior
+  layout: 1_place
+  label: Xiaomi precision driver
+  translation_mm: [0, -27.5, 10.2]
+  rotation_deg: [0, 0, 0]
+  withdraw_mm: 95
+  alignment: Remove the bit and unplug the cable. Lower the charging end first with the controls facing out.
+  check: Check that the rocker remains above the rim and the driver lifts out without catching.

@@ -1,7 +1,7 @@
 <!-- oobb-presentation:start -->
 # Tool inventory
 
-73 printable layouts in 20 tool categories. Sizes are width × height in 15 mm grid units, followed by the source design depth in millimetres.
+75 printable layouts in 20 tool categories. Sizes are width × height in 15 mm grid units, followed by the source design depth in millimetres.
 
 ## Hierarchy
 
@@ -24,7 +24,7 @@ oobb / part / holder_tool
 ├── nozzle_changer  tdpb
 ├── packaging_bag_grip_seal  100_micron_thickness_clear_front_silver_back_115_mm_width_170_mm_height
 ├── pliers          locking_stanley_fmht0_75467 · needle_nose_130mm
-├── screwdriver     picquic_teeny_turner · quikpik_200mm
+├── screwdriver     picquic_teeny_turner · precision_electric_case_xiaomi_mjddlsd003qw · precision_electric_xiaomi_mjddlsd003qw · quikpik_200mm
 ├── screwdriver_precision_tall  hex_60mm
 ├── side_cutters    generic_110mm
 ├── spanner         m7 · m8 · m10 · m13 · m13_m10_m8_m7 · m21
@@ -52,7 +52,7 @@ Each model opens into layout, then size, then the canonical part folder.
 | [Nozzle changer](navigation_oobb/oobb/part/holder_tool/nozzle_changer/) | TDPB nozzle changer | 1 |
 | [Packaging bag grip seal](navigation_oobb/oobb/part/holder_tool/packaging_bag_grip_seal/) | Packaging bag grip seal 100 micron thickness clear front silver back 115 mm width 170 mm height | 1 |
 | [Pliers](navigation_oobb/oobb/part/holder_tool/pliers/) | Blue needle-nose pliers, 130 mm<br>Stanley FATMAX straight-jaw locking pliers, 180 mm | 2 |
-| [Screwdriver](navigation_oobb/oobb/part/holder_tool/screwdriver/) | Picquic Teeny Turner precision multi-driver<br>Quikpik 200 mm multi-driver and utility knife | 2 |
+| [Screwdriver](navigation_oobb/oobb/part/holder_tool/screwdriver/) | Picquic Teeny Turner precision multi-driver<br>Quikpik 200 mm multi-driver and utility knife<br>Xiaomi precision case MJDDLSD003QW<br>Xiaomi precision driver MJDDLSD003QW | 4 |
 | [Screwdriver precision tall](navigation_oobb/oobb/part/holder_tool/screwdriver_precision_tall/) | Tall precision screwdriver, 1.5 mm hex, 60 mm<br>Tall precision screwdriver, 2 mm hex, 60 mm<br>Tall precision screwdriver, 2.5 mm hex, 60 mm | 6 |
 | [Side cutters](navigation_oobb/oobb/part/holder_tool/side_cutters/) | Red side cutters, 110 mm | 1 |
 | [Spanner](navigation_oobb/oobb/part/holder_tool/spanner/) | M7 spanner<br>M8 spanner<br>M10 spanner<br>M13 spanner<br>M13, M10, M8 and M7 spanners<br>M21 spanner | 9 |
